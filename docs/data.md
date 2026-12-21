@@ -1,0 +1,2 @@
+# Data & Forms
+Load core/candyui.js, core/data.js, core/data.css and the selected component JS/CSS. Each render returns getValue, setValue, disable, setVariant, destroy. Datepicker uses ISO date strings; upload returns local File objects (no server upload); carousel uses zero-based index; table returns selected row IDs; form returns field values and emits submit after native validation. Carousel and table support setItems. Upload supports clear. Existing new variants require their component extra.css.

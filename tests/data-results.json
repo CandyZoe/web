@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "component": "datepicker",
+      "variant": "calendar",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "scroll",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "instrument",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "drop",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "film",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "tray",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "paper",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "slide",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "cube",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "cover",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "fade",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "film",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "grid",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "ledger",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "cards",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "classic",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "paper",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "console",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "split",
+      "status": "pass"
+    }
+  ],
+  "pageErrors": []
+}

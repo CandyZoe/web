@@ -1,0 +1,5 @@
+.candy-menu[data-variant="ink-craft"] .cn-list{border-left:6px double #655746;background:#f6eddb;padding:8px}
+.candy-menu[data-variant="cyber-frame"] .cn-list{background:#102a3e;color:#b5f8ff;border-left:4px solid #42d9ed;padding:8px}
+.candy-menu[data-variant="jelly"] .cn-list{background:#fff0f7;border-radius:24px;padding:10px;box-shadow:0 5px #e6b4ce}
+.candy-menu[data-variant="tiles"] .cn-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.candy-menu[data-variant="tiles"] .cn-item{border:1px solid #aab8cc;min-height:48px;justify-content:center}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

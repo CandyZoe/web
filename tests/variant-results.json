@@ -1,0 +1,2260 @@
+{
+  "variants": [
+    {
+      "name": "button",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "button",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "button",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "button",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "input",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "input",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "input",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "input",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "switch",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "switch",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "switch",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "switch",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "slider",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "slider",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "slider",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "slider",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "tabs",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "tabs",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "tabs",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "tabs",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "progress",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "progress",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "progress",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "progress",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "card",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "card",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "card",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "card",
+      "id": "blueprint",
+      "ok": true
+    },
+    {
+      "name": "label",
+      "id": "nocturne",
+      "ok": true
+    },
+    {
+      "name": "label",
+      "id": "botanical",
+      "ok": true
+    },
+    {
+      "name": "label",
+      "id": "sunset",
+      "ok": true
+    },
+    {
+      "name": "label",
+      "id": "blueprint",
+      "ok": true
+    }
+  ],
+  "themeMappings": [
+    {
+      "theme": "industrial",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "industrial",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "ink",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "paper",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "modern",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "porcelain",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "glass-cut",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "arcade",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "nocturne",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "botanical",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "sunset",
+      "component": "lever",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "button",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "accordion",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "input",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "checkbox",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "radio",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "switch",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "slider",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "tabs",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "menu",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "dropdown",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "breadcrumb",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "modal",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "toast",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "tooltip",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "progress",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "datepicker",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "upload",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "carousel",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "table",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "form",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "label",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "pagination",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "tree",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "loading",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "gauge",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "select",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "colorpicker",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "card",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "timeline",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "login",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "transfer",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "steps",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "cascader",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "daterange",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "timepicker",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "descriptions",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "dial",
+      "ok": true
+    },
+    {
+      "theme": "blueprint",
+      "component": "lever",
+      "ok": true
+    }
+  ],
+  "catalog": 590,
+  "pageErrors": [],
+  "variantPassed": 32,
+  "mappingPassed": 418
+}

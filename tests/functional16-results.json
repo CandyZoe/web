@@ -1,0 +1,28 @@
+{
+  "version": "0.16.0",
+  "checks": [
+    {
+      "name": "upload actual client transport callback, progress and statuses",
+      "pass": true
+    },
+    {
+      "name": "upload upload error path",
+      "pass": true
+    },
+    {
+      "name": "form validation false, reset and dynamic fields",
+      "pass": true
+    },
+    {
+      "name": "daterange min max disabledDate and setLimits",
+      "pass": true
+    },
+    {
+      "name": "cascader async loadChildren",
+      "pass": true
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "pageErrors": []
+}

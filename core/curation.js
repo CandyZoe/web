@@ -1,0 +1,2 @@
+/* A small human-reviewed starting curation. All archived variants remain API-compatible. */
+(function(g){'use strict';const archived={"button": {"wire": "线框按钮偏基础，缺少与当前 Premium 立体库一致的材质与空间层次", "soft": "旧版软阴影形态与高级软陶、陶瓷样式重叠", "glass": "旧版模糊玻璃较薄，建议优先选用 glass-switch、glass-cut 或 levitation"}};g.CandyUI.curation={archived,isFeatured(type,variant){return !Object.hasOwn(archived[type]||{},variant)},reason(type,variant){return archived[type]?.[variant]||''},count(){return Object.values(archived).reduce((n,x)=>n+Object.keys(x).length,0)}};})(window);

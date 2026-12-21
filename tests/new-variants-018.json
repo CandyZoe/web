@@ -1,0 +1,27 @@
+{
+  "lever": [
+    "industrial",
+    "guard",
+    "arcade",
+    "porcelain",
+    "crystal",
+    "ink",
+    "cyber",
+    "jelly"
+  ],
+  "dial": [
+    "mesh-live"
+  ],
+  "card": [
+    "tilt-stage",
+    "shadow-layer"
+  ],
+  "carousel": [
+    "orbit-3d",
+    "depth-stack"
+  ],
+  "slider": [
+    "depth-rail",
+    "holo-rail"
+  ]
+}

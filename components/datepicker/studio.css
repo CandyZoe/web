@@ -1,0 +1,7 @@
+.candy-datepicker[data-variant="porcelain"] .cd-body{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:18px 3px}
+.candy-datepicker[data-variant="glass-cut"] .cd-body{background:linear-gradient(135deg,#ffffffd9,#b7d9efaa);color:#16465e;border:1px solid #fff;border-radius:16px;box-shadow:0 8px 18px #527b9a33;backdrop-filter:blur(8px)}
+.candy-datepicker[data-variant="arcade"] .cd-body{background:#fff1ad;color:#302c43;border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-datepicker[data-variant="week-strip"] .cd-body{border:0;border-top:4px solid #52647c;border-radius:0;background:#edf2f7}
+.candy-datepicker[data-variant="week-strip"] .cd-calendar{grid-template-columns:repeat(7,minmax(0,1fr));gap:1px}.candy-datepicker[data-variant=week-strip] .cd-calendar button{border:0;border-bottom:2px solid #aab7c8;border-radius:0}
+.candy-datepicker[data-variant="desk"] .cd-body{border-top:12px solid #35465a;border-bottom:6px solid #35465a;border-radius:4px;background:#fff}
+.candy-datepicker[data-variant="desk"] .cd-calendar button{box-shadow:0 2px #b7c4d3;border-radius:2px}

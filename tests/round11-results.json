@@ -1,0 +1,60 @@
+{
+  "version": "0.11.0",
+  "tests": [
+    {
+      "name": "catalog has 30 modules and 415 variants",
+      "passed": true
+    },
+    {
+      "name": "Card content, flip, and lifecycle",
+      "passed": true
+    },
+    {
+      "name": "Timeline select and update",
+      "passed": true
+    },
+    {
+      "name": "Login validation and submit",
+      "passed": true
+    },
+    {
+      "name": "Select 11 variants render",
+      "passed": true
+    },
+    {
+      "name": "ColorPicker 10 variants render",
+      "passed": true
+    },
+    {
+      "name": "All theme variants exist",
+      "passed": true
+    },
+    {
+      "name": "No unreferenced resource",
+      "passed": true
+    },
+    {
+      "name": "Gallery card: 9/9",
+      "passed": true
+    },
+    {
+      "name": "Gallery timeline: 9/9",
+      "passed": true
+    },
+    {
+      "name": "Gallery login: 8/8",
+      "passed": true
+    },
+    {
+      "name": "Gallery select: 11/11",
+      "passed": true
+    },
+    {
+      "name": "Gallery colorpicker: 10/10",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "passed": 13,
+  "total": 13
+}

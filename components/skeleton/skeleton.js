@@ -1,0 +1,8 @@
+/* Asynchronous loading placeholder with real content reveal, aria-busy and motion reduction. */
+CandyUI.register('skeleton',{variants:{lines:'文本骨架',profile:'档案骨架',table:'表格骨架',industrial:'工业脉冲',ink:'宣纸渐显',glass:'玻璃骨架',vault:'机械舱体 · 凸起实体',origami:'折纸空间 · 层叠折面',holo3d:'全息投影 · 深度浮层',soft3d:'软陶浮雕 · 触感反馈','obsidian':'曜石仪表 · SKELETON','porcelain-3d':'浮雕陶瓷 · SKELETON','levitation':'磁悬浮舱 · SKELETON'},create(ctx){
+ const {root,options:o,signal,emit}=ctx;let loading=o.value===undefined?true:!!o.value,disabled=!!o.disabled,content=o.content??'数据已加载完成';const holder=document.createElement('div'),result=document.createElement('div');holder.className='c19-sk-body';result.className='c19-sk-content';result.setAttribute('role','status');root.append(holder,result);
+ function skeleton(){holder.replaceChildren();if(ctx.root.dataset.variant==='profile'){const avatar=document.createElement('span');avatar.className='c19-sk-avatar';holder.append(avatar)}const lines=ctx.root.dataset.variant==='table'?5:3;for(let i=0;i<lines;i++){const line=document.createElement('span');line.className='c19-sk-line';line.style.width=['94%','68%','82%','100%','47%'][i];holder.append(line)}}
+ function paint(){skeleton();holder.hidden=!loading;result.hidden=loading;root.setAttribute('aria-busy',String(loading));root.classList.toggle('c19-sk-done',!loading);root.classList.toggle('c19-disabled',disabled);result.textContent=String(content);}
+ function setValue(v){const previous=loading;loading=!!v;paint();if(previous!==loading)emit('change',{value:loading});return loading}
+ paint();return {setValue,getValue:()=>loading,setContent(v){content=String(v);paint()},disable(v=true){disabled=!!v;paint()},variantChanged(){paint()}};
+}});

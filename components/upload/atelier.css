@@ -1,0 +1,5 @@
+.candy-upload[data-variant="ink-craft"] .cd-drop{background:#f6eddb;border:5px double #655746;border-radius:0}
+.candy-upload[data-variant="cyber-frame"] .cd-drop{background:#102a3e;color:#b5f8ff;border:2px dashed #42d9ed;border-radius:0}
+.candy-upload[data-variant="jelly"] .cd-drop{background:#fff0f7;border:3px dashed #f0a9cb;border-radius:35px}
+.candy-upload[data-variant="folder"] .cd-drop{border:2px solid #a28a51;border-radius:0 12px 12px 12px;background:#fff0b9;position:relative;margin-top:15px}.candy-upload[data-variant="folder"] .cd-drop:before{content:"";position:absolute;top:-12px;left:-2px;width:40%;height:12px;background:#d8b76a;border-radius:6px 6px 0 0}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

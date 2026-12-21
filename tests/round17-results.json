@@ -1,0 +1,46 @@
+[
+  {
+    "viewport": "1440x900",
+    "passed": 7,
+    "errors": [],
+    "catalog": {
+      "types": 37,
+      "variants": 543,
+      "dialVariants": 6,
+      "theme": "crystal"
+    }
+  },
+  {
+    "viewport": "820x1180",
+    "passed": 7,
+    "errors": [],
+    "catalog": {
+      "types": 37,
+      "variants": 543,
+      "dialVariants": 6,
+      "theme": "crystal"
+    }
+  },
+  {
+    "viewport": "390x844",
+    "passed": 7,
+    "errors": [],
+    "catalog": {
+      "types": 37,
+      "variants": 543,
+      "dialVariants": 6,
+      "theme": "crystal"
+    }
+  },
+  {
+    "viewport": "320x680",
+    "passed": 7,
+    "errors": [],
+    "catalog": {
+      "types": 37,
+      "variants": 543,
+      "dialVariants": 6,
+      "theme": "crystal"
+    }
+  }
+]

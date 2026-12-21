@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "tabs gallery",
+    "menu gallery",
+    "dropdown gallery",
+    "breadcrumb gallery",
+    "multi select and Escape",
+    "nested menu",
+    "tab keyboard"
+  ],
+  "pageErrors": []
+}

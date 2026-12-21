@@ -1,0 +1,8907 @@
+{
+  "total": 720,
+  "components": 41,
+  "status_counts": {
+    "captured": 720
+  },
+  "overflow_candidates": [
+    {
+      "component": "slider",
+      "variant": "webgl",
+      "label": "WebGL 金属旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "mesh",
+      "label": "WebGL 实体金属旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 6
+    },
+    {
+      "component": "datepicker",
+      "variant": "calendar",
+      "label": "日历网格",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "scroll",
+      "label": "水墨卷轴",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "instrument",
+      "label": "机械日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 292,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ticket",
+      "label": "票据日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 298,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 292,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 290,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "desk",
+      "label": "桌面台历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 302,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 294,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "agenda",
+      "label": "纵向日程",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 554,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ledger",
+      "label": "账簿日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "minimal",
+      "label": "极简日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 281,
+      "childCount": 47
+    },
+    {
+      "component": "carousel",
+      "variant": "gallery-wall",
+      "label": "透视画廊",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "projector",
+      "label": "光学投影",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "floating-plates",
+      "label": "悬浮叠片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "vinyl-deck",
+      "label": "唱片转盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "orbit-3d",
+      "label": "空间轨道轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "depth-stack",
+      "label": "透视景深轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "slide",
+      "label": "平移轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cube",
+      "label": "立方体翻转",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cover",
+      "label": "封面流",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "fade",
+      "label": "淡入切换",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "film",
+      "label": "胶片轨道",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 217,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 209,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "stacked",
+      "label": "叠放相片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 213,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "poster",
+      "label": "海报翻页",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 211,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "vertical-reveal",
+      "label": "纵向揭幕",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 211,
+      "childCount": 11
+    },
+    {
+      "component": "gauge",
+      "variant": "blueprint",
+      "label": "蓝图刻度",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "warning",
+      "label": "警示仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "luminous",
+      "label": "冷光仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "cyber",
+      "label": "赛博仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 181,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "paper",
+      "label": "档案刻度",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 182,
+      "childCount": 4
+    },
+    {
+      "component": "colorpicker",
+      "variant": "swatch",
+      "label": "色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "studio",
+      "label": "工作室",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 251,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "terminal",
+      "label": "终端色值",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 230,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "porcelain",
+      "label": "青花配色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "industrial",
+      "label": "仪表色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "paper",
+      "label": "手工颜料",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "cyber",
+      "label": "终端调色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "jelly",
+      "label": "果冻色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "arcade",
+      "label": "像素色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "glass",
+      "label": "玻璃色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "alpha",
+      "label": "透明度编辑",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "gradient",
+      "label": "双色渐变",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 290,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "spectrum",
+      "label": "光谱工作台",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "ink",
+      "label": "水墨色样",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "metal",
+      "label": "金属调色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 244,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "porcelain-wheel",
+      "label": "瓷釉色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 248,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "glass-lab",
+      "label": "晶体调色台",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "arcade-palette",
+      "label": "像素调色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 244,
+      "childCount": 15
+    },
+    {
+      "component": "card",
+      "variant": "machined-panel",
+      "label": "铣削金属面板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "glass-vitrine",
+      "label": "玻璃展柜",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "floating-island",
+      "label": "磁浮数据岛",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "book-fold",
+      "label": "实体折叠书页",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "aurora",
+      "label": "极光光谱 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 262,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "carbon",
+      "label": "碳纤机能 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "sakura",
+      "label": "樱雾和风 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 263,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "nocturne",
+      "label": "深海夜幕 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "botanical",
+      "label": "自然森屿 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "sunset",
+      "label": "暖霞陶土 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "blueprint",
+      "label": "工程蓝图 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "tilt-stage",
+      "label": "触控透视立体卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "shadow-layer",
+      "label": "多层悬浮卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "stack-3d",
+      "label": "浮层档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 259,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "origami-3d",
+      "label": "折纸立体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "holo",
+      "label": "全息数据卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 201,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "stack",
+      "label": "堆叠档案卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "ticket",
+      "label": "票据卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "fold",
+      "label": "折页卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "classic",
+      "label": "经典卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "glass",
+      "label": "玻璃卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "flip",
+      "label": "翻转卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "industrial",
+      "label": "工业金属",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "cyber",
+      "label": "全息数据",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "arcade",
+      "label": "街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "obsidian",
+      "label": "曜石仪表 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 201,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "timeline",
+      "variant": "ticket-track",
+      "label": "票根时间线",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 184,
+      "childCount": 11
+    },
+    {
+      "component": "login",
+      "variant": "holo-console",
+      "label": "全息终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 403,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "paper-folder",
+      "label": "文件夹登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 411,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "vault",
+      "label": "保险库登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 417,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "terminal",
+      "label": "终端认证",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 377,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "split",
+      "label": "左右分栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 263,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "letter",
+      "label": "信封登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 359,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "modern",
+      "label": "现代登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "industrial",
+      "label": "工业终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 354,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 348,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "cyber",
+      "label": "赛博认证",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 354,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "glass",
+      "label": "玻璃拟态",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 348,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 350,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "jelly",
+      "label": "果冻糖果",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "transfer",
+      "variant": "industrial",
+      "label": "机械轨道",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "porcelain",
+      "label": "青花双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "glass",
+      "label": "玻璃双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 176,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "arcade",
+      "label": "街机双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 202,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 204,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 206,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 24
+    },
+    {
+      "component": "cascader",
+      "variant": "classic",
+      "label": "经典多级面板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "columns",
+      "label": "联动列",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "industrial",
+      "label": "机械分级",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 195,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "paper",
+      "label": "纸质目录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "porcelain",
+      "label": "青花卷宗",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 195,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "glass",
+      "label": "玻璃联动",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "arcade",
+      "label": "像素目录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "terminal",
+      "label": "命令路径",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 223,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "daterange",
+      "variant": "classic",
+      "label": "标准日期范围",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 202,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "industrial",
+      "label": "机械日期尺",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 224,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "paper",
+      "label": "纸质票据",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "porcelain",
+      "label": "青花日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 198,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "glass",
+      "label": "透明日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 216,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "arcade",
+      "label": "像素日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 196,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "terminal",
+      "label": "终端时间窗",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 220,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 225,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 232,
+      "childCount": 10
+    },
+    {
+      "component": "dial",
+      "variant": "turbine",
+      "label": "涡轮传动旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "instrument-glass",
+      "label": "仪表玻璃旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "brass-watch",
+      "label": "黄铜钟表旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "orbital-core",
+      "label": "轨道能量旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "machined",
+      "label": "精密车削旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "inkstone",
+      "label": "砚台墨盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 335,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "crystal",
+      "label": "折射晶体旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 331,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "jelly",
+      "label": "果冻弹性旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 333,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "oscilloscope",
+      "label": "示波终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 335,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "porcelain",
+      "label": "青花刻度旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 339,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "mesh-live",
+      "label": "WebGL实体旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "flight-deck",
+      "label": "飞行甲板拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 245,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "hydraulic",
+      "label": "液压杠杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "glass-capsule",
+      "label": "玻璃密封拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "console-switch",
+      "label": "控制台摇杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "industrial",
+      "label": "工业金属拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "guard",
+      "label": "安全护盖拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "arcade",
+      "label": "街机摇杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "porcelain",
+      "label": "青花瓷拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "crystal",
+      "label": "水晶拉杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "ink",
+      "label": "墨竹拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "cyber",
+      "label": "全息拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "jelly",
+      "label": "软胶拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 217,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "skeleton",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 176,
+      "childCount": 5
+    }
+  ],
+  "broken": [],
+  "page_errors": [],
+  "variants": [
+    {
+      "component": "button",
+      "variant": "piston",
+      "label": "气缸实体按钮",
+      "status": "captured",
+      "overflow": false,
+      "width": 132,
+      "height": 75,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "ceramic-key",
+      "label": "陶瓷琴键",
+      "status": "captured",
+      "overflow": false,
+      "width": 128,
+      "height": 71,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "glass-switch",
+      "label": "光学玻璃按钮",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 68,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "vault-key",
+      "label": "保险库按键",
+      "status": "captured",
+      "overflow": false,
+      "width": 132,
+      "height": 75,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "aurora",
+      "label": "极光光谱 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 123,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "carbon",
+      "label": "碳纤机能 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 123,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "sakura",
+      "label": "樱雾和风 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 123,
+      "height": 66,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "nocturne",
+      "label": "深海夜幕 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "botanical",
+      "label": "自然森屿 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "sunset",
+      "label": "暖霞陶土 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 120,
+      "height": 66,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "blueprint",
+      "label": "工程蓝图 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "extruded",
+      "label": "厚底机械",
+      "status": "captured",
+      "overflow": false,
+      "width": 118,
+      "height": 61,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "cube",
+      "label": "等距立方体",
+      "status": "captured",
+      "overflow": false,
+      "width": 121,
+      "height": 64,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "ink",
+      "label": "水墨笔触",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "cyber",
+      "label": "赛博切角",
+      "status": "captured",
+      "overflow": false,
+      "width": 120,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "jelly",
+      "label": "果冻糖果",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "metal",
+      "label": "拉丝金属",
+      "status": "captured",
+      "overflow": false,
+      "width": 120,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "glass",
+      "label": "玻璃拟态",
+      "status": "captured",
+      "overflow": false,
+      "width": 118,
+      "height": 61,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "pixel",
+      "label": "复古像素",
+      "status": "captured",
+      "overflow": false,
+      "width": 122,
+      "height": 65,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "deco",
+      "label": "装饰艺术",
+      "status": "captured",
+      "overflow": false,
+      "width": 132,
+      "height": 67,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "soft",
+      "label": "柔和浮雕",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "liquid",
+      "label": "液体填充",
+      "status": "captured",
+      "overflow": false,
+      "width": 120,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "holo",
+      "label": "全息光谱",
+      "status": "captured",
+      "overflow": false,
+      "width": 118,
+      "height": 61,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "fold",
+      "label": "折纸角",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "round",
+      "label": "圆形按键",
+      "status": "captured",
+      "overflow": false,
+      "width": 98,
+      "height": 98,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "curtain",
+      "label": "幕布揭开",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "wire",
+      "label": "线框",
+      "status": "captured",
+      "overflow": false,
+      "width": 118,
+      "height": 61,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "seal",
+      "label": "朱砂印章",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 67,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 124,
+      "height": 67,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "arcade",
+      "label": "街机凸键",
+      "status": "captured",
+      "overflow": false,
+      "width": 126,
+      "height": 80,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "glass-cut",
+      "label": "切面晶体",
+      "status": "captured",
+      "overflow": false,
+      "width": 132,
+      "height": 69,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "ink-bloom",
+      "label": "水墨洇染",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "machine-lock",
+      "label": "机械安全锁",
+      "status": "captured",
+      "overflow": false,
+      "width": 130,
+      "height": 73,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "prism",
+      "label": "棱镜反光",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "soft-gel",
+      "label": "软胶挤压",
+      "status": "captured",
+      "overflow": false,
+      "width": 116,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "obsidian",
+      "label": "曜石仪表 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 120,
+      "height": 63,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 122,
+      "height": 65,
+      "childCount": 3
+    },
+    {
+      "component": "button",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · BUTTON",
+      "status": "captured",
+      "overflow": false,
+      "width": 118,
+      "height": 61,
+      "childCount": 3
+    },
+    {
+      "component": "accordion",
+      "variant": "page",
+      "label": "翻页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "fold",
+      "label": "折叠",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "bevel",
+      "label": "机械斜角",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 111,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "soft",
+      "label": "浮雕",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 95,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "flip",
+      "label": "3D翻转",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "float",
+      "label": "透视悬浮",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "neon",
+      "label": "霓虹",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "pulse",
+      "label": "脉冲光晕",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "gradient",
+      "label": "渐变光",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "border",
+      "label": "彩色边框",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 103,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "breath",
+      "label": "呼吸光",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "glow",
+      "label": "外发光",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "bounce",
+      "label": "缩放弹跳",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "slide",
+      "label": "滑入",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "elastic",
+      "label": "弹性",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "rotate",
+      "label": "旋转缩放",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "fade",
+      "label": "淡入缩放",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "split",
+      "label": "左右展开",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "ink",
+      "label": "水墨卷轴",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "ledger",
+      "label": "账簿索引",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 103,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "porcelain",
+      "label": "瓷片折叠",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 111,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "glass-cut",
+      "label": "晶体折叠",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 103,
+      "childCount": 10
+    },
+    {
+      "component": "accordion",
+      "variant": "arcade",
+      "label": "街机折叠",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 111,
+      "childCount": 10
+    },
+    {
+      "component": "input",
+      "variant": "aurora",
+      "label": "极光光谱 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 69,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "carbon",
+      "label": "碳纤机能 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 69,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "sakura",
+      "label": "樱雾和风 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 71,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "nocturne",
+      "label": "深海夜幕 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "botanical",
+      "label": "自然森屿 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "sunset",
+      "label": "暖霞陶土 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "blueprint",
+      "label": "工程蓝图 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "floating",
+      "label": "浮动标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 45,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "underline",
+      "label": "墨线输入",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "terminal",
+      "label": "终端命令",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 80,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "recessed",
+      "label": "机械凹槽",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 73,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "paper",
+      "label": "纸张手绘",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 67,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "search",
+      "label": "搜索胶囊",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 65,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "password",
+      "label": "密码显隐",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 65,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "ticket",
+      "label": "票据输入",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 87,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "porcelain",
+      "label": "瓷器描边",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 71,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "glass-cut",
+      "label": "晶体输入",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 65,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "arcade",
+      "label": "街机输入",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "notebook",
+      "label": "线圈笔记",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 65,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 66,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 65,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 67,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "obsidian",
+      "label": "曜石仪表 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 70,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 72,
+      "childCount": 4
+    },
+    {
+      "component": "input",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · INPUT",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 68,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "tick",
+      "label": "经典勾选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "stamp",
+      "label": "朱红印章",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "pixel",
+      "label": "像素方格",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "metal",
+      "label": "金属按键",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "cross",
+      "label": "交叉标记",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "rivet",
+      "label": "铆钉锁扣",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "porcelain",
+      "label": "瓷片勾选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "glass-cut",
+      "label": "晶体勾选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "arcade",
+      "label": "街机方键",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "ribbon",
+      "label": "书签勾选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "toggle-tile",
+      "label": "翻牌勾选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "checkbox",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 4
+    },
+    {
+      "component": "radio",
+      "variant": "dot",
+      "label": "圆点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "segment",
+      "label": "分段选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "ring",
+      "label": "光环",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "diamond",
+      "label": "菱形",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "metal",
+      "label": "机械圆钮",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "ticket",
+      "label": "票签选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "porcelain",
+      "label": "瓷珠选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "glass-cut",
+      "label": "晶体选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "arcade",
+      "label": "街机圆键",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "hex",
+      "label": "六角选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "ribbon",
+      "label": "书签选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "radio",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 24,
+      "childCount": 9
+    },
+    {
+      "component": "switch",
+      "variant": "aurora",
+      "label": "极光光谱 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "carbon",
+      "label": "碳纤机能 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "sakura",
+      "label": "樱雾和风 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "nocturne",
+      "label": "深海夜幕 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "botanical",
+      "label": "自然森屿 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "sunset",
+      "label": "暖霞陶土 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "blueprint",
+      "label": "工程蓝图 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "pill",
+      "label": "滑动开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "rocker",
+      "label": "机械翘板",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "lever",
+      "label": "拨杆",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "lamp",
+      "label": "指示灯",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "pixel",
+      "label": "像素开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "breaker",
+      "label": "断路器",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "porcelain",
+      "label": "瓷片开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "glass-cut",
+      "label": "晶体开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "arcade",
+      "label": "街机开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "blade",
+      "label": "刀闸开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "seal",
+      "label": "印章开关",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "ink-brush",
+      "label": "竹节墨柄",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 30,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "guarded",
+      "label": "机械安全护盖",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "crystal-slide",
+      "label": "晶体滑片",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "bubble-pop",
+      "label": "液态气泡",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "obsidian",
+      "label": "曜石仪表 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "switch",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · SWITCH",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 28,
+      "childCount": 4
+    },
+    {
+      "component": "slider",
+      "variant": "aurora",
+      "label": "极光光谱 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 112,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "carbon",
+      "label": "碳纤机能 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 112,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "sakura",
+      "label": "樱雾和风 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 112,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "nocturne",
+      "label": "深海夜幕 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "botanical",
+      "label": "自然森屿 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "sunset",
+      "label": "暖霞陶土 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "blueprint",
+      "label": "工程蓝图 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "depth-rail",
+      "label": "立体轨道滑块",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 82,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "holo-rail",
+      "label": "全息轨道滑块",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "track",
+      "label": "水平滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 82,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "vertical",
+      "label": "垂直滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 124,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "meter",
+      "label": "刻度仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 90,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "knob",
+      "label": "旋钮",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 162,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "liquid",
+      "label": "液体填充",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 94,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "webgl",
+      "label": "WebGL 金属旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "rail",
+      "label": "工业导轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 106,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "mesh",
+      "label": "WebGL 实体金属旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "porcelain",
+      "label": "瓷器滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 84,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "glass-cut",
+      "label": "晶体滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 92,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "arcade",
+      "label": "街机阶梯",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 90,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "ruler",
+      "label": "木尺滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 96,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "ink-craft",
+      "label": "墨尺",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 82,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "cyber-frame",
+      "label": "赛博刻度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "jelly",
+      "label": "果冻滑轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 91,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "calligraphy",
+      "label": "笔锋标尺",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "rack",
+      "label": "机械齿条",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "spectrum",
+      "label": "色散轨道",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 91,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "syrup",
+      "label": "糖浆流槽",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 98,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "obsidian",
+      "label": "曜石仪表 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 110,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 110,
+      "childCount": 6
+    },
+    {
+      "component": "slider",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · SLIDER",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 110,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "aurora",
+      "label": "极光光谱 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "carbon",
+      "label": "碳纤机能 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "sakura",
+      "label": "樱雾和风 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "nocturne",
+      "label": "深海夜幕 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "botanical",
+      "label": "自然森屿 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "sunset",
+      "label": "暖霞陶土 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "blueprint",
+      "label": "工程蓝图 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "raised",
+      "label": "3D 厚底",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "folder",
+      "label": "文件夹标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 114,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "underline",
+      "label": "滑动下划线",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 117,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "neon",
+      "label": "霓虹光轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 130,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "ink",
+      "label": "水墨卷轴",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "vertical",
+      "label": "垂直导航",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 81,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "pill",
+      "label": "胶囊分段",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "flip",
+      "label": "翻转面板",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 114,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "ticket",
+      "label": "票据标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 118,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "ink-craft",
+      "label": "书卷标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 118,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "cyber-frame",
+      "label": "终端标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "jelly",
+      "label": "软糖标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 114,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "obsidian",
+      "label": "曜石仪表 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "tabs",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · TABS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 6
+    },
+    {
+      "component": "menu",
+      "variant": "rail",
+      "label": "图标侧栏",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 91,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "tree",
+      "label": "树形折叠",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "dock",
+      "label": "悬浮 Dock",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 54,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "mechanical",
+      "label": "机械控制台",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 121,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "ink",
+      "label": "水墨目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "cyber",
+      "label": "赛博切角",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "ledger",
+      "label": "账簿目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 95,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 85,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 93,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 7
+    },
+    {
+      "component": "menu",
+      "variant": "tiles",
+      "label": "磁贴菜单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 48,
+      "childCount": 7
+    },
+    {
+      "component": "dropdown",
+      "variant": "classic",
+      "label": "经典下拉",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "mechanical",
+      "label": "机械选择器",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 44,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "ink",
+      "label": "水墨纸签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 41,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "glass",
+      "label": "玻璃浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "chips",
+      "label": "多选标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "terminal",
+      "label": "终端列表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "ticket",
+      "label": "票签列表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 44,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "dropdown",
+      "variant": "drawer",
+      "label": "抽屉选项",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "arrow",
+      "label": "箭头路径",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "slash",
+      "label": "极简斜线",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "steps",
+      "label": "立体步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "dots",
+      "label": "节点轨迹",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 58,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ink",
+      "label": "水墨路径",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ribbon",
+      "label": "折纸丝带",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "rail",
+      "label": "轨道路径",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 5
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "timeline",
+      "label": "时间线路径",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 69,
+      "childCount": 5
+    },
+    {
+      "component": "modal",
+      "variant": "classic",
+      "label": "经典对话框",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "flip",
+      "label": "立体翻转",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "drawer",
+      "label": "侧边抽屉",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "ink",
+      "label": "水墨卷轴",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "cyber",
+      "label": "全息切角",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "paper",
+      "label": "折纸信封",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "ledger",
+      "label": "账簿弹窗",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "modal",
+      "variant": "sheet",
+      "label": "底部面板",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 8
+    },
+    {
+      "component": "toast",
+      "variant": "banner",
+      "label": "顶部横幅",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "stack",
+      "label": "浮动卡片",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "terminal",
+      "label": "终端日志",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "stamp",
+      "label": "印章通知",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "pill",
+      "label": "胶囊通知",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "pixel",
+      "label": "像素提示",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "ticket",
+      "label": "票据通知",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "toast",
+      "variant": "receipt",
+      "label": "撕边凭条",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 50,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "bubble",
+      "label": "气泡箭头",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "bracket",
+      "label": "机械括号",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "ink",
+      "label": "水墨纸签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "glass",
+      "label": "玻璃浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "comic",
+      "label": "漫画气泡",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "terminal",
+      "label": "终端提示",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "tag",
+      "label": "吊牌提示",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "tooltip",
+      "variant": "flag",
+      "label": "旗帜提示",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 2
+    },
+    {
+      "component": "progress",
+      "variant": "aurora",
+      "label": "极光光谱 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "carbon",
+      "label": "碳纤机能 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "sakura",
+      "label": "樱雾和风 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "nocturne",
+      "label": "深海夜幕 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "botanical",
+      "label": "自然森屿 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "sunset",
+      "label": "暖霞陶土 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "blueprint",
+      "label": "工程蓝图 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "bar",
+      "label": "线性进度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "segments",
+      "label": "分段刻度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "ring",
+      "label": "环形仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 137,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "liquid",
+      "label": "液体容器",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "steps",
+      "label": "节点轨迹",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 72,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "dial",
+      "label": "半圆仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "metal",
+      "label": "机械活塞",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 69,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "ink",
+      "label": "水墨笔触",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "rail",
+      "label": "导轨进度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "ink-craft",
+      "label": "墨迹进度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "cyber-frame",
+      "label": "扫描进度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "jelly",
+      "label": "果冻进度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "wash",
+      "label": "水墨晕开",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 73,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "piston",
+      "label": "机械气缸",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 81,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "refract",
+      "label": "棱镜能量",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 69,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "bubble-tank",
+      "label": "气泡液罐",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 102,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "obsidian",
+      "label": "曜石仪表 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "progress",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · PROGRESS",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 61,
+      "childCount": 6
+    },
+    {
+      "component": "datepicker",
+      "variant": "calendar",
+      "label": "日历网格",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "scroll",
+      "label": "水墨卷轴",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "instrument",
+      "label": "机械日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 292,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ticket",
+      "label": "票据日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 298,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 292,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 290,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "week-strip",
+      "label": "横向周历",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 135,
+      "childCount": 14
+    },
+    {
+      "component": "datepicker",
+      "variant": "desk",
+      "label": "桌面台历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 302,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 294,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 288,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "agenda",
+      "label": "纵向日程",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 554,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "ledger",
+      "label": "账簿日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 286,
+      "childCount": 47
+    },
+    {
+      "component": "datepicker",
+      "variant": "minimal",
+      "label": "极简日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 281,
+      "childCount": 47
+    },
+    {
+      "component": "upload",
+      "variant": "drop",
+      "label": "拖放区域",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "film",
+      "label": "胶片清单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 144,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "tray",
+      "label": "机械托盘",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 126,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 124,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "envelope",
+      "label": "信封投递",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 158,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "slot",
+      "label": "机械投入口",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 130,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 128,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 124,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "folder",
+      "label": "文件夹投递",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 122,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "terminal",
+      "label": "终端上传",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 3
+    },
+    {
+      "component": "upload",
+      "variant": "polaroid",
+      "label": "相纸上传",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 134,
+      "childCount": 3
+    },
+    {
+      "component": "carousel",
+      "variant": "gallery-wall",
+      "label": "透视画廊",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "projector",
+      "label": "光学投影",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "floating-plates",
+      "label": "悬浮叠片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "vinyl-deck",
+      "label": "唱片转盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "orbit-3d",
+      "label": "空间轨道轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "depth-stack",
+      "label": "透视景深轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "slide",
+      "label": "平移轮播",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cube",
+      "label": "立方体翻转",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cover",
+      "label": "封面流",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "fade",
+      "label": "淡入切换",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "film",
+      "label": "胶片轨道",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 217,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 209,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "stacked",
+      "label": "叠放相片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 213,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "poster",
+      "label": "海报翻页",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 211,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 11
+    },
+    {
+      "component": "carousel",
+      "variant": "vertical-reveal",
+      "label": "纵向揭幕",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 211,
+      "childCount": 11
+    },
+    {
+      "component": "table",
+      "variant": "grid",
+      "label": "标准网格",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "cards",
+      "label": "卡片布局",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "matrix",
+      "label": "矩阵数据",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 145,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "receipt",
+      "label": "流水票据",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "cards-compact",
+      "label": "紧凑卡片",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "ledger",
+      "label": "纸质账簿",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 24
+    },
+    {
+      "component": "table",
+      "variant": "terminal",
+      "label": "终端数据",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 144,
+      "childCount": 24
+    },
+    {
+      "component": "form",
+      "variant": "classic",
+      "label": "标准表单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "paper",
+      "label": "纸质表单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "console",
+      "label": "工业控制台",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 142,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "split",
+      "label": "双列布局",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 138,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "glass-cut",
+      "label": "切面玻璃",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 136,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "notebook",
+      "label": "装订笔记",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 129,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "fieldset",
+      "label": "分区面板",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 154,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "ink-craft",
+      "label": "墨工",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 140,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "cyber-frame",
+      "label": "赛博切面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 134,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 134,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "horizontal",
+      "label": "横向字段",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 108,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "terminal",
+      "label": "终端表单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "form",
+      "variant": "ledger",
+      "label": "账簿表单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 132,
+      "childCount": 6
+    },
+    {
+      "component": "label",
+      "variant": "aurora",
+      "label": "极光光谱 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "carbon",
+      "label": "碳纤机能 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "sakura",
+      "label": "樱雾和风 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "nocturne",
+      "label": "深海夜幕 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "botanical",
+      "label": "自然森屿 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "sunset",
+      "label": "暖霞陶土 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "blueprint",
+      "label": "工程蓝图 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "emboss",
+      "label": "浮雕铭牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "woven",
+      "label": "织带标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "hologram",
+      "label": "全息铭牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "badge",
+      "label": "状态徽章",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "tag",
+      "label": "吊牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "seal",
+      "label": "印章",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 44,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "ticket",
+      "label": "票据",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "lamp",
+      "label": "状态灯",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "ribbon",
+      "label": "折角丝带",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 36,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 44,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "arcade",
+      "label": "街机铭牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "glass-cut",
+      "label": "晶体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "bookmark",
+      "label": "书签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 52,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "outline",
+      "label": "空心标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "terminal",
+      "label": "终端",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "metal",
+      "label": "金属铭牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "cyber",
+      "label": "赛博警示",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "obsidian",
+      "label": "曜石仪表 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 40,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 42,
+      "childCount": 1
+    },
+    {
+      "component": "label",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · LABEL",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 38,
+      "childCount": 1
+    },
+    {
+      "component": "pagination",
+      "variant": "chip",
+      "label": "卡片分段",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "neon",
+      "label": "霓虹翻页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "folder",
+      "label": "档案分栏",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "numbers",
+      "label": "数字分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "compact",
+      "label": "紧凑分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 3
+    },
+    {
+      "component": "pagination",
+      "variant": "rail",
+      "label": "机械导轨",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "ticket",
+      "label": "票据分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "dots",
+      "label": "圆点分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 31,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "porcelain",
+      "label": "青花页码",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 37,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "glass-cut",
+      "label": "晶体页码",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "arcade",
+      "label": "街机页码",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "jump",
+      "label": "跳转分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 70,
+      "childCount": 9
+    },
+    {
+      "component": "pagination",
+      "variant": "jelly",
+      "label": "果冻页码",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "underline",
+      "label": "下划线页码",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "cyber",
+      "label": "扫描分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 32,
+      "childCount": 7
+    },
+    {
+      "component": "pagination",
+      "variant": "glass",
+      "label": "玻璃分页",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 35,
+      "childCount": 7
+    },
+    {
+      "component": "tree",
+      "variant": "folder",
+      "label": "文件树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "outline",
+      "label": "目录树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "circuit",
+      "label": "电路树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 135,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "paper",
+      "label": "档案树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 135,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "cards",
+      "label": "卡片树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "porcelain",
+      "label": "青花目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "glass-cut",
+      "label": "晶体目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "arcade",
+      "label": "街机目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "timeline",
+      "label": "节点时间线",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "ledger",
+      "label": "账簿",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "jelly",
+      "label": "果冻目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "mechanical",
+      "label": "机械节点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 143,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "terminal",
+      "label": "终端目录",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 140,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "search",
+      "label": "搜索资源树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "checklist",
+      "label": "多选任务树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 144,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "compact",
+      "label": "紧凑树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "branch",
+      "label": "连接线树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "explorer",
+      "label": "资源管理器",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 137,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "virtual",
+      "label": "高性能虚拟树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "blueprint",
+      "label": "蓝图树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 140,
+      "childCount": 10
+    },
+    {
+      "component": "tree",
+      "variant": "metro",
+      "label": "地铁节点树",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 128,
+      "childCount": 10
+    },
+    {
+      "component": "loading",
+      "variant": "dots-wave",
+      "label": "波动圆点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "blueprint",
+      "label": "工程扫描",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "gearbox",
+      "label": "工业传动",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "orbit",
+      "label": "轨道",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "gear",
+      "label": "齿轮",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "bars",
+      "label": "声波",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "ink",
+      "label": "墨环",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "pulse",
+      "label": "脉冲",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "porcelain",
+      "label": "瓷环",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "glass-cut",
+      "label": "晶体旋转",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "arcade",
+      "label": "像素加载",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "pendulum",
+      "label": "摆锤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "jelly",
+      "label": "果冻呼吸",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "scan",
+      "label": "扫描条",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "industrial",
+      "label": "机械螺旋",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 62,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "paper",
+      "label": "纸片加载",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 62,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "inkdrop",
+      "label": "墨滴呼吸",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "turbine",
+      "label": "涡轮风扇",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "crystal",
+      "label": "晶体折射",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "loading",
+      "variant": "bouncy",
+      "label": "果冻跳动",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 2
+    },
+    {
+      "component": "gauge",
+      "variant": "watch-face",
+      "label": "钟表盘仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "depth-meter",
+      "label": "深度压力表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "orbital-meter",
+      "label": "环轨仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "turbine-meter",
+      "label": "涡轮仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "blueprint",
+      "label": "蓝图刻度",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "warning",
+      "label": "警示仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "luminous",
+      "label": "冷光仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 180,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "dial",
+      "label": "指针仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "digital",
+      "label": "数字仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "vertical",
+      "label": "液柱仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "radial",
+      "label": "环形仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "industrial",
+      "label": "机械仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "porcelain",
+      "label": "瓷盘仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "glass-cut",
+      "label": "晶体仪表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "arcade",
+      "label": "街机能量槽",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 75,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "thermometer",
+      "label": "温度柱",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 165,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "jelly",
+      "label": "液态果冻",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "segments",
+      "label": "分段能量",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 93,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "cyber",
+      "label": "赛博仪表",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 181,
+      "childCount": 4
+    },
+    {
+      "component": "gauge",
+      "variant": "paper",
+      "label": "档案刻度",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 182,
+      "childCount": 4
+    },
+    {
+      "component": "select",
+      "variant": "search",
+      "label": "搜索选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "chips",
+      "label": "多选标签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 113,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "grouped",
+      "label": "分组选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "porcelain",
+      "label": "青花选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "industrial",
+      "label": "工业选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "paper",
+      "label": "档案选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "cyber",
+      "label": "终端搜索",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 130,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "jelly",
+      "label": "果冻多选",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "arcade",
+      "label": "像素选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 130,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "glass",
+      "label": "玻璃选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "outline",
+      "label": "极简线框",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 133,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "cascade",
+      "label": "级联路径",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 67,
+      "childCount": 8
+    },
+    {
+      "component": "select",
+      "variant": "tree",
+      "label": "树形选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "command",
+      "label": "命令面板",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 125,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "floating",
+      "label": "悬浮菜单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "ledger",
+      "label": "档案选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 125,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "command-grid",
+      "label": "网格命令",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 118,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "mechanical",
+      "label": "机械选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 105,
+      "childCount": 7
+    },
+    {
+      "component": "select",
+      "variant": "ink-scroll",
+      "label": "墨卷选择",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 7
+    },
+    {
+      "component": "colorpicker",
+      "variant": "swatch",
+      "label": "色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "studio",
+      "label": "工作室",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 251,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "terminal",
+      "label": "终端色值",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 230,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "porcelain",
+      "label": "青花配色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "industrial",
+      "label": "仪表色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "paper",
+      "label": "手工颜料",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "cyber",
+      "label": "终端调色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "jelly",
+      "label": "果冻色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "arcade",
+      "label": "像素色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "glass",
+      "label": "玻璃色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "alpha",
+      "label": "透明度编辑",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "gradient",
+      "label": "双色渐变",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 290,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "spectrum",
+      "label": "光谱工作台",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "ink",
+      "label": "水墨色样",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "metal",
+      "label": "金属调色",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 244,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "porcelain-wheel",
+      "label": "瓷釉色盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 248,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "glass-lab",
+      "label": "晶体调色台",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 242,
+      "childCount": 15
+    },
+    {
+      "component": "colorpicker",
+      "variant": "arcade-palette",
+      "label": "像素调色板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 244,
+      "childCount": 15
+    },
+    {
+      "component": "card",
+      "variant": "machined-panel",
+      "label": "铣削金属面板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "glass-vitrine",
+      "label": "玻璃展柜",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "floating-island",
+      "label": "磁浮数据岛",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "book-fold",
+      "label": "实体折叠书页",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "aurora",
+      "label": "极光光谱 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 262,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "carbon",
+      "label": "碳纤机能 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "sakura",
+      "label": "樱雾和风 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 263,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "nocturne",
+      "label": "深海夜幕 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "botanical",
+      "label": "自然森屿 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "sunset",
+      "label": "暖霞陶土 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "blueprint",
+      "label": "工程蓝图 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "tilt-stage",
+      "label": "触控透视立体卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "shadow-layer",
+      "label": "多层悬浮卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "stack-3d",
+      "label": "浮层档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 259,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "origami-3d",
+      "label": "折纸立体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "holo",
+      "label": "全息数据卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 201,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "stack",
+      "label": "堆叠档案卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "ticket",
+      "label": "票据卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "fold",
+      "label": "折页卡",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "classic",
+      "label": "经典卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "glass",
+      "label": "玻璃卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "flip",
+      "label": "翻转卡片",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "industrial",
+      "label": "工业金属",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "cyber",
+      "label": "全息数据",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 205,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "jelly",
+      "label": "果冻",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "arcade",
+      "label": "街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "obsidian",
+      "label": "曜石仪表 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 201,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "porcelain-3d",
+      "label": "浮雕陶瓷 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 203,
+      "childCount": 7
+    },
+    {
+      "component": "card",
+      "variant": "levitation",
+      "label": "磁悬浮舱 · CARD",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 199,
+      "childCount": 7
+    },
+    {
+      "component": "timeline",
+      "variant": "signal",
+      "label": "波形时间线",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "ticket-track",
+      "label": "票根时间线",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 184,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "pipeline",
+      "label": "管线时间轴",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "metro",
+      "label": "地铁线路",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "ledger",
+      "label": "检查日志",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "neon",
+      "label": "霓虹节点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "vertical",
+      "label": "纵向时间线",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "horizontal",
+      "label": "横向流程",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 111,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "industrial",
+      "label": "机械刻度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 158,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "cyber",
+      "label": "赛博节点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "porcelain",
+      "label": "青花节点",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 158,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "jelly",
+      "label": "软糖气泡",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 150,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "steps",
+      "label": "步骤导航",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 111,
+      "childCount": 11
+    },
+    {
+      "component": "timeline",
+      "variant": "compact",
+      "label": "紧凑日志",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 108,
+      "childCount": 11
+    },
+    {
+      "component": "login",
+      "variant": "holo-console",
+      "label": "全息终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 403,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "paper-folder",
+      "label": "文件夹登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 411,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "vault",
+      "label": "保险库登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 417,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "terminal",
+      "label": "终端认证",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 377,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "split",
+      "label": "左右分栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 263,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "letter",
+      "label": "信封登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 359,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "modern",
+      "label": "现代登录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "industrial",
+      "label": "工业终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 354,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "paper",
+      "label": "纸质档案",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 348,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "cyber",
+      "label": "赛博认证",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "porcelain",
+      "label": "青花瓷",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 354,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "glass",
+      "label": "玻璃拟态",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 348,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "arcade",
+      "label": "复古街机",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 350,
+      "childCount": 9
+    },
+    {
+      "component": "login",
+      "variant": "jelly",
+      "label": "果冻糖果",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 346,
+      "childCount": 9
+    },
+    {
+      "component": "transfer",
+      "variant": "classic",
+      "label": "双栏穿梭",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "industrial",
+      "label": "机械轨道",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "paper",
+      "label": "纸质清单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "porcelain",
+      "label": "青花双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "glass",
+      "label": "玻璃双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 176,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "arcade",
+      "label": "街机双栏",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "terminal",
+      "label": "终端穿梭",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 171,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "ink",
+      "label": "墨迹清单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 202,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 204,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 206,
+      "childCount": 24
+    },
+    {
+      "component": "transfer",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 24
+    },
+    {
+      "component": "steps",
+      "variant": "horizontal",
+      "label": "横向步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 77,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "vertical",
+      "label": "纵向步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 94,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "industrial",
+      "label": "机械流程",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "paper",
+      "label": "票据步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 77,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "porcelain",
+      "label": "青花步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 77,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "glass",
+      "label": "玻璃步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 77,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "arcade",
+      "label": "像素步骤",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 87,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "ink",
+      "label": "墨卷流程",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 79,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 97,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 101,
+      "childCount": 9
+    },
+    {
+      "component": "steps",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 9
+    },
+    {
+      "component": "cascader",
+      "variant": "classic",
+      "label": "经典多级面板",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "columns",
+      "label": "联动列",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "industrial",
+      "label": "机械分级",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 195,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "paper",
+      "label": "纸质目录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "porcelain",
+      "label": "青花卷宗",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 195,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "glass",
+      "label": "玻璃联动",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "arcade",
+      "label": "像素目录",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 191,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "terminal",
+      "label": "命令路径",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 207,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 223,
+      "childCount": 7
+    },
+    {
+      "component": "cascader",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "daterange",
+      "variant": "classic",
+      "label": "标准日期范围",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 202,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "compact",
+      "label": "紧凑双日期",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "industrial",
+      "label": "机械日期尺",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 224,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "paper",
+      "label": "纸质票据",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "porcelain",
+      "label": "青花日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 198,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "glass",
+      "label": "透明日期",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 216,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "arcade",
+      "label": "像素日历",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 196,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "terminal",
+      "label": "终端时间窗",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 214,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 220,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 225,
+      "childCount": 10
+    },
+    {
+      "component": "daterange",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 232,
+      "childCount": 10
+    },
+    {
+      "component": "timepicker",
+      "variant": "clock",
+      "label": "数字时钟",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 108,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "compact",
+      "label": "紧凑时分",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 99,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "industrial",
+      "label": "机械时钟",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 139,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "paper",
+      "label": "纸质时间戳",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 131,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "porcelain",
+      "label": "青花时钟",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 103,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "glass",
+      "label": "玻璃数字钟",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 119,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "arcade",
+      "label": "街机计时器",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 103,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "terminal",
+      "label": "控制台时钟",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 123,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 134,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 129,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 138,
+      "childCount": 11
+    },
+    {
+      "component": "timepicker",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 138,
+      "childCount": 11
+    },
+    {
+      "component": "descriptions",
+      "variant": "classic",
+      "label": "标准属性表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "ledger",
+      "label": "档案账簿",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 88,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "industrial",
+      "label": "设备铭牌",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 92,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "paper",
+      "label": "纸质清单",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "porcelain",
+      "label": "青花信息卡",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 90,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "glass",
+      "label": "玻璃属性卡",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "arcade",
+      "label": "像素数据表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 90,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "terminal",
+      "label": "终端属性表",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 86,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 116,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 118,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 120,
+      "childCount": 8
+    },
+    {
+      "component": "descriptions",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 118,
+      "childCount": 8
+    },
+    {
+      "component": "dial",
+      "variant": "turbine",
+      "label": "涡轮传动旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "instrument-glass",
+      "label": "仪表玻璃旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "brass-watch",
+      "label": "黄铜钟表旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "orbital-core",
+      "label": "轨道能量旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "machined",
+      "label": "精密车削旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "inkstone",
+      "label": "砚台墨盘",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 335,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "crystal",
+      "label": "折射晶体旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 331,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "jelly",
+      "label": "果冻弹性旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 333,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "oscilloscope",
+      "label": "示波终端",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 335,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "porcelain",
+      "label": "青花刻度旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 339,
+      "childCount": 7
+    },
+    {
+      "component": "dial",
+      "variant": "mesh-live",
+      "label": "WebGL实体旋钮",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 329,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "flight-deck",
+      "label": "飞行甲板拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 245,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "hydraulic",
+      "label": "液压杠杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "glass-capsule",
+      "label": "玻璃密封拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "console-switch",
+      "label": "控制台摇杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "industrial",
+      "label": "工业金属拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "guard",
+      "label": "安全护盖拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "arcade",
+      "label": "街机摇杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "porcelain",
+      "label": "青花瓷拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "crystal",
+      "label": "水晶拉杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "ink",
+      "label": "墨竹拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 243,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "cyber",
+      "label": "全息拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 241,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "jelly",
+      "label": "软胶拨杆",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 237,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 217,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 221,
+      "childCount": 7
+    },
+    {
+      "component": "lever",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 219,
+      "childCount": 7
+    },
+    {
+      "component": "segmented",
+      "variant": "classic",
+      "label": "经典分段",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 58,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "industrial",
+      "label": "工业拨片",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 64,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "ink",
+      "label": "水墨章签",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 57,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "porcelain",
+      "label": "青花瓷片",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 58,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "arcade",
+      "label": "街机按钮",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 60,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "glass",
+      "label": "玻璃分层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 56,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 74,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 76,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 78,
+      "childCount": 3
+    },
+    {
+      "component": "segmented",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 76,
+      "childCount": 3
+    },
+    {
+      "component": "rating",
+      "variant": "stars",
+      "label": "星级评分",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 39,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "hearts",
+      "label": "爱心偏好",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 39,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "industrial",
+      "label": "工业刻度",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 34,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "ink",
+      "label": "朱砂印记",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 39,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "arcade",
+      "label": "像素评价",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 33,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "crystal",
+      "label": "晶体评分",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 39,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 70,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 71,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 74,
+      "childCount": 7
+    },
+    {
+      "component": "rating",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 74,
+      "childCount": 7
+    },
+    {
+      "component": "skeleton",
+      "variant": "lines",
+      "label": "文本骨架",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "profile",
+      "label": "档案骨架",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 151,
+      "childCount": 6
+    },
+    {
+      "component": "skeleton",
+      "variant": "table",
+      "label": "表格骨架",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 159,
+      "childCount": 7
+    },
+    {
+      "component": "skeleton",
+      "variant": "industrial",
+      "label": "工业脉冲",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "ink",
+      "label": "宣纸渐显",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "glass",
+      "label": "玻璃骨架",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "vault",
+      "label": "机械舱体 · 凸起实体",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 174,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "origami",
+      "label": "折纸空间 · 层叠折面",
+      "status": "captured",
+      "overflow": false,
+      "width": 260,
+      "height": 100,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "holo3d",
+      "label": "全息投影 · 深度浮层",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 178,
+      "childCount": 5
+    },
+    {
+      "component": "skeleton",
+      "variant": "soft3d",
+      "label": "软陶浮雕 · 触感反馈",
+      "status": "captured",
+      "overflow": true,
+      "width": 260,
+      "height": 176,
+      "childCount": 5
+    }
+  ],
+  "contact_sheets": {
+    "button": "tests/visual/button-contact.png",
+    "accordion": "tests/visual/accordion-contact.png",
+    "input": "tests/visual/input-contact.png",
+    "checkbox": "tests/visual/checkbox-contact.png",
+    "radio": "tests/visual/radio-contact.png",
+    "switch": "tests/visual/switch-contact.png",
+    "slider": "tests/visual/slider-contact.png",
+    "tabs": "tests/visual/tabs-contact.png",
+    "menu": "tests/visual/menu-contact.png",
+    "dropdown": "tests/visual/dropdown-contact.png",
+    "breadcrumb": "tests/visual/breadcrumb-contact.png",
+    "modal": "tests/visual/modal-contact.png",
+    "toast": "tests/visual/toast-contact.png",
+    "tooltip": "tests/visual/tooltip-contact.png",
+    "progress": "tests/visual/progress-contact.png",
+    "datepicker": "tests/visual/datepicker-contact.png",
+    "upload": "tests/visual/upload-contact.png",
+    "carousel": "tests/visual/carousel-contact.png",
+    "table": "tests/visual/table-contact.png",
+    "form": "tests/visual/form-contact.png",
+    "label": "tests/visual/label-contact.png",
+    "pagination": "tests/visual/pagination-contact.png",
+    "tree": "tests/visual/tree-contact.png",
+    "loading": "tests/visual/loading-contact.png",
+    "gauge": "tests/visual/gauge-contact.png",
+    "select": "tests/visual/select-contact.png",
+    "colorpicker": "tests/visual/colorpicker-contact.png",
+    "card": "tests/visual/card-contact.png",
+    "timeline": "tests/visual/timeline-contact.png",
+    "login": "tests/visual/login-contact.png",
+    "transfer": "tests/visual/transfer-contact.png",
+    "steps": "tests/visual/steps-contact.png",
+    "cascader": "tests/visual/cascader-contact.png",
+    "daterange": "tests/visual/daterange-contact.png",
+    "timepicker": "tests/visual/timepicker-contact.png",
+    "descriptions": "tests/visual/descriptions-contact.png",
+    "dial": "tests/visual/dial-contact.png",
+    "lever": "tests/visual/lever-contact.png",
+    "segmented": "tests/visual/segmented-contact.png",
+    "rating": "tests/visual/rating-contact.png",
+    "skeleton": "tests/visual/skeleton-contact.png"
+  },
+  "method": "Every registered variant mounted as real CandyUI component and captured in a per-component contact sheet. Automated dimension and overflow checks are not human aesthetic approval."
+}

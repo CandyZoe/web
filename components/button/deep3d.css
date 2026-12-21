@@ -1,0 +1,8 @@
+
+.candy-button[data-variant="piston"] button,.candy-button[data-variant="piston"] .candy-button-face{min-height:48px;border:4px ridge #8299a6;border-radius:7px;background:linear-gradient(#e9f1f6,#809bad);box-shadow:0 8px 0 #4d677a,0 14px 18px #19354c5a;color:#20364a;text-shadow:0 1px #fff}
+.candy-button[data-variant="ceramic-key"] button,.candy-button[data-variant="ceramic-key"] .candy-button-face{min-height:48px;border:3px double #6b9eb5;border-radius:15px;background:linear-gradient(#fff,#cee6f0);box-shadow:inset 0 3px #fff,0 7px 0 #92b4c3,0 12px 18px #335c6f55;color:#375a68}
+.candy-button[data-variant="glass-switch"] button,.candy-button[data-variant="glass-switch"] .candy-button-face{min-height:48px;border:2px solid #fff;border-radius:14px;background:linear-gradient(130deg,#ffffffdd,#9bdcea88 40%,#367e9b);box-shadow:inset 0 2px #fff,0 8px 0 #3e86a0,0 18px 26px #386a8d55;color:#163b51}
+.candy-button[data-variant="vault-key"] button,.candy-button[data-variant="vault-key"] .candy-button-face{min-height:48px;border:4px ridge #bdab83;border-radius:6px;background:linear-gradient(145deg,#545b62,#1b242e);box-shadow:inset 0 2px #fff5,0 8px 0 #6e5c41,0 18px 24px #161c2355;color:#fff0c6}
+.candy-button:is([data-variant="piston"],[data-variant="ceramic-key"],[data-variant="glass-switch"],[data-variant="vault-key"]) :is(button,.candy-button-face):active{transform:translateY(5px);box-shadow:0 2px 0 #607788}
+
+@media(prefers-reduced-motion:reduce){.candy-button *{transition:none!important;animation:none!important}}

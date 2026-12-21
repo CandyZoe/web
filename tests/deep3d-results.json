@@ -1,0 +1,157 @@
+{
+  "passed": 30,
+  "total": 30,
+  "checks": [
+    {
+      "name": "desktop component count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop variant count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop theme count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop component directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop theme directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop no document overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "desktop 24 new variants",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "card parallax state & cleanup",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet component count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet variant count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet theme count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet component directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet theme directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet no document overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "tablet 24 new variants",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone component count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone variant count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone theme count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone component directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone theme directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone no document overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "phone 24 new variants",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "vertical lever state",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow component count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow variant count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow theme count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow component directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow theme directory",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow no document overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "narrow 24 new variants",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "errors": []
+}

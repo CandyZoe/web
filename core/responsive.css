@@ -1,0 +1,61 @@
+/* CandyUI responsive baseline: applies to every component, not only the showcase. */
+:root{--candy-touch-min:44px;--candy-mobile-gap:12px}
+[class^="candy-"],[class*=" candy-"]{max-width:100%;min-width:0}
+.candy-table,.candy-cascader,.candy-transfer,.candy-descriptions,.candy-form,.candy-datepicker,.candy-daterange,.candy-timepicker{max-width:100%}
+.candy-table .cd-body,.candy-table .ctable14-viewport,.candy-descriptions,.candy-cascader .ccas-columns{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.candy-table table{width:100%;min-width:450px}
+.candy-table th,.candy-table td{overflow-wrap:anywhere}
+.candy-cascader .ccas-columns{scroll-snap-type:x proximity}
+.candy-cascader .ccas-col{scroll-snap-align:start}
+.candy-form input,.candy-form select,.candy-form textarea,.candy-login input,.candy-select input,.candy-daterange input,.candy-timepicker input,.candy-upload input,.candy-datepicker input{max-width:100%;min-width:0}
+.candy-modal dialog,.candy-modal [role=dialog],.candy-login,.candy-card{max-width:min(100%,calc(100dvw - 24px))}
+.candy-toast,.candy-tooltip{max-width:min(380px,calc(100dvw - 24px));overflow-wrap:anywhere}
+@media(pointer:coarse){
+  .candy-transfer button,.candy-transfer input[type=checkbox],.candy-steps button,.candy-cascader button,.candy-pagination button,.candy-datepicker button,.candy-daterange button,.candy-timepicker button,.candy-tree button,.candy-select button,.candy-upload button,.candy-form button,.candy-login button,.candy-descriptions button,.candy-table button,.candy-colorpicker button,.candy-dropdown button,.candy-menu button{min-height:var(--candy-touch-min)}
+  .candy-transfer input[type=checkbox],.candy-tree input[type=checkbox],.candy-checkbox input[type=checkbox]{min-width:20px;min-height:20px;accent-color:#5468b3}
+  .candy-slider input[type=range],.candy-progress input[type=range]{min-height:var(--candy-touch-min)}
+  .candy-transfer .ctran-item{min-height:var(--candy-touch-min)}
+}
+@media(max-width:1024px){
+  .candy-descriptions .cdesc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .candy-cascader .ccas-col{min-width:min(160px,60vw)}
+}
+@media(max-width:680px){
+  .candy-transfer .ctran-layout{display:grid;grid-template-columns:minmax(0,1fr)!important;min-width:0}
+  .candy-transfer .ctran-actions{flex-direction:row;justify-content:center;flex-wrap:wrap}
+  .candy-transfer .ctran-actions button{min-width:60px;min-height:44px}
+  .candy-transfer .ctran-list{max-height:165px}
+  .candy-steps .csteps-list:not(.is-vertical){display:block}
+  .candy-steps .csteps-list:not(.is-vertical) .csteps-item button{flex-direction:row;text-align:left;gap:12px;min-height:44px}
+  .candy-steps .csteps-list:not(.is-vertical) .csteps-item:not(:last-child):after{left:20px;right:auto;top:45px;bottom:-11px;border-top:0;border-left:2px solid #cbd5e1}
+  .candy-steps .csteps-list:not(.is-vertical) .csteps-item{width:100%}
+  .candy-daterange .cdrange{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+  .candy-daterange .cdrange label{min-width:0;width:100%}
+  .candy-daterange .cdrange input{width:100%;font-size:16px;min-height:44px}
+  .candy-daterange .cdrange-presets{display:flex;gap:8px;flex-wrap:wrap}
+  .candy-daterange .cdrange-presets button{min-height:44px}
+  .candy-cascader .ccas-columns{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;min-width:0}
+  .candy-cascader .ccas-col{min-width:min(180px,72vw);flex:0 0 min(180px,72vw)}
+  .candy-datepicker .cd-calendar{min-width:0;max-width:100%}
+  .candy-datepicker .cd-calendar button{min-width:0}
+  .candy-descriptions .cdesc-grid{grid-template-columns:1fr!important}
+  .candy-table .ctable15-pagination{justify-content:space-between;flex-wrap:wrap}
+  .candy-form .cd-body form{display:grid;grid-template-columns:1fr!important}
+  .candy-form .cd-body form label{min-width:0}
+  .candy-form .cd-body form input,.candy-form .cd-body form select,.candy-form .cd-body form textarea{width:100%;font-size:16px}
+  .candy-login input,.candy-select input,.candy-colorpicker input{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  [class^="candy-"],[class*=" candy-"]{scroll-behavior:auto!important}
+  [class^="candy-"] *,[class*=" candy-"] *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+/* Validation and queued upload states */
+.candy-form .cd-field-error{display:block;color:#b42338;font-size:12px;line-height:1.35;min-height:0;margin-top:3px}
+.candy-form [aria-invalid=true]{border-color:#cf4350!important;outline-offset:2px}
+.candy-upload .cd-drop{cursor:pointer;touch-action:manipulation}
+.candy-upload .cd-drop:focus-visible{outline:3px solid #5268b0;outline-offset:2px}
+.candy-upload .cd-drop.is-dragging{outline:3px dashed #5268b0;outline-offset:2px}
+.candy-upload .cd-file{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.candy-upload .cd-file span{min-width:0;overflow-wrap:anywhere}
+.candy-upload .cd-file small{font-size:11px;color:#56708e}
+.candy-daterange [aria-invalid=true]{outline:2px solid #be3944;outline-offset:2px}

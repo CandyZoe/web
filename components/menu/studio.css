@@ -1,0 +1,6 @@
+.candy-menu[data-variant="porcelain"] .cn-item{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:18px 3px}
+.candy-menu[data-variant="porcelain"] .cn-item[aria-selected=true],.candy-menu[data-variant="porcelain"] .cn-item[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-4px;font-weight:800}
+.candy-menu[data-variant="glass-cut"] .cn-item{background:linear-gradient(135deg,#ffffffd9,#b7d9efaa);color:#16465e;border:1px solid #fff;border-radius:16px;box-shadow:0 8px 18px #527b9a33;backdrop-filter:blur(8px)}
+.candy-menu[data-variant="glass-cut"] .cn-item[aria-selected=true],.candy-menu[data-variant="glass-cut"] .cn-item[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-4px;font-weight:800}
+.candy-menu[data-variant="arcade"] .cn-item{background:#fff1ad;color:#302c43;border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-menu[data-variant="arcade"] .cn-item[aria-selected=true],.candy-menu[data-variant="arcade"] .cn-item[aria-pressed=true]{outline:2px solid currentColor;outline-offset:-4px;font-weight:800}

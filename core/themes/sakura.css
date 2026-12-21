@@ -1,0 +1,21 @@
+/* Curated 樱雾和风 Sakura family — variant-specific structure and surface treatment. */
+[data-candy-theme="sakura"]{--candy-bg:#fff0f0;--candy-surface:#fffaf6;--candy-text:#633f53;--candy-muted:#efb9ca;--candy-accent:#b8547c;--candy-line:#efb9ca;--candy-radius:21px 6px 21px 6px;--candy-elevation:0 7px 0 #d8a2b260;background:var(--candy-bg);color:var(--candy-text)}
+[data-candy-theme="sakura"] .candy{color:var(--candy-text)}
+.candy-button[data-variant="sakura"] .candy-button-face{background:linear-gradient(145deg,#fffaf6,#f7d3df);color:#633f53;border:2px solid #efb9ca;box-shadow:0 7px 0 #d8a2b260;min-height:44px;border-radius:21px 6px 21px 6px;clip-path:none;text-shadow:none;letter-spacing:.045em}
+.candy-button[data-variant="sakura"] .candy-button-control:active .candy-button-face{transform:translateY(3px);box-shadow:0 2px 2px #0003}
+.candy-input[data-variant="sakura"] input{background:#fffaf6;color:#633f53;border:2px solid #efb9ca;border-radius:21px 6px 21px 6px;min-height:44px;box-shadow:0 7px 0 #d8a2b260;font-size:16px}
+.candy-input[data-variant="sakura"] .cc-title{color:#633f53;position:static;font-size:12px}
+.candy-switch[data-variant="sakura"] .cc-mark{background:#efb9ca;border:2px solid #b8547c;border-radius:21px 6px 21px 6px;box-shadow:0 7px 0 #d8a2b260}
+.candy-switch[data-variant="sakura"] input:checked+.cc-mark{background:#b8547c}
+.candy-slider[data-variant="sakura"] input[type=range]{accent-color:#b8547c;min-height:44px}
+.candy-slider[data-variant="sakura"] output{background:#fffaf6;color:#633f53;border:1px solid #efb9ca;border-radius:21px 6px 21px 6px}
+.candy-tabs[data-variant="sakura"] .cn-item{background:#fffaf6;color:#633f53;border:1px solid #efb9ca;border-radius:21px 6px 21px 6px;box-shadow:none;min-height:44px}
+.candy-tabs[data-variant="sakura"] .cn-item[aria-selected=true]{background:#b8547c;color:#fff;border-color:#b8547c;box-shadow:inset 0 -4px 0 #0003}
+.candy-progress[data-variant="sakura"] .cf-track{background:#efb9ca;border-radius:21px 6px 21px 6px;border:1px solid #b8547c}
+.candy-progress[data-variant="sakura"] .cf-fill{background:#b8547c;border-radius:21px 6px 21px 6px}
+.candy-label[data-variant="sakura"] span{background:#fffaf6;color:#633f53;border:2px solid #b8547c;border-radius:21px 6px 21px 6px;box-shadow:0 7px 0 #d8a2b260}
+.candy-card[data-variant="sakura"]{--c:#b8547c;--bg:#fffaf6;--fg:#633f53;filter:drop-shadow(0 7px 0 #d8a2b260)}
+
+.candy-button[data-variant=sakura] .candy-button-face{border-top-left-radius:26px;border-bottom-right-radius:26px;border-bottom-left-radius:5px;border-top-right-radius:5px;border-bottom:5px solid #d598af}.candy-input[data-variant=sakura] input{border-bottom-width:4px}.candy-tabs[data-variant=sakura] .cn-item{border-radius:18px 4px 18px 4px}.candy-label[data-variant=sakura] span{border-radius:23px 4px 23px 4px}.candy-card[data-variant=sakura]{transform:rotate(-1deg)}
+
+@media(prefers-reduced-motion:reduce){.candy-card[data-variant=sakura]{transition:none}}

@@ -1,0 +1,337 @@
+{
+  "checks": [
+    {
+      "name": "desktop catalog 41",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop variants 632",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop themes 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop search component navigation",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop Chinese search",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop theme cards 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop theme component gallery",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop theme mappings",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop code preview",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop horizontal overflow",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop segOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop blocked",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop rateOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop rateDisabled",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop skOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "desktop cleanup",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet catalog 41",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet variants 632",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet themes 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet search component navigation",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet Chinese search",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet theme cards 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet theme component gallery",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet theme mappings",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet code preview",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet horizontal overflow",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet segOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet blocked",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet rateOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet rateDisabled",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet skOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "tablet cleanup",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone catalog 41",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone variants 632",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone themes 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone search component navigation",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone Chinese search",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone theme cards 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone theme component gallery",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone theme mappings",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone code preview",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone touch drawer",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone horizontal overflow",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone segOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone blocked",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone rateOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone rateDisabled",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone skOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "phone cleanup",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow catalog 41",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow variants 632",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow themes 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow search component navigation",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow Chinese search",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow theme cards 14",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow theme component gallery",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow theme mappings",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow code preview",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow touch drawer",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow horizontal overflow",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow segOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow blocked",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow rateOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow rateDisabled",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow skOk",
+      "ok": true,
+      "info": null
+    },
+    {
+      "name": "narrow cleanup",
+      "ok": true,
+      "info": null
+    }
+  ],
+  "errors": [],
+  "passed": 66,
+  "total": 66
+}

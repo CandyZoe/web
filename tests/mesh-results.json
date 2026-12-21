@@ -1,0 +1,15 @@
+{
+  "renderer": "css",
+  "count": 230,
+  "themes": [
+    "industrial",
+    "ink",
+    "paper",
+    "modern",
+    "porcelain",
+    "glass-cut",
+    "arcade"
+  ],
+  "errors": [],
+  "status": "pass"
+}

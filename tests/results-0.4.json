@@ -1,0 +1,580 @@
+{
+  "results": [
+    {
+      "component": "button",
+      "variant": "extruded",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "cube",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "cyber",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "metal",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "glass",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "pixel",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "deco",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "soft",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "liquid",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "holo",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "fold",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "round",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "curtain",
+      "status": "pass"
+    },
+    {
+      "component": "button",
+      "variant": "wire",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "page",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "fold",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "bevel",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "soft",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "flip",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "float",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "neon",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "pulse",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "gradient",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "border",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "breath",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "glow",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "bounce",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "slide",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "elastic",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "rotate",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "fade",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "split",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "floating",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "underline",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "recessed",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "paper",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "search",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "password",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "tick",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "stamp",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "pixel",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "metal",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "cross",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "dot",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "segment",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "ring",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "diamond",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "metal",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "pill",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "rocker",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "lever",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "lamp",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "pixel",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "track",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "vertical",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "meter",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "knob",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "liquid",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "webgl",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "raised",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "folder",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "underline",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "neon",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "vertical",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "pill",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "flip",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "rail",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "tree",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "dock",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "mechanical",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "cyber",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "classic",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "mechanical",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "glass",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "chips",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "arrow",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "slash",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "steps",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "dots",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ribbon",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "classic",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "flip",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "drawer",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "cyber",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "paper",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "banner",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "stack",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "stamp",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "pill",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "pixel",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "bubble",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "bracket",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "glass",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "comic",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "bar",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "segments",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "ring",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "liquid",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "steps",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "dial",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "metal",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "ink",
+      "status": "pass"
+    }
+  ],
+  "pageErrors": []
+}

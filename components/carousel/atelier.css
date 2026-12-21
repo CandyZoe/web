@@ -1,0 +1,5 @@
+.candy-carousel[data-variant="ink-craft"] .cd-slide{background:#f6eddb;border:5px double #655746;border-radius:0;transform-origin:left;animation:cd-cube .5s ease}
+.candy-carousel[data-variant="cyber-frame"] .cd-slide{background:#102a3e;color:#b5f8ff;border:2px solid #42d9ed;clip-path:polygon(5% 0,100% 0,100% 85%,95% 100%,0 100%,0 15%)}
+.candy-carousel[data-variant="jelly"] .cd-slide{background:#fff0f7;border-radius:35px;box-shadow:inset 0 5px white,0 5px #d78aa9;animation:cd-cover .4s ease}
+.candy-carousel[data-variant="vertical-reveal"] .cd-slide{animation:atelier-reveal .5s ease;transform-origin:top;border-radius:0;border-block:5px solid #65758e}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

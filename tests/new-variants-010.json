@@ -1,0 +1,54 @@
+{
+  "label": [
+    "ribbon",
+    "porcelain",
+    "arcade",
+    "glass-cut",
+    "bookmark",
+    "outline",
+    "jelly",
+    "terminal"
+  ],
+  "tree": [
+    "porcelain",
+    "glass-cut",
+    "arcade",
+    "timeline",
+    "ledger",
+    "jelly"
+  ],
+  "pagination": [
+    "porcelain",
+    "glass-cut",
+    "arcade",
+    "jump",
+    "jelly",
+    "underline"
+  ],
+  "gauge": [
+    "porcelain",
+    "glass-cut",
+    "arcade",
+    "thermometer",
+    "jelly",
+    "segments"
+  ],
+  "loading": [
+    "porcelain",
+    "glass-cut",
+    "arcade",
+    "pendulum",
+    "jelly",
+    "scan"
+  ],
+  "select": [
+    "search",
+    "chips",
+    "grouped"
+  ],
+  "colorpicker": [
+    "swatch",
+    "studio",
+    "terminal"
+  ]
+}

@@ -1,0 +1,7 @@
+.candy-form[data-variant="porcelain"] .cd-body{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:18px 3px}
+.candy-form[data-variant="glass-cut"] .cd-body{background:linear-gradient(135deg,#ffffffd9,#b7d9efaa);color:#16465e;border:1px solid #fff;border-radius:16px;box-shadow:0 8px 18px #527b9a33;backdrop-filter:blur(8px)}
+.candy-form[data-variant="arcade"] .cd-body{background:#fff1ad;color:#302c43;border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-form[data-variant="notebook"] .cd-body{border:0;border-left:12px dotted #8b7156;border-radius:0;background:#fff4db}
+.candy-form[data-variant="notebook"] form input{border:0;border-bottom:1px solid #8b7156;background:transparent;border-radius:0}
+.candy-form[data-variant="fieldset"] .cd-body{border:3px ridge #aab7c8;border-radius:2px;background:#e4ebf3}
+.candy-form[data-variant="fieldset"] form label{padding:8px;border:1px solid #aab7c8;background:#f4f7fa}

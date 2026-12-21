@@ -1,0 +1,631 @@
+{
+  "checks": [
+    {
+      "name": "41 mounted control types",
+      "pass": true
+    },
+    {
+      "name": "obsidian variants",
+      "pass": true
+    },
+    {
+      "name": "obsidian desktop bounds",
+      "pass": true
+    },
+    {
+      "name": "obsidian/button",
+      "pass": true
+    },
+    {
+      "name": "obsidian/input",
+      "pass": true
+    },
+    {
+      "name": "obsidian/checkbox",
+      "pass": true
+    },
+    {
+      "name": "obsidian/radio",
+      "pass": true
+    },
+    {
+      "name": "obsidian/switch",
+      "pass": true
+    },
+    {
+      "name": "obsidian/slider",
+      "pass": true
+    },
+    {
+      "name": "obsidian/dial",
+      "pass": true
+    },
+    {
+      "name": "obsidian/lever",
+      "pass": true
+    },
+    {
+      "name": "obsidian/gauge",
+      "pass": true
+    },
+    {
+      "name": "obsidian/segmented",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tabs",
+      "pass": true
+    },
+    {
+      "name": "obsidian/select",
+      "pass": true
+    },
+    {
+      "name": "obsidian/progress",
+      "pass": true
+    },
+    {
+      "name": "obsidian/label",
+      "pass": true
+    },
+    {
+      "name": "obsidian/card",
+      "pass": true
+    },
+    {
+      "name": "obsidian/table",
+      "pass": true
+    },
+    {
+      "name": "obsidian/accordion",
+      "pass": true
+    },
+    {
+      "name": "obsidian/breadcrumb",
+      "pass": true
+    },
+    {
+      "name": "obsidian/carousel",
+      "pass": true
+    },
+    {
+      "name": "obsidian/cascader",
+      "pass": true
+    },
+    {
+      "name": "obsidian/colorpicker",
+      "pass": true
+    },
+    {
+      "name": "obsidian/datepicker",
+      "pass": true
+    },
+    {
+      "name": "obsidian/daterange",
+      "pass": true
+    },
+    {
+      "name": "obsidian/descriptions",
+      "pass": true
+    },
+    {
+      "name": "obsidian/dropdown",
+      "pass": true
+    },
+    {
+      "name": "obsidian/form",
+      "pass": true
+    },
+    {
+      "name": "obsidian/loading",
+      "pass": true
+    },
+    {
+      "name": "obsidian/login",
+      "pass": true
+    },
+    {
+      "name": "obsidian/menu",
+      "pass": true
+    },
+    {
+      "name": "obsidian/modal",
+      "pass": true
+    },
+    {
+      "name": "obsidian/pagination",
+      "pass": true
+    },
+    {
+      "name": "obsidian/rating",
+      "pass": true
+    },
+    {
+      "name": "obsidian/skeleton",
+      "pass": true
+    },
+    {
+      "name": "obsidian/steps",
+      "pass": true
+    },
+    {
+      "name": "obsidian/timeline",
+      "pass": true
+    },
+    {
+      "name": "obsidian/timepicker",
+      "pass": true
+    },
+    {
+      "name": "obsidian/toast",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tooltip",
+      "pass": true
+    },
+    {
+      "name": "obsidian/transfer",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tree",
+      "pass": true
+    },
+    {
+      "name": "obsidian/upload",
+      "pass": true
+    },
+    {
+      "name": "obsidian real selection animation",
+      "pass": true
+    },
+    {
+      "name": "obsidian rotary pointer drag",
+      "pass": true
+    },
+    {
+      "name": "obsidian Shift fine rotary drag",
+      "pass": true
+    },
+    {
+      "name": "obsidian disabled switch",
+      "pass": true
+    },
+    {
+      "name": "obsidian reset slider",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d variants",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d desktop bounds",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/button",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/input",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/checkbox",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/radio",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/switch",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/slider",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/dial",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/lever",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/gauge",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/segmented",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tabs",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/select",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/progress",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/label",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/card",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/table",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/accordion",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/breadcrumb",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/carousel",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/cascader",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/colorpicker",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/datepicker",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/daterange",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/descriptions",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/dropdown",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/form",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/loading",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/login",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/menu",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/modal",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/pagination",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/rating",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/skeleton",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/steps",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/timeline",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/timepicker",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/toast",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tooltip",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/transfer",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tree",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/upload",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d real selection animation",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d rotary pointer drag",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d Shift fine rotary drag",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d disabled switch",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d reset slider",
+      "pass": true
+    },
+    {
+      "name": "levitation variants",
+      "pass": true
+    },
+    {
+      "name": "levitation desktop bounds",
+      "pass": true
+    },
+    {
+      "name": "levitation/button",
+      "pass": true
+    },
+    {
+      "name": "levitation/input",
+      "pass": true
+    },
+    {
+      "name": "levitation/checkbox",
+      "pass": true
+    },
+    {
+      "name": "levitation/radio",
+      "pass": true
+    },
+    {
+      "name": "levitation/switch",
+      "pass": true
+    },
+    {
+      "name": "levitation/slider",
+      "pass": true
+    },
+    {
+      "name": "levitation/dial",
+      "pass": true
+    },
+    {
+      "name": "levitation/lever",
+      "pass": true
+    },
+    {
+      "name": "levitation/gauge",
+      "pass": true
+    },
+    {
+      "name": "levitation/segmented",
+      "pass": true
+    },
+    {
+      "name": "levitation/tabs",
+      "pass": true
+    },
+    {
+      "name": "levitation/select",
+      "pass": true
+    },
+    {
+      "name": "levitation/progress",
+      "pass": true
+    },
+    {
+      "name": "levitation/label",
+      "pass": true
+    },
+    {
+      "name": "levitation/card",
+      "pass": true
+    },
+    {
+      "name": "levitation/table",
+      "pass": true
+    },
+    {
+      "name": "levitation/accordion",
+      "pass": true
+    },
+    {
+      "name": "levitation/breadcrumb",
+      "pass": true
+    },
+    {
+      "name": "levitation/carousel",
+      "pass": true
+    },
+    {
+      "name": "levitation/cascader",
+      "pass": true
+    },
+    {
+      "name": "levitation/colorpicker",
+      "pass": true
+    },
+    {
+      "name": "levitation/datepicker",
+      "pass": true
+    },
+    {
+      "name": "levitation/daterange",
+      "pass": true
+    },
+    {
+      "name": "levitation/descriptions",
+      "pass": true
+    },
+    {
+      "name": "levitation/dropdown",
+      "pass": true
+    },
+    {
+      "name": "levitation/form",
+      "pass": true
+    },
+    {
+      "name": "levitation/loading",
+      "pass": true
+    },
+    {
+      "name": "levitation/login",
+      "pass": true
+    },
+    {
+      "name": "levitation/menu",
+      "pass": true
+    },
+    {
+      "name": "levitation/modal",
+      "pass": true
+    },
+    {
+      "name": "levitation/pagination",
+      "pass": true
+    },
+    {
+      "name": "levitation/rating",
+      "pass": true
+    },
+    {
+      "name": "levitation/skeleton",
+      "pass": true
+    },
+    {
+      "name": "levitation/steps",
+      "pass": true
+    },
+    {
+      "name": "levitation/timeline",
+      "pass": true
+    },
+    {
+      "name": "levitation/timepicker",
+      "pass": true
+    },
+    {
+      "name": "levitation/toast",
+      "pass": true
+    },
+    {
+      "name": "levitation/tooltip",
+      "pass": true
+    },
+    {
+      "name": "levitation/transfer",
+      "pass": true
+    },
+    {
+      "name": "levitation/tree",
+      "pass": true
+    },
+    {
+      "name": "levitation/upload",
+      "pass": true
+    },
+    {
+      "name": "levitation real selection animation",
+      "pass": true
+    },
+    {
+      "name": "levitation rotary pointer drag",
+      "pass": true
+    },
+    {
+      "name": "levitation Shift fine rotary drag",
+      "pass": true
+    },
+    {
+      "name": "levitation disabled switch",
+      "pass": true
+    },
+    {
+      "name": "levitation reset slider",
+      "pass": true
+    },
+    {
+      "name": "theme switch retains slider value",
+      "pass": true
+    },
+    {
+      "name": "reduced motion disables WAAPI feedback",
+      "pass": true
+    },
+    {
+      "name": "obsidian mobile bounds 390",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d mobile bounds 390",
+      "pass": true
+    },
+    {
+      "name": "levitation mobile bounds 390",
+      "pass": true
+    },
+    {
+      "name": "obsidian mobile bounds 320",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d mobile bounds 320",
+      "pass": true
+    },
+    {
+      "name": "levitation mobile bounds 320",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    }
+  ],
+  "passed": 154,
+  "total": 154,
+  "errors": [],
+  "screenshots": [
+    "tests/material-studio-visual/obsidian-desktop.png",
+    "tests/material-studio-visual/porcelain-3d-desktop.png",
+    "tests/material-studio-visual/levitation-desktop.png",
+    "tests/material-studio-visual/obsidian-mobile.png",
+    "tests/material-studio-visual/porcelain-3d-mobile.png",
+    "tests/material-studio-visual/levitation-mobile.png"
+  ]
+}

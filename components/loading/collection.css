@@ -1,0 +1,7 @@
+.candy-loading[data-variant="porcelain"] i{border:6px double #285c99;border-right-color:transparent}
+.candy-loading[data-variant="glass-cut"] i{border:0;border-radius:6px;background:linear-gradient(135deg,#fff,#6fa8c9);box-shadow:0 3px 8px #527b9b55}
+.candy-loading[data-variant="arcade"] i{border:0;border-radius:0;background:conic-gradient(#302c43 25%,#ffe08a 0 50%,#302c43 0 75%,#ffe08a 0);animation:c10pixel 1s steps(4) infinite} @keyframes c10pixel{to{transform:rotate(360deg)}}
+.candy-loading[data-variant="pendulum"] i{border:0;border-radius:0;background:linear-gradient(90deg,transparent 45%,#526478 45% 55%,transparent 55%);transform-origin:top;animation:c10swing .8s ease-in-out infinite alternate} .candy-loading[data-variant="pendulum"] i:after{content:"";display:block;width:18px;height:18px;border-radius:50%;background:#526478;margin:22px auto} @keyframes c10swing{from{transform:rotate(-35deg)}to{transform:rotate(35deg)}}
+.candy-loading[data-variant="jelly"] i{border:0;background:radial-gradient(at 30% 20%,#fff,#e68ab9);animation:c09pulse .7s alternate infinite}
+.candy-loading[data-variant="scan"] i{width:55px;border:1px solid #42d9ed;border-radius:0;background:linear-gradient(transparent,#42d9ed,transparent);animation:c10scan 1s alternate infinite} @keyframes c10scan{from{background-position:0 -25px}to{background-position:0 25px}}
+@media(prefers-reduced-motion:reduce){.candy-loading[data-variant] i{animation:none}}

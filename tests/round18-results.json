@@ -1,0 +1,155 @@
+{
+  "checks": [
+    {
+      "name": "desktop catalog",
+      "ok": true,
+      "details": {
+        "components": 38,
+        "variants": 558
+      }
+    },
+    {
+      "name": "desktop lever keyboard/state",
+      "ok": true,
+      "details": "three-position, keyboard, disable, variant state"
+    },
+    {
+      "name": "desktop lever pointer drag",
+      "ok": true,
+      "details": "fast"
+    },
+    {
+      "name": "desktop webgl dial or fallback",
+      "ok": true,
+      "details": {
+        "renderer": "fallback",
+        "reentry": "fallback",
+        "value": 67
+      }
+    },
+    {
+      "name": "desktop responsive galleries",
+      "ok": true,
+      "details": "5 galleries no document overflow"
+    },
+    {
+      "name": "desktop destroy",
+      "ok": true,
+      "details": "clean"
+    },
+    {
+      "name": "tablet catalog",
+      "ok": true,
+      "details": {
+        "components": 38,
+        "variants": 558
+      }
+    },
+    {
+      "name": "tablet lever keyboard/state",
+      "ok": true,
+      "details": "three-position, keyboard, disable, variant state"
+    },
+    {
+      "name": "tablet lever pointer drag",
+      "ok": true,
+      "details": "fast"
+    },
+    {
+      "name": "tablet webgl dial or fallback",
+      "ok": true,
+      "details": {
+        "renderer": "fallback",
+        "reentry": "fallback",
+        "value": 67
+      }
+    },
+    {
+      "name": "tablet responsive galleries",
+      "ok": true,
+      "details": "5 galleries no document overflow"
+    },
+    {
+      "name": "tablet destroy",
+      "ok": true,
+      "details": "clean"
+    },
+    {
+      "name": "phone catalog",
+      "ok": true,
+      "details": {
+        "components": 38,
+        "variants": 558
+      }
+    },
+    {
+      "name": "phone lever keyboard/state",
+      "ok": true,
+      "details": "three-position, keyboard, disable, variant state"
+    },
+    {
+      "name": "phone lever pointer drag",
+      "ok": true,
+      "details": "fast"
+    },
+    {
+      "name": "phone webgl dial or fallback",
+      "ok": true,
+      "details": {
+        "renderer": "fallback",
+        "reentry": "fallback",
+        "value": 67
+      }
+    },
+    {
+      "name": "phone responsive galleries",
+      "ok": true,
+      "details": "5 galleries no document overflow"
+    },
+    {
+      "name": "phone destroy",
+      "ok": true,
+      "details": "clean"
+    },
+    {
+      "name": "small-phone catalog",
+      "ok": true,
+      "details": {
+        "components": 38,
+        "variants": 558
+      }
+    },
+    {
+      "name": "small-phone lever keyboard/state",
+      "ok": true,
+      "details": "three-position, keyboard, disable, variant state"
+    },
+    {
+      "name": "small-phone lever pointer drag",
+      "ok": true,
+      "details": "fast"
+    },
+    {
+      "name": "small-phone webgl dial or fallback",
+      "ok": true,
+      "details": {
+        "renderer": "fallback",
+        "reentry": "fallback",
+        "value": 67
+      }
+    },
+    {
+      "name": "small-phone responsive galleries",
+      "ok": true,
+      "details": "5 galleries no document overflow"
+    },
+    {
+      "name": "small-phone destroy",
+      "ok": true,
+      "details": "clean"
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "pageErrors": []
+}

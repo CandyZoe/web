@@ -1,0 +1,7 @@
+.candy-table[data-variant="porcelain"] .cd-body{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:18px 3px}
+.candy-table[data-variant="glass-cut"] .cd-body{background:linear-gradient(135deg,#ffffffd9,#b7d9efaa);color:#16465e;border:1px solid #fff;border-radius:16px;box-shadow:0 8px 18px #527b9a33;backdrop-filter:blur(8px)}
+.candy-table[data-variant="arcade"] .cd-body{background:#fff1ad;color:#302c43;border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-table[data-variant="matrix"] .cd-body{border:2px solid #52647c;border-radius:0;background:#e6edf5}
+.candy-table[data-variant="matrix"] td,.candy-table[data-variant=matrix] th{border:1px solid #aab7c8}
+.candy-table[data-variant="receipt"] .cd-body{border:2px dashed #a88d5e;border-radius:0;background:#fff1d3;font-family:monospace}
+.candy-table[data-variant="receipt"] th,.candy-table[data-variant=receipt] td{border-bottom:1px dashed #a88d5e}

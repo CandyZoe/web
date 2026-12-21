@@ -1,0 +1,18 @@
+/* 浮雕陶瓷 theme - independent dimensional variants for core components. */
+[data-candy-theme="porcelain-3d"]{--candy-bg:#e0e9eb;--candy-surface:#f9fcfb;--candy-text:#385668;--candy-accent:#4388a2;background:#e0e9eb;color:#385668}
+[data-candy-theme="porcelain-3d"] .candy{color:#385668}
+.candy-button[data-variant="porcelain-3d"] .candy-button-face{color:#2e6077;background:radial-gradient(ellipse at 25% 10%,#fff 20%,#dcecf0 50%,#a5c4d0);border:3px double #6397aa;border-radius:21px;transform:translateY(-5px);box-shadow:inset 2px 3px 4px #fff,0 7px 0 #86abbc,0 13px 17px #607e923c}
+.candy-input[data-variant="porcelain-3d"] input{background:linear-gradient(160deg,#fff,#d9e9eb);color:#385668;border:3px double #8eafbd;border-radius:18px;box-shadow:inset 1px 3px 2px #fff,0 5px 0 #a9c1c9;min-height:46px;font-size:16px}
+.candy-switch[data-variant="porcelain-3d"] .cc-mark{border:3px double #8aadb9;background:linear-gradient(#fff,#bdd2dc);box-shadow:inset 0 3px 4px #96afba,0 5px 0 #a0b9c6}
+.candy-switch[data-variant="porcelain-3d"] input:checked+.cc-mark{background:linear-gradient(#badfeb,#5b9bb6)}
+.candy-slider[data-variant="porcelain-3d"] input[type=range]{min-height:44px;accent-color:#4388a2;filter:drop-shadow(0 4px 2px #7b9cab66)}
+.candy-tabs[data-variant="porcelain-3d"] .cn-item{background:linear-gradient(#fff,#d5e6eb);border:2px double #83aaba;border-radius:16px 16px 4px 4px;box-shadow:0 5px 0 #a6bfc9;color:#385668;min-height:44px}
+.candy-tabs[data-variant="porcelain-3d"] .cn-item[aria-selected=true]{transform:translateY(4px);box-shadow:inset 0 2px 5px #8db0c2}
+.candy-progress[data-variant="porcelain-3d"] .cf-track{border:3px double #8fb2bd;border-radius:18px;background:linear-gradient(#d4e5e9,#fbffff);box-shadow:inset 0 3px 7px #99b4bf}
+.candy-progress[data-variant="porcelain-3d"] .cf-fill{border-radius:18px;background:linear-gradient(#c2edf5,#4f9bb4);box-shadow:inset 0 2px 2px #fff}
+.candy-card[data-variant="porcelain-3d"] .cc-front,.candy-card[data-variant="porcelain-3d"] .cc-back{background:linear-gradient(155deg,#fff,#d3e3e8)!important;color:#315668;border:3px double #7b9fb0;box-shadow:10px 13px 0 #aec6d2,0 22px 32px #738b9944;transform:perspective(1100px) rotateY(-2deg)}
+.candy-label[data-variant="porcelain-3d"] span{background:radial-gradient(ellipse at 25% 5%,#fff,#bfd8e2);color:#356b81;border:3px double #7fa9ba;box-shadow:inset 1px 3px 2px #fff,4px 7px 0 #a2bbc5;border-radius:16px}
+@media(max-width:600px){.candy-button[data-variant="porcelain-3d"] .candy-button-face,.candy-card[data-variant="porcelain-3d"] .cc-front{transform:none!important}}
+@media(prefers-reduced-motion:reduce){[data-candy-theme="porcelain-3d"] *,[data-candy-theme="porcelain-3d"] *:before,[data-candy-theme="porcelain-3d"] *:after{transition:none!important;animation:none!important}}
+
+[data-candy-theme="porcelain-3d"] .candy-radio .cc-choice,[data-candy-theme="porcelain-3d"] .candy-checkbox .cc-choice,[data-candy-theme="porcelain-3d"] .candy-switch .cc-title,[data-candy-theme="porcelain-3d"] .candy-slider .cc-title,[data-candy-theme="porcelain-3d"] .candy-tabs .cn-panel{color:#385668}

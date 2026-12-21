@@ -1,0 +1,38 @@
+{
+  "card": {
+    "machined-panel": "铣削金属面板",
+    "glass-vitrine": "玻璃展柜",
+    "floating-island": "磁浮数据岛",
+    "book-fold": "实体折叠书页"
+  },
+  "dial": {
+    "turbine": "涡轮传动旋钮",
+    "instrument-glass": "仪表玻璃旋钮",
+    "brass-watch": "黄铜钟表旋钮",
+    "orbital-core": "轨道能量旋钮"
+  },
+  "lever": {
+    "flight-deck": "飞行甲板拨杆",
+    "hydraulic": "液压杠杆",
+    "glass-capsule": "玻璃密封拨杆",
+    "console-switch": "控制台摇杆"
+  },
+  "carousel": {
+    "gallery-wall": "透视画廊",
+    "projector": "光学投影",
+    "floating-plates": "悬浮叠片",
+    "vinyl-deck": "唱片转盘"
+  },
+  "gauge": {
+    "watch-face": "钟表盘仪表",
+    "depth-meter": "深度压力表",
+    "orbital-meter": "环轨仪表",
+    "turbine-meter": "涡轮仪表"
+  },
+  "button": {
+    "piston": "气缸实体按钮",
+    "ceramic-key": "陶瓷琴键",
+    "glass-switch": "光学玻璃按钮",
+    "vault-key": "保险库按键"
+  }
+}

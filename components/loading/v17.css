@@ -1,0 +1,6 @@
+
+.candy-loading[data-variant=inkdrop] i{border:0;border-radius:67% 12% 69% 28%;background:#374437;animation:c17-breathe 1.3s ease-in-out infinite alternate}
+.candy-loading[data-variant=turbine] i{border:0;border-radius:50%;background:repeating-conic-gradient(#718295 0 25deg,#e3ebf2 25deg 42deg);outline:4px ridge #aab9c6}
+.candy-loading[data-variant=crystal] i{border:0;border-radius:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:conic-gradient(#dbeaff,#a7b9f2,#86e2f0,#fff,#dbeaff);animation:c09spin 1.5s linear infinite}
+.candy-loading[data-variant=bouncy] i{border:0;border-radius:45%;background:radial-gradient(at 30% 20%,#fff,#f7b5d7 42%,#c15b93);box-shadow:0 7px #a35487;animation:c17-breathe .7s cubic-bezier(.2,2,.4,1) infinite alternate}
+@keyframes c17-breathe{to{transform:scale(1.22,.8);opacity:.75}}

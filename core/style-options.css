@@ -1,0 +1,527 @@
+/* Overrides are opt-in by explicit key, never change untouched theme defaults.
+   Material colors retain three different lighting profiles; all values are held on each root. */
+.candy[data-candy-style]{--cu-material:linear-gradient(155deg,color-mix(in srgb,var(--cu-background-color) 78%,white),var(--cu-background-color) 42%,color-mix(in srgb,var(--cu-background-color) 66%,black));--cu-shadow:0 var(--cu-depth,4px) 0 color-mix(in srgb,var(--cu-background-color,var(--pm-panel,#778694)) 42%,#111),0 calc(var(--cu-depth,4px)*2 + 3px) calc(var(--cu-depth,4px)*3 + 5px) #0005}
+.candy[data-candy-style][data-variant=porcelain-3d]{--cu-material:radial-gradient(ellipse at 26% 12%,color-mix(in srgb,var(--cu-background-color) 42%,white),var(--cu-background-color) 53%,color-mix(in srgb,var(--cu-background-color) 70%,#789ba1));--cu-shadow:0 var(--cu-depth,4px) 0 color-mix(in srgb,var(--cu-background-color,var(--pm-panel,#dce4e4)) 65%,#869ba1),0 calc(var(--cu-depth,4px)*2 + 3px) calc(var(--cu-depth,4px)*3 + 5px) #385a612b}
+.candy[data-candy-style][data-variant=levitation]{--cu-material:radial-gradient(ellipse at 20% 0%,color-mix(in srgb,var(--cu-background-color) 72%,#a1f4f3),var(--cu-background-color) 48%,color-mix(in srgb,var(--cu-background-color) 73%,#071725));--cu-shadow:0 var(--cu-depth,4px) 0 #0b253a,0 calc(var(--cu-depth,4px)*2 + 3px) calc(var(--cu-depth,4px)*3 + 5px) #0613239c}
+.candy[data-candy-style~="backgroundColor"]{--pm-panel:var(--cu-background-color);--pm-hi:color-mix(in srgb,var(--cu-background-color) 70%,white);--pm-lo:color-mix(in srgb,var(--cu-background-color) 70%,black);--pm-key:var(--cu-material);--pm-shell:var(--cu-material);--pm-face:var(--cu-material)}
+.candy[data-candy-style~="accentColor"]{--pm-accent:var(--cu-accent-color);--pm-active:color-mix(in srgb,var(--cu-accent-color) 40%,var(--pm-panel,#e7edf0));--pm-glow:color-mix(in srgb,var(--cu-accent-color),transparent 65%);--candy-accent:var(--cu-accent-color);--c:var(--cu-accent-color);accent-color:var(--cu-accent-color)}
+.candy[data-candy-style~="textColor"]{--pm-text:var(--cu-text-color);--pm-muted:var(--cu-text-color);color:var(--cu-text-color)!important}
+.candy[data-candy-style~="borderColor"]{--pm-edge:var(--cu-border-color)}
+.candy[data-candy-style~="borderRadius"]{--pm-radius:var(--cu-border-radius);--pm-key-radius:var(--cu-border-radius);--pm-panel-radius:var(--cu-border-radius);--pm-inset-radius:var(--cu-border-radius)}
+.candy[data-candy-style~="depth"]{--pm-depth-size:var(--cu-depth);--pm-key-shadow:inset 0 1px var(--pm-shine,#fff5),var(--cu-shadow);--pm-surface-depth:var(--pm-key-shadow);--pm-raised:var(--pm-key-shadow)}
+.candy[data-candy-style~="glow"]{--pm-glow:color-mix(in srgb,var(--pm-accent,#5d97c4) var(--cu-glow),transparent);--cu-glow-shadow:0 0 18px var(--pm-glow)}
+.candy[data-candy-style~="width"]{width:var(--cu-width)!important;max-width:100%!important;min-width:0}
+.candy[data-candy-style~="minHeight"]{min-height:var(--cu-min-height)!important}
+.candy[data-candy-style~="opacity"]{opacity:var(--cu-opacity)!important}
+.candy[data-candy-style~="motionDuration"]{--pm-speed:var(--cu-motion-duration);--pm-motion:var(--cu-motion-duration) cubic-bezier(.2,.75,.25,1)}
+.candy[data-candy-style~="motionDuration"] :is(button,input,select,textarea,.cc-inner,.cc-mark,.c17-surface,.c18-lever-shaft,.c18-lever-handle,.cg-needle,.cf-fill,.cn-item,.candy-acc-body,.cd-slide,.cf-panel,.cf-toast,.cf-tip,.ct-item,.c19-sk-content){transition-duration:var(--cu-motion-duration)!important}
+.candy[data-candy-style~="motionDuration"] :is(.cn-panel,.cn-options,.cn-sub,.candy-acc-body,.cd-slide,.cf-panel,.cf-toast,.cf-tip,.ccas-col,.cd-file,.c19-sk-content){animation-duration:var(--cu-motion-duration)!important}
+.candy[data-candy-custom-motion="off"] *,.candy[data-candy-custom-motion="off"] *::before,.candy[data-candy-custom-motion="off"] *::after{transition:none!important;animation:none!important}
+.candy[data-candy-style~="fontSize"],.candy[data-candy-style~="fontSize"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){font-size:var(--cu-font-size)!important}
+.candy[data-candy-style~="fontWeight"],.candy[data-candy-style~="fontWeight"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){font-weight:var(--cu-font-weight)!important}
+.candy[data-candy-style~="fontFamily"],.candy[data-candy-style~="fontFamily"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){font-family:var(--cu-font-family)!important}
+.candy[data-candy-style~="lineHeight"],.candy[data-candy-style~="lineHeight"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){line-height:var(--cu-line-height)!important}
+.candy[data-candy-style~="letterSpacing"],.candy[data-candy-style~="letterSpacing"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){letter-spacing:var(--cu-letter-spacing)!important}
+.candy[data-candy-style~="textColor"],.candy[data-candy-style~="textColor"] :is(button,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea,label,output,span:not(.cc-mark):not(.c19-rating-star),strong,small,p,h3,h4,dt,dd,td,th,time){color:var(--cu-text-color)!important}
+.candy.candy-button[data-candy-style~="backgroundColor"] .candy-button-face,
+.candy.candy-input[data-candy-style~="backgroundColor"] input:not([type=checkbox]),
+.candy.candy-dial[data-candy-style~="backgroundColor"] .c17-dial,
+.candy.candy-lever[data-candy-style~="backgroundColor"] .c18-lever,
+.candy.candy-segmented[data-candy-style~="backgroundColor"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="backgroundColor"] .cn-list,
+.candy.candy-tabs[data-candy-style~="backgroundColor"] .cn-panel,
+.candy.candy-select[data-candy-style~="backgroundColor"] select,
+.candy.candy-select[data-candy-style~="backgroundColor"] input[type=search],
+.candy.candy-label[data-candy-style~="backgroundColor"] >span,
+.candy.candy-card[data-candy-style~="backgroundColor"] .cc-front,
+.candy.candy-card[data-candy-style~="backgroundColor"] .cc-back,
+.candy.candy-table[data-candy-style~="backgroundColor"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="backgroundColor"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="backgroundColor"] .cn-list,
+.candy.candy-carousel[data-candy-style~="backgroundColor"] .cd-body,
+.candy.candy-cascader[data-candy-style~="backgroundColor"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="backgroundColor"],
+.candy.candy-datepicker[data-candy-style~="backgroundColor"] .cd-body,
+.candy.candy-daterange[data-candy-style~="backgroundColor"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="backgroundColor"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="backgroundColor"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="backgroundColor"] .cn-options,
+.candy.candy-form[data-candy-style~="backgroundColor"] .cd-body,
+.candy.candy-login[data-candy-style~="backgroundColor"] .cl-panel,
+.candy.candy-menu[data-candy-style~="backgroundColor"] .cn-list,
+.candy.candy-modal[data-candy-style~="backgroundColor"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="backgroundColor"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="backgroundColor"] button,
+.candy.candy-rating[data-candy-style~="backgroundColor"],
+.candy.candy-skeleton[data-candy-style~="backgroundColor"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="backgroundColor"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="backgroundColor"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="backgroundColor"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="backgroundColor"] .ctpick,
+.candy.candy-toast[data-candy-style~="backgroundColor"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="backgroundColor"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="backgroundColor"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="backgroundColor"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="backgroundColor"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="backgroundColor"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="backgroundColor"] .cd-drop{background:var(--cu-material)!important;}
+.candy.candy-button[data-candy-style~="borderColor"] .candy-button-face,
+.candy.candy-input[data-candy-style~="borderColor"] input:not([type=checkbox]),
+.candy.candy-checkbox[data-candy-style~="borderColor"] .cc-mark,
+.candy.candy-radio[data-candy-style~="borderColor"] .cc-mark,
+.candy.candy-switch[data-candy-style~="borderColor"] .cc-mark,
+.candy.candy-slider[data-candy-style~="borderColor"] output,
+.candy.candy-dial[data-candy-style~="borderColor"] .c17-dial,
+.candy.candy-lever[data-candy-style~="borderColor"] .c18-lever,
+.candy.candy-gauge[data-candy-style~="borderColor"] .cg-face,
+.candy.candy-segmented[data-candy-style~="borderColor"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="borderColor"] .cn-list,
+.candy.candy-tabs[data-candy-style~="borderColor"] .cn-panel,
+.candy.candy-select[data-candy-style~="borderColor"] select,
+.candy.candy-select[data-candy-style~="borderColor"] input[type=search],
+.candy.candy-progress[data-candy-style~="borderColor"] .cf-track,
+.candy.candy-label[data-candy-style~="borderColor"] >span,
+.candy.candy-card[data-candy-style~="borderColor"] .cc-front,
+.candy.candy-card[data-candy-style~="borderColor"] .cc-back,
+.candy.candy-table[data-candy-style~="borderColor"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="borderColor"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="borderColor"] .cn-list,
+.candy.candy-carousel[data-candy-style~="borderColor"] .cd-body,
+.candy.candy-cascader[data-candy-style~="borderColor"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="borderColor"],
+.candy.candy-datepicker[data-candy-style~="borderColor"] .cd-body,
+.candy.candy-daterange[data-candy-style~="borderColor"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="borderColor"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="borderColor"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="borderColor"] .cn-options,
+.candy.candy-form[data-candy-style~="borderColor"] .cd-body,
+.candy.candy-loading[data-candy-style~="borderColor"] i,
+.candy.candy-login[data-candy-style~="borderColor"] .cl-panel,
+.candy.candy-menu[data-candy-style~="borderColor"] .cn-list,
+.candy.candy-modal[data-candy-style~="borderColor"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="borderColor"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="borderColor"] button,
+.candy.candy-rating[data-candy-style~="borderColor"],
+.candy.candy-skeleton[data-candy-style~="borderColor"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="borderColor"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="borderColor"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="borderColor"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="borderColor"] .ctpick,
+.candy.candy-toast[data-candy-style~="borderColor"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="borderColor"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="borderColor"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="borderColor"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="borderColor"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="borderColor"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="borderColor"] .cd-drop{border-color:var(--cu-border-color)!important;}
+.candy.candy-button[data-candy-style~="borderWidth"] .candy-button-face,
+.candy.candy-input[data-candy-style~="borderWidth"] input:not([type=checkbox]),
+.candy.candy-checkbox[data-candy-style~="borderWidth"] .cc-mark,
+.candy.candy-radio[data-candy-style~="borderWidth"] .cc-mark,
+.candy.candy-switch[data-candy-style~="borderWidth"] .cc-mark,
+.candy.candy-slider[data-candy-style~="borderWidth"] output,
+.candy.candy-dial[data-candy-style~="borderWidth"] .c17-dial,
+.candy.candy-lever[data-candy-style~="borderWidth"] .c18-lever,
+.candy.candy-gauge[data-candy-style~="borderWidth"] .cg-face,
+.candy.candy-segmented[data-candy-style~="borderWidth"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="borderWidth"] .cn-list,
+.candy.candy-tabs[data-candy-style~="borderWidth"] .cn-panel,
+.candy.candy-select[data-candy-style~="borderWidth"] select,
+.candy.candy-select[data-candy-style~="borderWidth"] input[type=search],
+.candy.candy-progress[data-candy-style~="borderWidth"] .cf-track,
+.candy.candy-label[data-candy-style~="borderWidth"] >span,
+.candy.candy-card[data-candy-style~="borderWidth"] .cc-front,
+.candy.candy-card[data-candy-style~="borderWidth"] .cc-back,
+.candy.candy-table[data-candy-style~="borderWidth"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="borderWidth"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="borderWidth"] .cn-list,
+.candy.candy-carousel[data-candy-style~="borderWidth"] .cd-body,
+.candy.candy-cascader[data-candy-style~="borderWidth"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="borderWidth"],
+.candy.candy-datepicker[data-candy-style~="borderWidth"] .cd-body,
+.candy.candy-daterange[data-candy-style~="borderWidth"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="borderWidth"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="borderWidth"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="borderWidth"] .cn-options,
+.candy.candy-form[data-candy-style~="borderWidth"] .cd-body,
+.candy.candy-loading[data-candy-style~="borderWidth"] i,
+.candy.candy-login[data-candy-style~="borderWidth"] .cl-panel,
+.candy.candy-menu[data-candy-style~="borderWidth"] .cn-list,
+.candy.candy-modal[data-candy-style~="borderWidth"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="borderWidth"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="borderWidth"] button,
+.candy.candy-rating[data-candy-style~="borderWidth"],
+.candy.candy-skeleton[data-candy-style~="borderWidth"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="borderWidth"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="borderWidth"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="borderWidth"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="borderWidth"] .ctpick,
+.candy.candy-toast[data-candy-style~="borderWidth"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="borderWidth"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="borderWidth"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="borderWidth"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="borderWidth"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="borderWidth"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="borderWidth"] .cd-drop{border-width:var(--cu-border-width)!important;}
+.candy.candy-button[data-candy-style~="borderRadius"] .candy-button-face,
+.candy.candy-input[data-candy-style~="borderRadius"] input:not([type=checkbox]),
+.candy.candy-checkbox[data-candy-style~="borderRadius"] .cc-mark,
+.candy.candy-switch[data-candy-style~="borderRadius"] .cc-mark,
+.candy.candy-slider[data-candy-style~="borderRadius"] output,
+.candy.candy-dial[data-candy-style~="borderRadius"] .c17-dial,
+.candy.candy-lever[data-candy-style~="borderRadius"] .c18-lever,
+.candy.candy-segmented[data-candy-style~="borderRadius"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="borderRadius"] .cn-list,
+.candy.candy-tabs[data-candy-style~="borderRadius"] .cn-panel,
+.candy.candy-select[data-candy-style~="borderRadius"] select,
+.candy.candy-select[data-candy-style~="borderRadius"] input[type=search],
+.candy.candy-progress[data-candy-style~="borderRadius"] .cf-track,
+.candy.candy-label[data-candy-style~="borderRadius"] >span,
+.candy.candy-card[data-candy-style~="borderRadius"] .cc-front,
+.candy.candy-card[data-candy-style~="borderRadius"] .cc-back,
+.candy.candy-table[data-candy-style~="borderRadius"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="borderRadius"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="borderRadius"] .cn-list,
+.candy.candy-carousel[data-candy-style~="borderRadius"] .cd-body,
+.candy.candy-cascader[data-candy-style~="borderRadius"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="borderRadius"],
+.candy.candy-datepicker[data-candy-style~="borderRadius"] .cd-body,
+.candy.candy-daterange[data-candy-style~="borderRadius"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="borderRadius"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="borderRadius"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="borderRadius"] .cn-options,
+.candy.candy-form[data-candy-style~="borderRadius"] .cd-body,
+.candy.candy-login[data-candy-style~="borderRadius"] .cl-panel,
+.candy.candy-menu[data-candy-style~="borderRadius"] .cn-list,
+.candy.candy-modal[data-candy-style~="borderRadius"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="borderRadius"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="borderRadius"] button,
+.candy.candy-rating[data-candy-style~="borderRadius"],
+.candy.candy-skeleton[data-candy-style~="borderRadius"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="borderRadius"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="borderRadius"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="borderRadius"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="borderRadius"] .ctpick,
+.candy.candy-toast[data-candy-style~="borderRadius"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="borderRadius"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="borderRadius"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="borderRadius"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="borderRadius"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="borderRadius"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="borderRadius"] .cd-drop{border-radius:var(--cu-border-radius)!important;}
+.candy.candy-button[data-candy-style~="depth"] .candy-button-face,
+.candy.candy-input[data-candy-style~="depth"] input:not([type=checkbox]),
+.candy.candy-checkbox[data-candy-style~="depth"] .cc-mark,
+.candy.candy-radio[data-candy-style~="depth"] .cc-mark,
+.candy.candy-dial[data-candy-style~="depth"] .c17-dial,
+.candy.candy-lever[data-candy-style~="depth"] .c18-lever,
+.candy.candy-segmented[data-candy-style~="depth"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="depth"] .cn-list,
+.candy.candy-tabs[data-candy-style~="depth"] .cn-panel,
+.candy.candy-select[data-candy-style~="depth"] select,
+.candy.candy-select[data-candy-style~="depth"] input[type=search],
+.candy.candy-progress[data-candy-style~="depth"] .cf-track,
+.candy.candy-label[data-candy-style~="depth"] >span,
+.candy.candy-card[data-candy-style~="depth"] .cc-front,
+.candy.candy-card[data-candy-style~="depth"] .cc-back,
+.candy.candy-table[data-candy-style~="depth"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="depth"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="depth"] .cn-list,
+.candy.candy-carousel[data-candy-style~="depth"] .cd-body,
+.candy.candy-cascader[data-candy-style~="depth"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="depth"],
+.candy.candy-datepicker[data-candy-style~="depth"] .cd-body,
+.candy.candy-daterange[data-candy-style~="depth"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="depth"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="depth"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="depth"] .cn-options,
+.candy.candy-form[data-candy-style~="depth"] .cd-body,
+.candy.candy-login[data-candy-style~="depth"] .cl-panel,
+.candy.candy-menu[data-candy-style~="depth"] .cn-list,
+.candy.candy-modal[data-candy-style~="depth"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="depth"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="depth"] button,
+.candy.candy-rating[data-candy-style~="depth"],
+.candy.candy-skeleton[data-candy-style~="depth"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="depth"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="depth"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="depth"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="depth"] .ctpick,
+.candy.candy-toast[data-candy-style~="depth"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="depth"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="depth"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="depth"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="depth"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="depth"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="depth"] .cd-drop{box-shadow:inset 0 1px 1px #ffffff44,var(--cu-shadow)!important;}
+.candy.candy-button[data-candy-style~="glow"] .candy-button-face,
+.candy.candy-input[data-candy-style~="glow"] input:not([type=checkbox]),
+.candy.candy-checkbox[data-candy-style~="glow"] .cc-mark,
+.candy.candy-radio[data-candy-style~="glow"] .cc-mark,
+.candy.candy-switch[data-candy-style~="glow"] .cc-mark,
+.candy.candy-slider[data-candy-style~="glow"] output,
+.candy.candy-dial[data-candy-style~="glow"] .c17-dial,
+.candy.candy-lever[data-candy-style~="glow"] .c18-lever,
+.candy.candy-gauge[data-candy-style~="glow"] .cg-face,
+.candy.candy-segmented[data-candy-style~="glow"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="glow"] .cn-list,
+.candy.candy-tabs[data-candy-style~="glow"] .cn-panel,
+.candy.candy-select[data-candy-style~="glow"] select,
+.candy.candy-select[data-candy-style~="glow"] input[type=search],
+.candy.candy-progress[data-candy-style~="glow"] .cf-track,
+.candy.candy-label[data-candy-style~="glow"] >span,
+.candy.candy-card[data-candy-style~="glow"] .cc-front,
+.candy.candy-card[data-candy-style~="glow"] .cc-back,
+.candy.candy-table[data-candy-style~="glow"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="glow"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="glow"] .cn-list,
+.candy.candy-carousel[data-candy-style~="glow"] .cd-body,
+.candy.candy-cascader[data-candy-style~="glow"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="glow"],
+.candy.candy-datepicker[data-candy-style~="glow"] .cd-body,
+.candy.candy-daterange[data-candy-style~="glow"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="glow"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="glow"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="glow"] .cn-options,
+.candy.candy-form[data-candy-style~="glow"] .cd-body,
+.candy.candy-loading[data-candy-style~="glow"] i,
+.candy.candy-login[data-candy-style~="glow"] .cl-panel,
+.candy.candy-menu[data-candy-style~="glow"] .cn-list,
+.candy.candy-modal[data-candy-style~="glow"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="glow"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="glow"] button,
+.candy.candy-rating[data-candy-style~="glow"],
+.candy.candy-skeleton[data-candy-style~="glow"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="glow"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="glow"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="glow"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="glow"] .ctpick,
+.candy.candy-toast[data-candy-style~="glow"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="glow"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="glow"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="glow"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="glow"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="glow"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="glow"] .cd-drop{filter:drop-shadow(0 0 8px var(--pm-glow))!important;}
+.candy.candy-button[data-candy-style~="paddingX"] .candy-button-face,
+.candy.candy-input[data-candy-style~="paddingX"] input:not([type=checkbox]),
+.candy.candy-dial[data-candy-style~="paddingX"] .c17-dial,
+.candy.candy-lever[data-candy-style~="paddingX"] .c18-lever,
+.candy.candy-segmented[data-candy-style~="paddingX"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="paddingX"] .cn-list,
+.candy.candy-tabs[data-candy-style~="paddingX"] .cn-panel,
+.candy.candy-select[data-candy-style~="paddingX"] select,
+.candy.candy-select[data-candy-style~="paddingX"] input[type=search],
+.candy.candy-label[data-candy-style~="paddingX"] >span,
+.candy.candy-card[data-candy-style~="paddingX"] .cc-front,
+.candy.candy-card[data-candy-style~="paddingX"] .cc-back,
+.candy.candy-table[data-candy-style~="paddingX"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="paddingX"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="paddingX"] .cn-list,
+.candy.candy-carousel[data-candy-style~="paddingX"] .cd-body,
+.candy.candy-cascader[data-candy-style~="paddingX"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="paddingX"],
+.candy.candy-datepicker[data-candy-style~="paddingX"] .cd-body,
+.candy.candy-daterange[data-candy-style~="paddingX"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="paddingX"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="paddingX"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="paddingX"] .cn-options,
+.candy.candy-form[data-candy-style~="paddingX"] .cd-body,
+.candy.candy-login[data-candy-style~="paddingX"] .cl-panel,
+.candy.candy-menu[data-candy-style~="paddingX"] .cn-list,
+.candy.candy-modal[data-candy-style~="paddingX"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="paddingX"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="paddingX"] button,
+.candy.candy-rating[data-candy-style~="paddingX"],
+.candy.candy-skeleton[data-candy-style~="paddingX"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="paddingX"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="paddingX"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="paddingX"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="paddingX"] .ctpick,
+.candy.candy-toast[data-candy-style~="paddingX"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="paddingX"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="paddingX"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="paddingX"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="paddingX"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="paddingX"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="paddingX"] .cd-drop{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-checkbox[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-radio[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-switch[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-gauge[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-loading[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-slider[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-progress[data-candy-style~="paddingX"]{padding-inline:var(--cu-padding-x)!important;}
+.candy.candy-button[data-candy-style~="paddingY"] .candy-button-face,
+.candy.candy-input[data-candy-style~="paddingY"] input:not([type=checkbox]),
+.candy.candy-dial[data-candy-style~="paddingY"] .c17-dial,
+.candy.candy-lever[data-candy-style~="paddingY"] .c18-lever,
+.candy.candy-segmented[data-candy-style~="paddingY"] .c19-seg-track,
+.candy.candy-tabs[data-candy-style~="paddingY"] .cn-list,
+.candy.candy-tabs[data-candy-style~="paddingY"] .cn-panel,
+.candy.candy-select[data-candy-style~="paddingY"] select,
+.candy.candy-select[data-candy-style~="paddingY"] input[type=search],
+.candy.candy-label[data-candy-style~="paddingY"] >span,
+.candy.candy-card[data-candy-style~="paddingY"] .cc-front,
+.candy.candy-card[data-candy-style~="paddingY"] .cc-back,
+.candy.candy-table[data-candy-style~="paddingY"] .ctable14-viewport,
+.candy.candy-accordion[data-candy-style~="paddingY"] .candy-acc-row,
+.candy.candy-breadcrumb[data-candy-style~="paddingY"] .cn-list,
+.candy.candy-carousel[data-candy-style~="paddingY"] .cd-body,
+.candy.candy-cascader[data-candy-style~="paddingY"] .ccas-wrap,
+.candy.candy-colorpicker[data-candy-style~="paddingY"],
+.candy.candy-datepicker[data-candy-style~="paddingY"] .cd-body,
+.candy.candy-daterange[data-candy-style~="paddingY"] .cdrange,
+.candy.candy-descriptions[data-candy-style~="paddingY"] .cdesc-grid,
+.candy.candy-dropdown[data-candy-style~="paddingY"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="paddingY"] .cn-options,
+.candy.candy-form[data-candy-style~="paddingY"] .cd-body,
+.candy.candy-login[data-candy-style~="paddingY"] .cl-panel,
+.candy.candy-menu[data-candy-style~="paddingY"] .cn-list,
+.candy.candy-modal[data-candy-style~="paddingY"] .cf-trigger,
+.candy.candy-modal[data-candy-style~="paddingY"] .cf-panel,
+.candy.candy-pagination[data-candy-style~="paddingY"] button,
+.candy.candy-rating[data-candy-style~="paddingY"],
+.candy.candy-skeleton[data-candy-style~="paddingY"] .c19-sk-body,
+.candy.candy-skeleton[data-candy-style~="paddingY"] .c19-sk-content,
+.candy.candy-steps[data-candy-style~="paddingY"] .csteps-list,
+.candy.candy-timeline[data-candy-style~="paddingY"] .ct-item,
+.candy.candy-timepicker[data-candy-style~="paddingY"] .ctpick,
+.candy.candy-toast[data-candy-style~="paddingY"] .cf-trigger,
+.candy.candy-toast[data-candy-style~="paddingY"] .cf-toast,
+.candy.candy-tooltip[data-candy-style~="paddingY"] .cf-trigger,
+.candy.candy-tooltip[data-candy-style~="paddingY"] .cf-tip,
+.candy.candy-transfer[data-candy-style~="paddingY"] .ctran-panel,
+.candy.candy-tree[data-candy-style~="paddingY"] .ctree-wrap,
+.candy.candy-upload[data-candy-style~="paddingY"] .cd-drop{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-checkbox[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-radio[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-switch[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-gauge[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-loading[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-slider[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+.candy.candy-progress[data-candy-style~="paddingY"]{padding-block:var(--cu-padding-y)!important;}
+/* Explicit primary colors remain distinct from actual slider/selection/measurement values. */
+.candy.candy-button[data-candy-style~="width"] .candy-button-control,.candy.candy-button[data-candy-style~="width"] .candy-button-face{width:100%!important;min-width:0!important}
+.candy.candy-button[data-candy-style~="accentColor"] .candy-button-face{border-top-color:var(--cu-accent-color)!important}
+.candy:is(.candy-checkbox,.candy-radio,.candy-switch)[data-candy-style~="backgroundColor"] .cc-mark{background:var(--cu-material)!important}
+.candy:is(.candy-checkbox,.candy-radio,.candy-switch)[data-candy-style~="backgroundColor"] input:checked+.cc-mark{background:var(--pm-active,var(--cu-background-color))!important}
+.candy.candy-gauge[data-candy-style~="backgroundColor"] .cg-face{background:repeating-conic-gradient(from -120deg,var(--pm-accent,#9acbdf) 0 1.3deg,transparent 1.3deg 15deg),var(--cu-material)!important}
+.candy.candy-gauge[data-candy-style~="backgroundColor"] .cg-face:before{background:var(--cu-material)!important}
+.candy.candy-slider[data-candy-style~="backgroundColor"]{--pm-well:var(--cu-background-color)}
+.candy.candy-progress[data-candy-style~="backgroundColor"] .cf-track{background:var(--cu-background-color)!important}
+.candy.candy-progress[data-candy-style~="accentColor"] .cf-fill{background:linear-gradient(180deg,#ffffff60,transparent 55%),var(--cu-accent-color)!important}
+.candy.candy-loading[data-candy-style~="backgroundColor"] i{background-color:var(--cu-background-color)!important;background-image:radial-gradient(circle at 25% 20%,#ffffff60,transparent 60%)!important}
+.candy.candy-loading[data-candy-style~="accentColor"] i{border-color:var(--cu-accent-color)!important}
+.candy.candy-loading[data-candy-style~="accentColor"] i:before,.candy.candy-loading[data-candy-style~="accentColor"] i:after{border-color:var(--cu-accent-color)!important}
+.candy.candy-steps[data-candy-style~="accentColor"] .csteps-index{border-color:var(--cu-accent-color)!important}
+.candy.candy-label[data-candy-style~="accentColor"] span{color:var(--cu-accent-color)}
+.candy.candy-button[data-candy-style~="buttonHeight"] .candy-button-face{min-height:var(--cu-button-height)!important}
+.candy.candy-button[data-candy-style~="pressDepth"]{--pm-key-travel:var(--cu-press-depth)}
+.candy.candy-button[data-candy-style~="pressDepth"] button:not(:disabled):active .candy-button-face{transform:translateY(var(--cu-press-depth))!important}
+.candy:is(.candy-checkbox,.candy-radio)[data-candy-style~="markSize"] .cc-mark{width:var(--cu-mark-size)!important;height:var(--cu-mark-size)!important;flex-shrink:0}
+.candy.candy-checkbox[data-candy-style~="markSize"] .cc-mark:after{inset:15% 32% 24% 29%!important}
+.candy.candy-radio[data-candy-style~="markSize"] .cc-mark:after{inset:25%!important}
+.candy.candy-switch:is([data-candy-style~="switchWidth"],[data-candy-style~="switchHeight"]){--cu-switch-w:max(var(--cu-switch-width,70px),calc(var(--cu-switch-height,35px) + 12px));--cu-switch-h:var(--cu-switch-height,35px);--cu-switch-thumb:calc(var(--cu-switch-h) - 10px)}
+.candy.candy-switch:is([data-candy-style~="switchWidth"],[data-candy-style~="switchHeight"]) .cc-mark{width:var(--cu-switch-w)!important;height:var(--cu-switch-h)!important;flex-shrink:0}
+.candy.candy-switch:is([data-candy-style~="switchWidth"],[data-candy-style~="switchHeight"]) .cc-mark:after{width:var(--cu-switch-thumb)!important;height:var(--cu-switch-thumb)!important;inset:4px auto auto 5px!important;transform:none!important}
+.candy.candy-switch:is([data-candy-style~="switchWidth"],[data-candy-style~="switchHeight"]) input:checked+.cc-mark:after{transform:translateX(calc(var(--cu-switch-w) - var(--cu-switch-thumb) - 12px))!important}
+.candy.candy-slider[data-candy-style~="trackHeight"] input::-webkit-slider-runnable-track{height:var(--cu-track-height)!important}
+.candy.candy-slider[data-candy-style~="trackHeight"] input::-moz-range-track{height:var(--cu-track-height)!important}
+.candy.candy-slider:is([data-candy-style~="trackHeight"],[data-candy-style~="thumbSize"]) input::-webkit-slider-thumb{width:var(--cu-thumb-size,24px)!important;height:var(--cu-thumb-size,28px)!important;margin-top:calc((var(--cu-track-height,12px) - var(--cu-thumb-size,28px))/2 - 1px)!important}
+.candy.candy-slider[data-candy-style~="thumbSize"] input::-moz-range-thumb{width:var(--cu-thumb-size)!important;height:var(--cu-thumb-size)!important}
+.candy.candy-dial[data-candy-style~="diameter"] .c17-surface{width:min(var(--cu-diameter),100%)!important;max-width:100%;aspect-ratio:1}
+.candy.candy-gauge[data-candy-style~="diameter"] .cg-face{width:min(var(--cu-diameter),100%)!important;height:auto!important;aspect-ratio:1}
+.candy.candy-dial[data-candy-style~="needleWidth"] .c17-needle,.candy.candy-gauge[data-candy-style~="needleWidth"] .cg-needle{width:var(--cu-needle-width)!important;left:calc(50% - var(--cu-needle-width)/2)!important}
+.candy.candy-lever[data-candy-style~="handleSize"] .c18-lever-handle{width:var(--cu-handle-size)!important;height:var(--cu-handle-size)!important;left:calc(50% - var(--cu-handle-size)/2)!important}
+.candy.candy-progress[data-candy-style~="trackHeight"] .cf-track{height:var(--cu-track-height)!important;min-height:var(--cu-track-height)}
+.candy.candy-table[data-candy-style~="rowHeight"] tbody tr[data-rowid] td{height:var(--cu-row-height)!important}
+.candy.candy-table[data-candy-style~="headerHeight"] thead th{height:var(--cu-header-height)!important}
+.candy.candy-descriptions[data-candy-style~="rowHeight"] .cdesc-row{min-height:var(--cu-row-height)!important}
+.candy.candy-descriptions[data-candy-style~="labelWidth"] .cdesc-row{grid-template-columns:minmax(0,var(--cu-label-width)) minmax(0,1fr)!important}
+.candy.candy-datepicker[data-candy-style~="dayHeight"] .cd-calendar button{height:var(--cu-day-height)!important;min-height:var(--cu-day-height)!important;aspect-ratio:auto!important}
+.candy.candy-loading[data-candy-style~="spinnerSize"] i{width:var(--cu-spinner-size)!important;height:var(--cu-spinner-size)!important}
+.candy.candy-loading[data-candy-style~="cycleDuration"] i,.candy.candy-loading[data-candy-style~="cycleDuration"] i:before{animation-duration:var(--cu-cycle-duration)!important}
+.candy.candy-skeleton[data-candy-style~="cycleDuration"] .c19-sk-line{animation-duration:var(--cu-cycle-duration)!important}
+.candy.candy-skeleton[data-candy-style~="lineHeightPx"] .c19-sk-line{height:var(--cu-line-height-px)!important}
+.candy.candy-modal[data-candy-style~="dialogWidth"] .cf-panel{width:min(var(--cu-dialog-width),calc(100vw - 40px))!important}
+.candy.candy-pagination[data-candy-style~="pageSize"] button{height:var(--cu-page-size)!important;width:var(--cu-page-size)!important;min-width:var(--cu-page-size)!important;padding:0!important}
+.candy.candy-rating[data-candy-style~="starSize"] .c19-rating-star{font-size:var(--cu-star-size)!important}
+.candy.candy-steps[data-candy-style~="nodeSize"] .csteps-index{width:var(--cu-node-size)!important;height:var(--cu-node-size)!important}
+.candy.candy-toast[data-candy-style~="messageWidth"] .cf-toasts{width:min(var(--cu-message-width),100%);max-width:100%!important}
+.candy.candy-tooltip[data-candy-style~="tipWidth"] .cf-tip{max-width:min(var(--cu-tip-width),calc(100vw - 32px))!important;width:var(--cu-tip-width);white-space:normal}
+.candy.candy-colorpicker[data-candy-style~="swatchSize"] .color-palette button{width:var(--cu-swatch-size)!important;height:var(--cu-swatch-size)!important}
+.candy.candy-colorpicker[data-candy-style~="sampleHeight"] .color-sample{height:var(--cu-sample-height)!important}
+.candy.candy-cascader[data-candy-style~="columnWidth"] .ccas-col{flex-basis:var(--cu-column-width)!important;max-width:var(--cu-column-width)!important}
+.candy.candy-timepicker[data-candy-style~="readoutSize"] :is(output,input[type=number]){font-size:var(--cu-readout-size)!important}
+.candy.candy-login[data-candy-style~="buttonHeight"] button[type=submit]{min-height:var(--cu-button-height)!important}
+.candy.candy-input[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-input[data-candy-style~="fieldHeight"] select,
+.candy.candy-input[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-select[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-select[data-candy-style~="fieldHeight"] select,
+.candy.candy-select[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-daterange[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-daterange[data-candy-style~="fieldHeight"] select,
+.candy.candy-daterange[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-form[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-form[data-candy-style~="fieldHeight"] select,
+.candy.candy-form[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-login[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-login[data-candy-style~="fieldHeight"] select,
+.candy.candy-login[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-timepicker[data-candy-style~="fieldHeight"] input:not([type=checkbox]):not([type=radio]),
+.candy.candy-timepicker[data-candy-style~="fieldHeight"] select,
+.candy.candy-timepicker[data-candy-style~="fieldHeight"] textarea{min-height:var(--cu-field-height)!important;}
+.candy.candy-segmented[data-candy-style~="itemHeight"] .c19-seg-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-tabs[data-candy-style~="itemHeight"] .cn-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-accordion[data-candy-style~="itemHeight"] .candy-acc-head{min-height:var(--cu-item-height)!important;}
+.candy.candy-breadcrumb[data-candy-style~="itemHeight"] .cn-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-cascader[data-candy-style~="itemHeight"] .ccas-option{min-height:var(--cu-item-height)!important;}
+.candy.candy-dropdown[data-candy-style~="itemHeight"] .cn-trigger,
+.candy.candy-dropdown[data-candy-style~="itemHeight"] .cn-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-menu[data-candy-style~="itemHeight"] .cn-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-transfer[data-candy-style~="itemHeight"] .ctran-item{min-height:var(--cu-item-height)!important;}
+.candy.candy-segmented[data-candy-style~="itemGap"] .c19-seg-track{gap:var(--cu-item-gap)!important;}
+.candy.candy-tabs[data-candy-style~="itemGap"] .cn-list{gap:var(--cu-item-gap)!important;}
+.candy.candy-accordion[data-candy-style~="itemGap"]{gap:var(--cu-item-gap)!important;}
+.candy.candy-breadcrumb[data-candy-style~="itemGap"] .cn-list{gap:var(--cu-item-gap)!important;}
+.candy.candy-datepicker[data-candy-style~="itemGap"] .cd-calendar{gap:var(--cu-item-gap)!important;}
+.candy.candy-form[data-candy-style~="itemGap"] form{gap:var(--cu-item-gap)!important;}
+.candy.candy-menu[data-candy-style~="itemGap"] .cn-list{gap:var(--cu-item-gap)!important;}
+.candy.candy-pagination[data-candy-style~="itemGap"]{gap:var(--cu-item-gap)!important;}
+.candy.candy-rating[data-candy-style~="itemGap"] .c19-rating-track{gap:var(--cu-item-gap)!important;}
+.candy.candy-timeline[data-candy-style~="itemGap"] .ct-list{gap:var(--cu-item-gap)!important;}
+.candy.candy-card[data-candy-style~="cardHeight"] .cc-front,
+.candy.candy-card[data-candy-style~="cardHeight"] .cc-back{min-height:var(--cu-card-height)!important;}
+.candy.candy-carousel[data-candy-style~="slideHeight"] .cd-slide{min-height:var(--cu-slide-height)!important;}
+.candy.candy-transfer[data-candy-style~="listHeight"] .ctran-list{min-height:var(--cu-list-height)!important;}
+.candy.candy-upload[data-candy-style~="dropHeight"] .cd-drop{min-height:var(--cu-drop-height)!important;}
+
+/* Preserve mechanical state distinctions when the physical dimensions are overridden. */
+.candy.candy-button[data-candy-style~="depth"] button:not(:disabled):active .candy-button-face,.candy:is(.candy-checkbox,.candy-radio)[data-candy-style~="depth"] input:checked+.cc-mark,.candy.candy-pagination[data-candy-style~="depth"] button[aria-current=page]{box-shadow:var(--pm-key-active,inset 0 2px 6px #0005)!important}
+.candy.candy-pagination[data-candy-style~="backgroundColor"] button[aria-current=page]{background:var(--pm-active,var(--cu-background-color))!important}
+.candy.candy-loading[data-candy-style~="depth"] i,.candy.candy-switch[data-candy-style~="depth"] .cc-mark:after{box-shadow:var(--cu-shadow)!important}
+.candy.candy-card[data-candy-custom-motion="off"]:not(.cc-flipped) .cc-inner{transform:none!important}
+.candy.candy-slider[data-candy-style~="glow"] input[type=range]{filter:drop-shadow(0 0 7px var(--pm-glow))}
+.candy.candy-slider[data-candy-style~="borderRadius"] input::-webkit-slider-runnable-track{border-radius:var(--cu-border-radius)!important}
+.candy.candy-slider[data-candy-style~="borderRadius"] input::-moz-range-track{border-radius:var(--cu-border-radius)!important}
+.candy.candy-slider[data-candy-style~="borderWidth"] input::-webkit-slider-runnable-track{border-width:var(--cu-border-width)!important}
+.candy.candy-slider[data-candy-style~="borderWidth"] input::-moz-range-track{border-width:var(--cu-border-width)!important}
+/* Component-specific color channels. These are state colors, not root recoloring. */
+.candy.candy-button[data-candy-style~="hoverColor"] button:not(:disabled):hover:not(:active) .candy-button-face{background:linear-gradient(155deg,color-mix(in srgb,var(--cu-hover-color) 75%,white),var(--cu-hover-color) 62%,color-mix(in srgb,var(--cu-hover-color) 75%,black))!important}
+.candy.candy-button[data-candy-style~="pressedColor"] button:not(:disabled):active .candy-button-face{background:linear-gradient(180deg,color-mix(in srgb,var(--cu-pressed-color) 70%,black),var(--cu-pressed-color))!important}
+.candy.candy-button[data-candy-style~="disabledColor"] button:disabled .candy-button-face{background:linear-gradient(150deg,var(--cu-disabled-color),color-mix(in srgb,var(--cu-disabled-color) 70%,black))!important}
+.candy:is(.candy-checkbox,.candy-radio,.candy-switch)[data-candy-style~="selectedColor"] input:checked+.cc-mark{background:var(--cu-selected-color)!important}
+.candy.candy-switch[data-candy-style~="thumbColor"] .cc-mark:after,.candy.candy-switch[data-candy-style~="thumbColor"] input:checked+.cc-mark:after{background:radial-gradient(ellipse at 30% 15%,color-mix(in srgb,var(--cu-thumb-color) 50%,white),var(--cu-thumb-color) 52%,color-mix(in srgb,var(--cu-thumb-color) 70%,black))!important}
+.candy.candy-slider[data-candy-style~="trackColor"]{--pm-well:var(--cu-track-color)}
+.candy.candy-slider[data-candy-style~="thumbColor"] input::-webkit-slider-thumb{background:radial-gradient(ellipse at 30% 15%,color-mix(in srgb,var(--cu-thumb-color) 50%,white),var(--cu-thumb-color) 55%,color-mix(in srgb,var(--cu-thumb-color) 70%,black))!important}
+.candy.candy-slider[data-candy-style~="thumbColor"] input::-moz-range-thumb{background:radial-gradient(ellipse at 30% 15%,color-mix(in srgb,var(--cu-thumb-color) 50%,white),var(--cu-thumb-color) 55%,color-mix(in srgb,var(--cu-thumb-color) 70%,black))!important}
+.candy.candy-dial[data-candy-style~="knobColor"] .c17-surface:before{background:radial-gradient(ellipse at var(--pm-glint-x,30%) var(--pm-glint-y,15%),color-mix(in srgb,var(--cu-knob-color) 48%,white),var(--cu-knob-color) 60%,color-mix(in srgb,var(--cu-knob-color) 65%,black))!important}
+.candy.candy-dial[data-candy-style~="needleColor"] .c17-needle,.candy.candy-gauge[data-candy-style~="needleColor"] .cg-needle{background:var(--cu-needle-color)!important}
+.candy.candy-lever[data-candy-style~="handleColor"] .c18-lever-handle{background:radial-gradient(ellipse at var(--pm-glint-x,30%) var(--pm-glint-y,15%),color-mix(in srgb,var(--cu-handle-color) 48%,white),var(--cu-handle-color) 60%,color-mix(in srgb,var(--cu-handle-color) 65%,black))!important}
+.candy.candy-table[data-candy-style~="headerColor"] .ctable14-viewport table thead th{background:linear-gradient(155deg,color-mix(in srgb,var(--cu-header-color) 80%,white),var(--cu-header-color))!important}
+.candy.candy-table[data-candy-style~="rowColor"] .ctable14-viewport table tbody tr[data-rowid] td{background:var(--cu-row-color)!important}
+.candy.candy-table[data-candy-style~="selectedColor"] .ctable14-viewport table tbody tr[data-rowid]:has(input:checked) td{background:var(--cu-selected-color)!important}
+.candy.candy-table[data-candy-style~="rowColor"] .ctable14-viewport table tbody tr[data-rowid]:has(input:checked) td{background:var(--cu-selected-color,var(--pm-active,#bfdbe6))!important}
+.candy.candy-label[data-candy-style~="badgeHeight"]>span{display:inline-flex;align-items:center;min-height:var(--cu-badge-height)!important}

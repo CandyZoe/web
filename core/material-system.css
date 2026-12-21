@@ -1,0 +1,11 @@
+/* Shared physical material system (opt-in); applied consistently to controls within theme scopes. */
+.candy-theme,[data-candy-theme]{--candy-material-base:var(--candy-surface,#fff);--candy-material-edge:var(--candy-line,#d8e1ee);--candy-material-shine:#ffffffa8;--candy-material-shadow:#1b30451f;--candy-material-roughness:.34;--candy-material-depth:3px;--candy-material-glow:transparent;--candy-material-elevation:0 3px 0 var(--candy-material-edge),0 8px 17px var(--candy-material-shadow)}
+[data-candy-theme=industrial],[data-candy-theme=carbon],[data-candy-theme=obsidian]{--candy-material-depth:5px;--candy-material-roughness:.6;--candy-material-shine:#d5e2ec75;--candy-material-shadow:#030b1590;--candy-material-elevation:0 5px 0 var(--candy-material-edge),0 12px 22px var(--candy-material-shadow)}
+[data-candy-theme=ink],[data-candy-theme=paper],[data-candy-theme=botanical]{--candy-material-depth:2px;--candy-material-shine:#fff6e080;--candy-material-roughness:.92;--candy-material-shadow:#44371e2b}
+[data-candy-theme=porcelain],[data-candy-theme=porcelain-3d],[data-candy-theme=glass-cut],[data-candy-theme=levitation]{--candy-material-depth:4px;--candy-material-shine:#ffffffd6;--candy-material-roughness:.16;--candy-material-shadow:#20527845}
+[data-candy-theme=arcade],[data-candy-theme=blueprint]{--candy-material-depth:5px;--candy-material-roughness:.66;--candy-material-shadow:#101a2999}
+[data-candy-theme=nocturne],[data-candy-theme=aurora],[data-candy-theme=levitation]{--candy-material-glow:#57def533;--candy-material-shadow:#000b1799}
+[data-candy-theme=sakura],[data-candy-theme=sunset]{--candy-material-shine:#fffaf5e0;--candy-material-shadow:#7b37432b}
+.candy-theme .candy-button button,.candy-theme .candy-card,.candy-theme .candy-modal,.candy-theme .candy-gauge,[data-candy-theme] .candy-button button,[data-candy-theme] .candy-card{box-shadow:var(--candy-material-elevation);border-color:var(--candy-material-edge);}
+.candy-theme :is(.candy-button button,.candy-card,.candy-modal,.candy-gauge):focus-visible{outline:3px solid var(--candy-accent);outline-offset:3px}
+@media (pointer:coarse){.candy-theme :is(button,[role=button]){min-height:44px}}@media(prefers-reduced-motion:reduce){.candy-theme .candy *{transition-duration:.01ms!important}}

@@ -1,0 +1,663 @@
+{
+  "passed": 164,
+  "total": 164,
+  "checks": [
+    {
+      "name": "obsidian/button / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/input / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/checkbox / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/radio / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/switch / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/slider / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/dial / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/lever / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/gauge / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/segmented / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tabs / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/select / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/progress / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/label / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/card / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/table / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/accordion / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/breadcrumb / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/carousel / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/cascader / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/colorpicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/datepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/daterange / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/descriptions / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/dropdown / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/form / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/loading / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/login / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/menu / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/modal / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/pagination / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/rating / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/skeleton / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/steps / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/timeline / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/timepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/toast / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tooltip / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/transfer / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/tree / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "obsidian/upload / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/button / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/input / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/checkbox / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/radio / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/switch / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/slider / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/dial / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/lever / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/gauge / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/segmented / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tabs / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/select / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/progress / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/label / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/card / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/table / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/accordion / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/breadcrumb / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/carousel / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/cascader / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/colorpicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/datepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/daterange / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/descriptions / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/dropdown / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/form / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/loading / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/login / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/menu / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/modal / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/pagination / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/rating / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/skeleton / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/steps / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/timeline / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/timepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/toast / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tooltip / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/transfer / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/tree / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "porcelain-3d/upload / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/button / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/input / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/checkbox / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/radio / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/switch / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/slider / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/dial / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/lever / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/gauge / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/segmented / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/tabs / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/select / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/progress / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/label / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/card / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/table / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/accordion / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/breadcrumb / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/carousel / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/cascader / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/colorpicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/datepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/daterange / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/descriptions / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/dropdown / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/form / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/loading / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/login / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/menu / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/modal / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/pagination / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/rating / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/skeleton / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/steps / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/timeline / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/timepicker / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/toast / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/tooltip / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/transfer / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/tree / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "levitation/upload / actual style & reset",
+      "pass": true
+    },
+    {
+      "name": "button backgroundImage / computed: radial-gradient(at 20% 0%, color(srgb 0.69349 0.378039 0.472941), rgb(183, 39, 73) 48%, color(srgb 0.531294 0.136 0.248157))",
+      "pass": true
+    },
+    {
+      "name": "button fontSize / computed: 23px",
+      "pass": true
+    },
+    {
+      "name": "button height / computed: 71px",
+      "pass": true
+    },
+    {
+      "name": "checkbox width / computed: 41px",
+      "pass": true
+    },
+    {
+      "name": "radio height / computed: 37px",
+      "pass": true
+    },
+    {
+      "name": "switch width / computed: 116px",
+      "pass": true
+    },
+    {
+      "name": "slider --cu-thumb-size / computed: 34px",
+      "pass": true
+    },
+    {
+      "name": "dial width / computed: 135px",
+      "pass": true
+    },
+    {
+      "name": "lever width / computed: 46px",
+      "pass": true
+    },
+    {
+      "name": "gauge width / computed: 132px",
+      "pass": true
+    },
+    {
+      "name": "progress height / computed: 35px",
+      "pass": true
+    },
+    {
+      "name": "table height / computed: 55px",
+      "pass": true
+    },
+    {
+      "name": "rating fontSize / computed: 39px",
+      "pass": true
+    },
+    {
+      "name": "loading width / computed: 72px",
+      "pass": true
+    },
+    {
+      "name": "loading animationDuration / computed: 0.85s",
+      "pass": true
+    },
+    {
+      "name": "card height / computed: 260px",
+      "pass": true
+    },
+    {
+      "name": "colorpicker width / computed: 42px",
+      "pass": true
+    },
+    {
+      "name": "datepicker height / computed: 46px",
+      "pass": true
+    },
+    {
+      "name": "form height / computed: 56px",
+      "pass": true
+    },
+    {
+      "name": "pagination height / computed: 42px",
+      "pass": true
+    },
+    {
+      "name": "skeleton height / computed: 22px",
+      "pass": true
+    },
+    {
+      "name": "steps width / computed: 42px",
+      "pass": true
+    },
+    {
+      "name": "timepicker fontSize / computed: 28px",
+      "pass": true
+    },
+    {
+      "name": "upload height / computed: 180px",
+      "pass": true
+    },
+    {
+      "name": "button hover color applied",
+      "pass": true
+    },
+    {
+      "name": "button press color applied",
+      "pass": true
+    },
+    {
+      "name": "button disabled color applied",
+      "pass": true
+    },
+    {
+      "name": "dial needle color",
+      "pass": true
+    },
+    {
+      "name": "validation atomic",
+      "pass": true
+    },
+    {
+      "name": "style remains after theme change",
+      "pass": true
+    },
+    {
+      "name": "motion duration",
+      "pass": true
+    },
+    {
+      "name": "motion disabled",
+      "pass": true
+    },
+    {
+      "name": "material editor opened",
+      "pass": true
+    },
+    {
+      "name": "live code generated",
+      "pass": true
+    },
+    {
+      "name": "preview font updated",
+      "pass": true
+    },
+    {
+      "name": "apply to source instance",
+      "pass": true
+    },
+    {
+      "name": "code applies functional and style fields",
+      "pass": true
+    },
+    {
+      "name": "invalid code retains preview",
+      "pass": true
+    },
+    {
+      "name": "virtual rows adapt height and scroll offset",
+      "pass": true
+    },
+    {
+      "name": "mobile parameter dialog bounds",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,285 @@
+{
+  "results": [
+    {
+      "component": "input",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "tiles",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "drawer",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "timeline",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "sheet",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "receipt",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "flag",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "datepicker",
+      "variant": "agenda",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "upload",
+      "variant": "folder",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "carousel",
+      "variant": "vertical-reveal",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "table",
+      "variant": "cards-compact",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "ink-craft",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "cyber-frame",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "jelly",
+      "status": "pass"
+    },
+    {
+      "component": "form",
+      "variant": "horizontal",
+      "status": "pass"
+    }
+  ],
+  "pageErrors": []
+}

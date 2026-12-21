@@ -1,0 +1,167 @@
+{
+  "passed": 40,
+  "total": 40,
+  "checks": [
+    {
+      "name": "desktop catalog 41/720",
+      "ok": true
+    },
+    {
+      "name": "desktop triangle geometry",
+      "ok": true
+    },
+    {
+      "name": "desktop curation 3",
+      "ok": true
+    },
+    {
+      "name": "desktop curation controls",
+      "ok": true
+    },
+    {
+      "name": "desktop archival enabled",
+      "ok": true
+    },
+    {
+      "name": "desktop archival recovery",
+      "ok": true
+    },
+    {
+      "name": "desktop lever WebGL/fallback",
+      "ok": true
+    },
+    {
+      "name": "desktop lever state lifecycle",
+      "ok": true
+    },
+    {
+      "name": "desktop material token CSS loaded",
+      "ok": true
+    },
+    {
+      "name": "desktop no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "tablet catalog 41/720",
+      "ok": true
+    },
+    {
+      "name": "tablet triangle geometry",
+      "ok": true
+    },
+    {
+      "name": "tablet curation 3",
+      "ok": true
+    },
+    {
+      "name": "tablet curation controls",
+      "ok": true
+    },
+    {
+      "name": "tablet archival enabled",
+      "ok": true
+    },
+    {
+      "name": "tablet archival recovery",
+      "ok": true
+    },
+    {
+      "name": "tablet lever WebGL/fallback",
+      "ok": true
+    },
+    {
+      "name": "tablet lever state lifecycle",
+      "ok": true
+    },
+    {
+      "name": "tablet material token CSS loaded",
+      "ok": true
+    },
+    {
+      "name": "tablet no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "mobile catalog 41/720",
+      "ok": true
+    },
+    {
+      "name": "mobile triangle geometry",
+      "ok": true
+    },
+    {
+      "name": "mobile curation 3",
+      "ok": true
+    },
+    {
+      "name": "mobile curation controls",
+      "ok": true
+    },
+    {
+      "name": "mobile archival enabled",
+      "ok": true
+    },
+    {
+      "name": "mobile archival recovery",
+      "ok": true
+    },
+    {
+      "name": "mobile lever WebGL/fallback",
+      "ok": true
+    },
+    {
+      "name": "mobile lever state lifecycle",
+      "ok": true
+    },
+    {
+      "name": "mobile material token CSS loaded",
+      "ok": true
+    },
+    {
+      "name": "mobile no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "narrow catalog 41/720",
+      "ok": true
+    },
+    {
+      "name": "narrow triangle geometry",
+      "ok": true
+    },
+    {
+      "name": "narrow curation 3",
+      "ok": true
+    },
+    {
+      "name": "narrow curation controls",
+      "ok": true
+    },
+    {
+      "name": "narrow archival enabled",
+      "ok": true
+    },
+    {
+      "name": "narrow archival recovery",
+      "ok": true
+    },
+    {
+      "name": "narrow lever WebGL/fallback",
+      "ok": true
+    },
+    {
+      "name": "narrow lever state lifecycle",
+      "ok": true
+    },
+    {
+      "name": "narrow material token CSS loaded",
+      "ok": true
+    },
+    {
+      "name": "narrow no horizontal page overflow",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,3 @@
+/* Three new theme systems integrated into same CandyUI.theme API. */
+(function(){'use strict';const theme=CandyUI.theme,oldGet=theme.get.bind(theme),oldSet=theme.set.bind(theme),oldVariant=theme.variant.bind(theme);const added=['aurora','carbon','sakura'];let current=null;for(const id of added){if(!theme.names.includes(id))theme.names.push(id)}theme.get=function(){return current||oldGet()};theme.set=function(name){if(added.includes(name)){current=name;return name}current=null;return oldSet(name)};theme.variant=function(name){if(!current)return oldVariant(name);if(CandyUI[name]?.variants().includes(current))return current;const saved=oldGet();try{oldSet('modern');return oldVariant(name)||CandyUI[name]?.variants()[0]}finally{oldSet(saved)}};
+})();

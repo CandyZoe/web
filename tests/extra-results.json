@@ -1,0 +1,80 @@
+{
+  "results": [
+    {
+      "component": "button",
+      "variant": "seal",
+      "status": "pass"
+    },
+    {
+      "component": "accordion",
+      "variant": "ledger",
+      "status": "pass"
+    },
+    {
+      "component": "input",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "checkbox",
+      "variant": "rivet",
+      "status": "pass"
+    },
+    {
+      "component": "radio",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "switch",
+      "variant": "breaker",
+      "status": "pass"
+    },
+    {
+      "component": "slider",
+      "variant": "rail",
+      "status": "pass"
+    },
+    {
+      "component": "tabs",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "menu",
+      "variant": "ledger",
+      "status": "pass"
+    },
+    {
+      "component": "dropdown",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "breadcrumb",
+      "variant": "rail",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "ledger",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "ticket",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "tag",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "rail",
+      "status": "pass"
+    }
+  ],
+  "pageErrors": []
+}

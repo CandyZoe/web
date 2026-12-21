@@ -1,0 +1,2 @@
+.candy-table[data-variant="ledger"] td{background:#fff2d7;color:#655239;border-bottom:1px dashed #a68d67;border-radius:0}
+.candy-table[data-variant="terminal"] td{background:#172d3c;color:#a6f3cb;border:1px solid #526477;border-radius:0;font-family:monospace}

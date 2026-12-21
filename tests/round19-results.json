@@ -1,0 +1,147 @@
+{
+  "checks": [
+    {
+      "name": "desktop registry",
+      "ok": true,
+      "detail": 558
+    },
+    {
+      "name": "desktop scope themes and state",
+      "ok": true,
+      "detail": {
+        "color": "#934332",
+        "applied": "underline"
+      }
+    },
+    {
+      "name": "desktop preferences and renderer",
+      "ok": true,
+      "detail": {
+        "motion": "reduce",
+        "graphics": "fallback"
+      }
+    },
+    {
+      "name": "desktop mobile lab tools",
+      "ok": true,
+      "detail": "未检测到组件越界（页面 1440px）"
+    },
+    {
+      "name": "desktop responsive geometry",
+      "ok": true,
+      "detail": {
+        "pageWidth": 1440,
+        "viewportWidth": 1440,
+        "themePanels": 8
+      }
+    },
+    {
+      "name": "tablet registry",
+      "ok": true,
+      "detail": 558
+    },
+    {
+      "name": "tablet scope themes and state",
+      "ok": true,
+      "detail": {
+        "color": "#934332",
+        "applied": "underline"
+      }
+    },
+    {
+      "name": "tablet preferences and renderer",
+      "ok": true,
+      "detail": {
+        "motion": "reduce",
+        "graphics": "fallback"
+      }
+    },
+    {
+      "name": "tablet mobile lab tools",
+      "ok": true,
+      "detail": "未检测到组件越界（页面 820px）"
+    },
+    {
+      "name": "tablet responsive geometry",
+      "ok": true,
+      "detail": {
+        "pageWidth": 820,
+        "viewportWidth": 820,
+        "themePanels": 8
+      }
+    },
+    {
+      "name": "phone registry",
+      "ok": true,
+      "detail": 558
+    },
+    {
+      "name": "phone scope themes and state",
+      "ok": true,
+      "detail": {
+        "color": "#934332",
+        "applied": "underline"
+      }
+    },
+    {
+      "name": "phone preferences and renderer",
+      "ok": true,
+      "detail": {
+        "motion": "reduce",
+        "graphics": "fallback"
+      }
+    },
+    {
+      "name": "phone mobile lab tools",
+      "ok": true,
+      "detail": "未检测到组件越界（页面 390px）"
+    },
+    {
+      "name": "phone responsive geometry",
+      "ok": true,
+      "detail": {
+        "pageWidth": 390,
+        "viewportWidth": 390,
+        "themePanels": 8
+      }
+    },
+    {
+      "name": "narrow registry",
+      "ok": true,
+      "detail": 558
+    },
+    {
+      "name": "narrow scope themes and state",
+      "ok": true,
+      "detail": {
+        "color": "#934332",
+        "applied": "underline"
+      }
+    },
+    {
+      "name": "narrow preferences and renderer",
+      "ok": true,
+      "detail": {
+        "motion": "reduce",
+        "graphics": "fallback"
+      }
+    },
+    {
+      "name": "narrow mobile lab tools",
+      "ok": true,
+      "detail": "未检测到组件越界（页面 320px）"
+    },
+    {
+      "name": "narrow responsive geometry",
+      "ok": true,
+      "detail": {
+        "pageWidth": 320,
+        "viewportWidth": 320,
+        "themePanels": 8
+      }
+    }
+  ],
+  "passed": 20,
+  "total": 20,
+  "pageErrors": []
+}

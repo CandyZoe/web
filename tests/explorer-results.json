@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "test": "desktop component count",
+      "ok": true
+    },
+    {
+      "test": "desktop variant count",
+      "ok": true
+    },
+    {
+      "test": "desktop navigation mode",
+      "ok": true
+    },
+    {
+      "test": "desktop theme preview",
+      "ok": true
+    },
+    {
+      "test": "desktop inspector code",
+      "ok": true
+    },
+    {
+      "test": "desktop no overflow",
+      "ok": true
+    },
+    {
+      "test": "desktop library component link",
+      "ok": true
+    },
+    {
+      "test": "phone component count",
+      "ok": true
+    },
+    {
+      "test": "phone variant count",
+      "ok": true
+    },
+    {
+      "test": "phone navigation mode",
+      "ok": true
+    },
+    {
+      "test": "phone theme preview",
+      "ok": true
+    },
+    {
+      "test": "phone inspector code",
+      "ok": true
+    },
+    {
+      "test": "phone no overflow",
+      "ok": true
+    },
+    {
+      "test": "phone drawer",
+      "ok": true
+    },
+    {
+      "test": "phone library component link",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "passed": 15,
+  "total": 15
+}

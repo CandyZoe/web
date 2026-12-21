@@ -1,0 +1,115 @@
+{
+  "base_variants": 632,
+  "new_low": {
+    "segmented": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "rating": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "skeleton": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "lever": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "transfer": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "steps": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "cascader": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "daterange": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "timepicker": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ],
+    "descriptions": [
+      "vault",
+      "origami",
+      "holo3d",
+      "soft3d"
+    ]
+  },
+  "new_theme_variants": {
+    "button": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "input": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "switch": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "slider": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "tabs": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "progress": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "card": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ],
+    "label": [
+      "obsidian",
+      "porcelain-3d",
+      "levitation"
+    ]
+  },
+  "new_themes": {
+    "obsidian": "曜石仪表",
+    "porcelain-3d": "浮雕陶瓷",
+    "levitation": "磁悬浮舱"
+  },
+  "expected_variants": 696,
+  "expected_components": 41,
+  "expected_themes": 17
+}

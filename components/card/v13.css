@@ -1,0 +1,2 @@
+/* CandyUI 0.13 - distinct structural variants */
+ .candy-card[data-variant=stack-3d]{perspective:800px;transform:rotateX(3deg) rotateY(-4deg);filter:drop-shadow(8px 9px 0 #a5b7cc)}.candy-card[data-variant=origami-3d]{clip-path:polygon(0 0,83% 0,100% 20%,100% 100%,0 100%);background:#f4ebd7;border:2px solid #968163;box-shadow:inset -15px 12px 0 #d8c9ab}.candy-card[data-variant=holo]{background:#0b2037;color:#99f5f0;border:1px solid #3be3dd;box-shadow:0 0 16px #3be3dd77,inset 0 0 28px #146a7770}

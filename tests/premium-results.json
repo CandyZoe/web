@@ -1,0 +1,170 @@
+{
+  "checks": [
+    {
+      "name": "desktop 41 components",
+      "pass": true
+    },
+    {
+      "name": "desktop 696 variants",
+      "pass": true
+    },
+    {
+      "name": "desktop 17 themes",
+      "pass": true
+    },
+    {
+      "name": "desktop horizontal viewport",
+      "pass": true
+    },
+    {
+      "name": "desktop 17 theme cards",
+      "pass": true
+    },
+    {
+      "name": "desktop theme detail",
+      "pass": true
+    },
+    {
+      "name": "desktop live cards",
+      "pass": true
+    },
+    {
+      "name": "desktop premium selection",
+      "pass": true
+    },
+    {
+      "name": "desktop no page errors",
+      "pass": true
+    },
+    {
+      "name": "tablet 41 components",
+      "pass": true
+    },
+    {
+      "name": "tablet 696 variants",
+      "pass": true
+    },
+    {
+      "name": "tablet 17 themes",
+      "pass": true
+    },
+    {
+      "name": "tablet horizontal viewport",
+      "pass": true
+    },
+    {
+      "name": "tablet 17 theme cards",
+      "pass": true
+    },
+    {
+      "name": "tablet theme detail",
+      "pass": true
+    },
+    {
+      "name": "tablet live cards",
+      "pass": true
+    },
+    {
+      "name": "tablet premium selection",
+      "pass": true
+    },
+    {
+      "name": "tablet no page errors",
+      "pass": true
+    },
+    {
+      "name": "phone 41 components",
+      "pass": true
+    },
+    {
+      "name": "phone 696 variants",
+      "pass": true
+    },
+    {
+      "name": "phone 17 themes",
+      "pass": true
+    },
+    {
+      "name": "phone horizontal viewport",
+      "pass": true
+    },
+    {
+      "name": "phone 17 theme cards",
+      "pass": true
+    },
+    {
+      "name": "phone theme detail",
+      "pass": true
+    },
+    {
+      "name": "phone live cards",
+      "pass": true
+    },
+    {
+      "name": "phone premium selection",
+      "pass": true
+    },
+    {
+      "name": "phone no page errors",
+      "pass": true
+    },
+    {
+      "name": "narrow 41 components",
+      "pass": true
+    },
+    {
+      "name": "narrow 696 variants",
+      "pass": true
+    },
+    {
+      "name": "narrow 17 themes",
+      "pass": true
+    },
+    {
+      "name": "narrow horizontal viewport",
+      "pass": true
+    },
+    {
+      "name": "narrow 17 theme cards",
+      "pass": true
+    },
+    {
+      "name": "narrow theme detail",
+      "pass": true
+    },
+    {
+      "name": "narrow live cards",
+      "pass": true
+    },
+    {
+      "name": "narrow premium selection",
+      "pass": true
+    },
+    {
+      "name": "narrow no page errors",
+      "pass": true
+    },
+    {
+      "name": "distinct computed backgrounds",
+      "pass": true
+    },
+    {
+      "name": "distinct shadows",
+      "pass": true
+    },
+    {
+      "name": "new low variants mount",
+      "pass": true
+    }
+  ],
+  "passed": 39,
+  "total": 39,
+  "page_errors": [],
+  "styles": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

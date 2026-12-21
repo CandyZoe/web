@@ -1,0 +1,38 @@
+/* Independent, pointer-friendly dial; the range control remains keyboard accessible. */
+.candy-dial{--c17-accent:#6ce6b9;width:min(100%,260px);display:block;font:14px/1.4 system-ui;color:#263648;container-type:inline-size}
+.candy-dial .c17-dial{display:grid;justify-items:center;gap:10px;padding:18px;min-width:0;border-radius:16px;background:linear-gradient(135deg,#e8eff6,#c4d0df)}
+.candy-dial .c17-title{font-weight:700;letter-spacing:.08em;text-align:center}
+.candy-dial .c17-surface{position:relative;isolation:isolate;width:clamp(116px,62cqi,166px);aspect-ratio:1;border-radius:50%;cursor:grab;touch-action:none;outline-offset:6px;transform:translateZ(0);background:conic-gradient(#e7edf5,#78899e,#f5f7fa,#5d7186,#e7edf5);border:9px ridge #b0bed0;box-shadow:0 12px 18px #24374c48,inset 0 0 0 6px #3a4a60}
+.candy-dial .c17-surface:focus-visible{outline:3px solid #ff9c3d}
+.candy-dial .c17-surface:before{content:'';position:absolute;inset:13%;border-radius:inherit;background:radial-gradient(circle at 30% 20%,#f6f9fc,#8493a7 65%,#35475e);box-shadow:inset 0 1px 6px #fff6}
+.candy-dial .c17-needle{position:absolute;z-index:2;left:calc(50% - 3px);top:9%;height:27%;width:6px;border-radius:6px;background:var(--c17-accent);box-shadow:0 0 7px var(--c17-accent);transform-origin:50% 151%;transform:rotate(var(--c17-angle))}
+.candy-dial .c17-value{font:700 20px ui-monospace,monospace;max-width:100%;overflow-wrap:anywhere;background:#27384d;color:#a4f7d1;padding:5px 14px;border-radius:6px}
+.candy-dial .c17-range{display:block;width:100%;max-width:220px;min-height:44px;accent-color:#317b83;touch-action:pan-y}
+.candy-dial.c17-disabled{opacity:.5}.candy-dial.c17-disabled .c17-surface{cursor:not-allowed}
+.candy-dial[data-variant=inkstone] .c17-dial{background:#f1e9d6;border-radius:2px;color:#544d3d;border:2px solid #94846b}
+.candy-dial[data-variant=inkstone] .c17-surface{border:10px double #51483e;background:repeating-conic-gradient(#c9bea6 0 7deg,#ebe2ca 8deg 16deg);box-shadow:5px 7px 0 #a89d88}
+.candy-dial[data-variant=inkstone] .c17-surface:before{background:radial-gradient(ellipse,#353932 40%,#697367 90%);border-radius:40% 52% 46% 49%}
+.candy-dial[data-variant=inkstone] .c17-needle{--c17-accent:#b44b36;width:12px;left:calc(50% - 6px);height:21%;border-radius:2px 2px 70% 70%;filter:blur(.4px)}
+.candy-dial[data-variant=inkstone] .c17-value{background:none;color:#51483e;border-bottom:2px solid #51483e}
+.candy-dial[data-variant=crystal] .c17-dial{background:linear-gradient(120deg,#d3ebff,#e8d5f7,#b1e1e6)}
+.candy-dial[data-variant=crystal] .c17-surface{border:9px solid #fff9;clip-path:polygon(50% 0,85% 15%,100% 50%,85% 85%,50% 100%,15% 85%,0 50%,15% 15%);border-radius:4px;background:conic-gradient(from 30deg,#ffffffc7,#8ae8ffbb,#c68bffb3,#f5f7ff,#69b9ce,#fff);box-shadow:none}
+.candy-dial[data-variant=crystal] .c17-surface:before{background:radial-gradient(circle at 26% 24%,#fff,#91d7e4 55%,#507fa9)}
+.candy-dial[data-variant=crystal] .c17-needle{--c17-accent:#30426c}
+.candy-dial[data-variant=crystal] .c17-value{background:#ffffff94;color:#24445f;border:1px solid #fff}
+.candy-dial[data-variant=jelly] .c17-dial{background:#ffe6f2;color:#76385d;border:2px solid #f9bddc;border-radius:32px}
+.candy-dial[data-variant=jelly] .c17-surface{background:radial-gradient(circle at 25% 12%,#fff,#ffd8e8 35%,#df73ae);border:9px solid #fff9;box-shadow:0 10px 0 #b85f8d,inset 2px 4px 10px #fff;transition:transform .32s cubic-bezier(.2,2,.4,1)}
+.candy-dial[data-variant=jelly] .c17-surface:active{transform:scale(1.07,.91)}
+.candy-dial[data-variant=jelly] .c17-surface:before{background:radial-gradient(at 34% 23%,#fff,#f9b1d4 65%,#bc568c)}
+.candy-dial[data-variant=jelly] .c17-needle{--c17-accent:#9e2867}
+.candy-dial[data-variant=jelly] .c17-value{background:#f3bdd6;color:#7d305a;border-radius:30px}
+.candy-dial[data-variant=oscilloscope] .c17-dial{background:#0b2335;color:#75f5d8;border-radius:3px;border:2px solid #23e9d7}
+.candy-dial[data-variant=oscilloscope] .c17-surface{background:repeating-conic-gradient(#16445b 0 6deg,#071a29 6deg 12deg);border:6px solid #3c7687;box-shadow:inset 0 0 0 6px #071a29,0 0 19px #22ffc644}
+.candy-dial[data-variant=oscilloscope] .c17-surface:before{background:radial-gradient(circle,#092f3b,#031a26);box-shadow:inset 0 0 25px #1eecba55}
+.candy-dial[data-variant=oscilloscope] .c17-needle{--c17-accent:#40ffe0}
+.candy-dial[data-variant=oscilloscope] .c17-value{background:#041522;color:#75f5d8;border:1px solid #2feacc}
+.candy-dial[data-variant=porcelain] .c17-dial{background:#f3f8ff;border:3px double #2d62a0;border-radius:22px;color:#295994}
+.candy-dial[data-variant=porcelain] .c17-surface{background:repeating-conic-gradient(#fff 0 10deg,#8caedd 10deg 11deg,#fff 11deg 20deg);border:8px double #285c99;box-shadow:0 6px 0 #c4d8f0}
+.candy-dial[data-variant=porcelain] .c17-surface:before{background:radial-gradient(circle at 30% 20%,#fff,#e3eefb 63%,#6393cf)}
+.candy-dial[data-variant=porcelain] .c17-needle{--c17-accent:#285c99}.candy-dial[data-variant=porcelain] .c17-value{background:#fff;color:#285c99;border:2px solid #285c99}
+@media(pointer:coarse){.candy-dial .c17-surface{min-width:124px;min-height:124px}.candy-dial .c17-range{min-height:48px}}
+@media(prefers-reduced-motion:reduce){.candy-dial *{animation:none!important;transition:none!important}}

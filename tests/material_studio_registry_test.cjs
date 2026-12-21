@@ -1,0 +1,16 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const preview=fs.readFileSync(path.join(root,'material-studio.html'),'utf8');
+const links=[...html.matchAll(/(?:href|src)="([^"]+\.(?:css|js|html|md))"/g),...preview.matchAll(/(?:href|src)="([^"]+\.(?:css|js|html|md))"/g)];
+for(const [,file] of links)assert(fs.existsSync(path.join(root,file)),file);
+const context={console,document:{documentElement:{dataset:{}},dispatchEvent(){}},CustomEvent:function(){},matchMedia:()=>({matches:false}),innerWidth:1440};
+context.window=context;vm.createContext(context);
+for(const [,file] of html.matchAll(/<script src="([^"]+)"><\/script>/g)){if(file.startsWith('docs/'))continue;vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file});}
+const ui=context.CandyUI,types=ui.catalog().map(c=>c.name);
+assert.equal(ui.catalog().length,41);assert.equal(ui.catalog().reduce((n,c)=>n+c.variants.length,0),819);assert.equal(ui.theme.names.length,17);
+let checked=0;
+for(const theme of ['obsidian','porcelain-3d','levitation']){ui.theme.set(theme);for(const type of types){assert(ui[type].variants().includes(theme));assert.equal(ui.theme.variant(type),theme);assert(preview.includes('data-sample="'+type+'"'));checked++;}}
+let mapped=0;
+for(const id of ui.theme.names){ui.theme.set(id);for(const {name} of ui.catalog()){const variant=ui.theme.variant(name);assert(!variant||ui[name].variants().includes(variant),id+'/'+name);mapped++;}}
+console.log(JSON.stringify({components:41,variants:819,themes:17,premiumMappings:checked,themeMappingsChecked:mapped,resourceReferences:links.length,result:'PASS (registry and references only)'},null,2));

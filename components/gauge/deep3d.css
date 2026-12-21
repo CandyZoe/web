@@ -1,0 +1,7 @@
+
+.candy-gauge[data-variant="watch-face"] .cg-face{border:12px ridge #bd995b;background:repeating-conic-gradient(#d5b982 0 2deg,#faf0d5 2deg 18deg);box-shadow:inset 0 4px 15px #6b4d28aa,0 9px 0 #947546,0 17px 20px #533d2766}
+.candy-gauge[data-variant="depth-meter"] .cg-face{border:10px solid #b8ceda;background:radial-gradient(circle,#e9f9fb,#4898af);box-shadow:inset 0 5px #fff9,0 12px 0 #457a8c,0 20px 26px #1b52645e}
+.candy-gauge[data-variant="orbital-meter"] .cg-face{border:6px double #67e9ed;background:repeating-conic-gradient(#082c48 0 18deg,#105d74 19deg 20deg,#092a4b 21deg 30deg);box-shadow:0 0 22px #55eaff66,inset 0 0 24px #47bde95e}
+.candy-gauge[data-variant="turbine-meter"] .cg-face{border:12px ridge #748fa5;background:repeating-conic-gradient(#3e5467 0 10deg,#b4c1cd 11deg 18deg,#2e485e 19deg 30deg);box-shadow:inset 0 7px 14px #0d1d2a,0 8px 0 #526a7d,0 15px 27px #142b405c}
+
+@media(prefers-reduced-motion:reduce){.candy-gauge *{transition:none!important;animation:none!important}}

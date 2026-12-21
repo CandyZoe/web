@@ -1,0 +1,50 @@
+[
+  {
+    "component": "tree",
+    "added": [
+      "virtual",
+      "blueprint",
+      "metro"
+    ]
+  },
+  {
+    "component": "select",
+    "added": [
+      "command-grid",
+      "mechanical",
+      "ink-scroll"
+    ]
+  },
+  {
+    "component": "colorpicker",
+    "added": [
+      "porcelain-wheel",
+      "glass-lab",
+      "arcade-palette"
+    ]
+  },
+  {
+    "component": "card",
+    "added": [
+      "stack-3d",
+      "origami-3d",
+      "holo"
+    ]
+  },
+  {
+    "component": "timeline",
+    "added": [
+      "signal",
+      "ticket-track",
+      "pipeline"
+    ]
+  },
+  {
+    "component": "login",
+    "added": [
+      "holo-console",
+      "paper-folder",
+      "vault"
+    ]
+  }
+]

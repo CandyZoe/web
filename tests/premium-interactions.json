@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "segmented",
+      "pass": true
+    },
+    {
+      "name": "rating",
+      "pass": true
+    },
+    {
+      "name": "steps",
+      "pass": true
+    },
+    {
+      "name": "theme switch",
+      "pass": true
+    },
+    {
+      "name": "existing default stability",
+      "pass": true
+    }
+  ],
+  "passed": 5,
+  "total": 5
+}

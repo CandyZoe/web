@@ -1,0 +1,30 @@
+/* Responsive showcase: phone navigation drawer + tablet grid. */
+#mobileNavToggle,#navBackdrop{display:none}
+@media(max-width:1100px){.layout{grid-template-columns:195px minmax(0,1fr)}main{padding:20px}.hero{padding:25px}.stats{flex-wrap:wrap;gap:12px 22px}#gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}}
+@media(max-width:760px){
+  header{height:56px;padding:0 14px;gap:8px;position:sticky}
+  .brand{font-size:19px}.brand small{font-size:9px;letter-spacing:0}
+  #mobileNavToggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:1px solid #c8d3e5;border-radius:9px;background:#fff;font-size:22px;cursor:pointer}
+  .layout{display:block}
+  .layout>aside{display:block!important;position:fixed!important;top:56px;bottom:0;left:0;width:min(84vw,310px);max-height:none!important;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 14px;z-index:30;box-shadow:12px 0 35px #121e3a30;transform:translateX(-110%);transition:transform .22s ease;visibility:hidden}
+  body.mobile-nav-open .layout>aside{transform:translateX(0);visibility:visible}
+  .layout>aside small,.layout>aside a,.layout>aside p{display:block}
+  .layout>aside button{display:block;width:100%;min-height:44px;padding:12px 10px}
+  #navBackdrop{position:fixed;inset:56px 0 0;background:#0e1b3199;z-index:29}
+  body.mobile-nav-open #navBackdrop{display:block}
+  body.mobile-nav-open{overflow:hidden}
+  main{padding:12px;min-width:0}
+  .hero{padding:22px 18px;border-radius:12px}.hero h1{font-size:clamp(25px,7vw,39px)}
+  .stats{gap:8px 16px;flex-wrap:wrap}.stats b{font-size:20px}
+  .toolbar{flex-direction:column;align-items:stretch;margin:20px 0 10px;gap:7px}.toolbar h2{font-size:21px}.toolbar input{width:100%;min-height:44px;font-size:16px}
+  #gallery{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+  .tile{padding:11px}.stage{min-height:125px;overflow:auto;padding:9px}
+  .play{padding:13px}.controls{gap:10px}.controls label{flex-wrap:wrap}.controls select,.controls input[type=text]{min-height:44px;max-width:100%}
+  #preview{padding:12px;overflow:auto}.codebar button,.tile>button{min-height:44px}
+  pre{padding:12px;font-size:12px}
+}
+@media(max-width:400px){.brand small{display:none}.hero p{font-size:13px}.stats{gap:9px}.stage{min-height:140px}#gallery{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.layout>aside{transition:none}}
+
+/* Grid children cannot expand page width when a variant has an intrinsic min-width. */
+#gallery{min-width:0;max-width:100%;overflow:clip}#gallery>.tile{min-width:0;max-width:100%;overflow:hidden}#gallery .stage{min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}#preview{max-width:100%;overflow-x:auto}

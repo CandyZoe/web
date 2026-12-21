@@ -1,0 +1,4 @@
+.candy-gauge[data-variant="cyber"]{--v11-bg:#0c2736;--v11-accent:#43d9e9;--v11-fg:#b3faff;color:var(--v11-fg);font-family:monospace}
+.candy-gauge[data-variant="cyber"]{--gauge-accent:var(--v11-accent);background:var(--v11-bg);border:2px solid var(--v11-accent);padding:10px}.candy-gauge[data-variant="cyber"] .cg-face{color:var(--v11-fg)}
+.candy-gauge[data-variant="paper"]{--v11-bg:#fff0cf;--v11-accent:#96744d;--v11-fg:#674b33;color:var(--v11-fg);font-family:system-ui}
+.candy-gauge[data-variant="paper"]{--gauge-accent:var(--v11-accent);background:var(--v11-bg);border:2px solid var(--v11-accent);padding:10px}.candy-gauge[data-variant="paper"] .cg-face{color:var(--v11-fg)}

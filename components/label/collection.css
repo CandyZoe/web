@@ -1,0 +1,8 @@
+.candy-label[data-variant="ribbon"] span{border:0;border-radius:0;background:#355b83;color:white;clip-path:polygon(0 0,100% 0,90% 50%,100% 100%,0 100%,10% 50%);padding-inline:30px}
+.candy-label[data-variant="porcelain"] span{border:4px double #285c99;background:#fff;color:#285c99;border-radius:12px}
+.candy-label[data-variant="arcade"] span{border:3px solid #302c43;border-radius:0;background:#ffe08a;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-label[data-variant="glass-cut"] span{background:linear-gradient(135deg,#fff,#b9dcec);border:1px solid white;box-shadow:0 4px 12px #527b9b55;clip-path:polygon(10% 0,90% 0,100% 50%,90% 100%,10% 100%,0 50%)}
+.candy-label[data-variant="bookmark"] span{border:0;border-radius:0;background:#a33b32;color:white;padding-bottom:24px;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.candy-label[data-variant="outline"] span{background:transparent;border:2px solid currentColor;border-radius:3px}
+.candy-label[data-variant="jelly"] span{background:linear-gradient(#fff5fb,#efa8ce);border:1px solid white;box-shadow:0 4px #bd729a;color:#783c60}
+.candy-label[data-variant="terminal"] span{border-radius:0;background:#10291f;color:#a4f5b8;font-family:monospace;border:1px dashed currentColor} .candy-label[data-variant="terminal"] span:before{content:"[ ";} .candy-label[data-variant="terminal"] span:after{content:" ]";}

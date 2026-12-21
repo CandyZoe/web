@@ -1,0 +1,6 @@
+.candy-tree[data-variant="porcelain"] li>div{border:3px double #285c99;border-radius:9px;margin:4px;color:#285c99}
+.candy-tree[data-variant="glass-cut"] li>div{background:linear-gradient(135deg,#fff,#c4e0f2);border:1px solid white;border-radius:12px;margin:4px}
+.candy-tree[data-variant="arcade"] li>div{background:#ffe08a;border:2px solid #302c43;box-shadow:3px 3px #302c43;margin:6px}
+.candy-tree[data-variant="timeline"] ul{border-left:2px solid #8598ae} .candy-tree[data-variant="timeline"] li>div:before{content:"●";margin-left:-22px;color:#5268b0;align-self:center}
+.candy-tree[data-variant="ledger"] li>div{border-bottom:1px dashed #a58b65;background:#fff0d0}
+.candy-tree[data-variant="jelly"] li>div{border-radius:20px;background:linear-gradient(#fff,#f2bfd9);margin:5px;box-shadow:0 3px #d38bae}

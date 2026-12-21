@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "name": "gauge range",
+      "pass": true
+    },
+    {
+      "name": "pagination jump",
+      "pass": true
+    },
+    {
+      "name": "select search and multiple",
+      "pass": true
+    },
+    {
+      "name": "select grouping",
+      "pass": true
+    },
+    {
+      "name": "color palette",
+      "pass": true
+    },
+    {
+      "name": "theme mappings",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}

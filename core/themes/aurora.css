@@ -1,0 +1,21 @@
+/* Curated 极光光谱 Aurora family — variant-specific structure and surface treatment. */
+[data-candy-theme="aurora"]{--candy-bg:#09162e;--candy-surface:#162744;--candy-text:#eef5ff;--candy-muted:#335279;--candy-accent:#80f9da;--candy-line:#335279;--candy-radius:18px;--candy-elevation:0 8px 24px #08122695;background:var(--candy-bg);color:var(--candy-text)}
+[data-candy-theme="aurora"] .candy{color:var(--candy-text)}
+.candy-button[data-variant="aurora"] .candy-button-face{background:linear-gradient(130deg,#21355a,#2c3468 55%,#194f63);color:#eef5ff;border:2px solid #335279;box-shadow:0 8px 24px #08122695;min-height:44px;border-radius:18px;clip-path:polygon(0 15%,12% 0,90% 0,100% 25%,100% 88%,88% 100%,8% 100%,0 85%);text-shadow:none;letter-spacing:.045em}
+.candy-button[data-variant="aurora"] .candy-button-control:active .candy-button-face{transform:translateY(3px);box-shadow:0 2px 2px #0003}
+.candy-input[data-variant="aurora"] input{background:#162744;color:#eef5ff;border:2px solid #335279;border-radius:18px;min-height:44px;box-shadow:0 8px 24px #08122695;font-size:16px}
+.candy-input[data-variant="aurora"] .cc-title{color:#eef5ff;position:static;font-size:12px}
+.candy-switch[data-variant="aurora"] .cc-mark{background:#335279;border:2px solid #80f9da;border-radius:18px;box-shadow:0 8px 24px #08122695}
+.candy-switch[data-variant="aurora"] input:checked+.cc-mark{background:#80f9da}
+.candy-slider[data-variant="aurora"] input[type=range]{accent-color:#80f9da;min-height:44px}
+.candy-slider[data-variant="aurora"] output{background:#162744;color:#eef5ff;border:1px solid #335279;border-radius:18px}
+.candy-tabs[data-variant="aurora"] .cn-item{background:#162744;color:#eef5ff;border:1px solid #335279;border-radius:18px;box-shadow:none;min-height:44px}
+.candy-tabs[data-variant="aurora"] .cn-item[aria-selected=true]{background:#80f9da;color:#10243a;border-color:#80f9da;box-shadow:inset 0 -4px 0 #0003}
+.candy-progress[data-variant="aurora"] .cf-track{background:#335279;border-radius:18px;border:1px solid #80f9da}
+.candy-progress[data-variant="aurora"] .cf-fill{background:#80f9da;border-radius:18px}
+.candy-label[data-variant="aurora"] span{background:#162744;color:#eef5ff;border:2px solid #80f9da;border-radius:18px;box-shadow:0 8px 24px #08122695}
+.candy-card[data-variant="aurora"]{--c:#80f9da;--bg:#162744;--fg:#eef5ff;filter:drop-shadow(0 8px 24px #08122695)}
+
+.candy-button[data-variant=aurora] .candy-button-face{background-image:linear-gradient(125deg,#2e3e80,#12465b),linear-gradient(0deg,#a8ffdc,#fff);border-image:linear-gradient(120deg,#77fce3,#9365f2,#78cdf7) 1}.candy-tabs[data-variant=aurora] .cn-item[aria-selected=true]{background:linear-gradient(135deg,#3daea6,#765cba);color:#fff}.candy-progress[data-variant=aurora] .cf-fill{background:linear-gradient(90deg,#66d6e9,#9a65f2,#80f9da);box-shadow:0 0 11px #80f9da88}.candy-card[data-variant=aurora]{transform:perspective(650px) rotateX(3deg)}
+
+@media(prefers-reduced-motion:reduce){.candy-card[data-variant=aurora]{transition:none}}

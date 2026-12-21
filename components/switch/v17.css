@@ -1,0 +1,14 @@
+
+.candy-switch[data-variant=ink-brush] .cc-mark{width:68px;height:30px;border-radius:3px 16px 3px 16px;background:#e6d5b5;border:2px solid #786345}
+.candy-switch[data-variant=ink-brush] .cc-mark:after{width:21px;height:25px;inset:1px auto auto 2px;border-radius:6px 2px 12px 3px;background:linear-gradient(#343c32,#7c8573);box-shadow:2px 0 #b04635}
+.candy-switch[data-variant=ink-brush] input:checked+.cc-mark:after{transform:translateX(38px) rotate(15deg)}
+.candy-switch[data-variant=guarded] .cc-mark{width:67px;height:38px;background:#243247;border:6px ridge #b7c4d1;border-radius:4px}
+.candy-switch[data-variant=guarded] .cc-mark:after{inset:3px auto 3px 3px;width:25px;border-radius:1px;transform:skewY(-8deg);background:linear-gradient(90deg,#647789,#edf3fa,#526479);box-shadow:4px 0 #1b2736}
+.candy-switch[data-variant=guarded] input:checked+.cc-mark:after{transform:translateX(25px) skewY(8deg)}
+.candy-switch[data-variant=crystal-slide] .cc-mark{width:74px;height:35px;border-radius:0;clip-path:polygon(8% 0,92% 0,100% 50%,92% 100%,8% 100%,0 50%);background:linear-gradient(120deg,#ddf5ff,#94b9ed,#e8d4ff);border:2px solid #fff}
+.candy-switch[data-variant=crystal-slide] .cc-mark:after{inset:3px auto 3px 5px;width:26px;border-radius:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:linear-gradient(125deg,#fff,#7cd5ea,#6389bd)}
+.candy-switch[data-variant=crystal-slide] input:checked+.cc-mark:after{transform:translateX(34px)}
+.candy-switch[data-variant=bubble-pop] .cc-mark{width:72px;height:38px;border-radius:26px;background:linear-gradient(#ffeaf4,#eba5ce);box-shadow:inset 0 3px 8px #af568b66}
+.candy-switch[data-variant=bubble-pop] .cc-mark:after{width:30px;height:30px;inset:4px auto auto 4px;border-radius:50%;background:radial-gradient(circle at 32% 22%,#fff 8%,#ffd1ea 28%,#bf6096 90%);box-shadow:0 3px 5px #78345a55;transition:transform .3s cubic-bezier(.2,2,.4,1)}
+.candy-switch[data-variant=bubble-pop] input:checked+.cc-mark:after{transform:translateX(34px) scale(1.08,.92)}
+@media(pointer:coarse){.candy-switch[data-variant] .cc-label{min-height:44px}.candy-slider input[type=range]{min-height:44px}}

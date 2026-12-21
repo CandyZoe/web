@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "component": "modal",
+      "variant": "classic",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "flip",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "drawer",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "cyber",
+      "status": "pass"
+    },
+    {
+      "component": "modal",
+      "variant": "paper",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "banner",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "stack",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "stamp",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "pill",
+      "status": "pass"
+    },
+    {
+      "component": "toast",
+      "variant": "pixel",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "bubble",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "bracket",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "ink",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "glass",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "comic",
+      "status": "pass"
+    },
+    {
+      "component": "tooltip",
+      "variant": "terminal",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "bar",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "segments",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "ring",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "liquid",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "steps",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "dial",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "metal",
+      "status": "pass"
+    },
+    {
+      "component": "progress",
+      "variant": "ink",
+      "status": "pass"
+    }
+  ],
+  "pageErrors": []
+}

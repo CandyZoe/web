@@ -1,0 +1,6 @@
+.candy-progress[data-variant="porcelain"] .cf-track{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:18px 3px}
+.candy-progress[data-variant="porcelain"] .cf-fill{background:repeating-linear-gradient(45deg,#285c99 0 8px,#e1edf8 8px 12px)}
+.candy-progress[data-variant="glass-cut"] .cf-track{background:linear-gradient(135deg,#ffffffd9,#b7d9efaa);color:#16465e;border:1px solid #fff;border-radius:16px;box-shadow:0 8px 18px #527b9a33;backdrop-filter:blur(8px)}
+.candy-progress[data-variant="glass-cut"] .cf-fill{background:linear-gradient(#e7fbff,#429bc9);border-radius:12px}
+.candy-progress[data-variant="arcade"] .cf-track{background:#fff1ad;color:#302c43;border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;font-family:monospace}
+.candy-progress[data-variant="arcade"] .cf-fill{background:repeating-linear-gradient(90deg,#d96b35 0 10px,#fff1ad 10px 13px)}

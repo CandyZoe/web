@@ -1,0 +1,1 @@
+.candy-select{display:grid;gap:8px;width:100%}.candy-select input,.candy-select select{padding:8px;border:1px solid #aab8ca;border-radius:6px;min-width:0}.candy-select[data-variant=chips] output{background:#dce6ff;border-radius:14px;padding:6px}.candy-select[data-variant=grouped] select{border-left:5px solid #5268b0}

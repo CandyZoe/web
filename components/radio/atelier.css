@@ -1,0 +1,6 @@
+.candy-radio[data-variant="ink-craft"] .cc-mark{border:3px double #655746;border-radius:45% 55% 48% 52%;background:#f6eddb}
+.candy-radio[data-variant="ink-craft"] input:checked+.cc-mark:after{background:#a23c2d;border-radius:inherit}
+.candy-radio[data-variant="cyber-frame"] .cc-mark{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);background:#17364a;border:0}
+.candy-radio[data-variant="cyber-frame"] input:checked+.cc-mark:after{background:#52d8ed;border-radius:inherit}
+.candy-radio[data-variant="jelly"] .cc-mark{border-radius:50%;background:radial-gradient(circle at 30% 20%,white,#f5a8c9);box-shadow:0 3px #b66d95}
+.candy-radio[data-variant="jelly"] input:checked+.cc-mark:after{background:#b83b78;border-radius:inherit}

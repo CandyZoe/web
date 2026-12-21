@@ -1,0 +1,40 @@
+{
+  "version": "0.13.0",
+  "tests": [
+    {
+      "name": "457 registered variants and 30 modules",
+      "passed": true
+    },
+    {
+      "name": "tree multiple and text search preserve selected",
+      "passed": true
+    },
+    {
+      "name": "tree single selection remains supported",
+      "passed": true
+    },
+    {
+      "name": "cascade select three levels",
+      "passed": true
+    },
+    {
+      "name": "select old multi search",
+      "passed": true
+    },
+    {
+      "name": "color picker alpha and gradient",
+      "passed": true
+    },
+    {
+      "name": "latest variants lifecycle",
+      "passed": true
+    },
+    {
+      "name": "all theme variants exist",
+      "passed": true
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "pageErrors": []
+}

@@ -1,0 +1,92 @@
+{
+  "version": "0.16",
+  "checks": [
+    {
+      "name": "desktop catalog",
+      "pass": true
+    },
+    {
+      "name": "desktop viewport overflow home",
+      "pass": true
+    },
+    {
+      "name": "desktop component galleries fit viewport",
+      "pass": true
+    },
+    {
+      "name": "desktop core form/upload interactions",
+      "pass": true
+    },
+    {
+      "name": "tablet catalog",
+      "pass": true
+    },
+    {
+      "name": "tablet viewport overflow home",
+      "pass": true
+    },
+    {
+      "name": "tablet component galleries fit viewport",
+      "pass": true
+    },
+    {
+      "name": "tablet core form/upload interactions",
+      "pass": true
+    },
+    {
+      "name": "tablet steps touch target >=44px",
+      "pass": true
+    },
+    {
+      "name": "phone catalog",
+      "pass": true
+    },
+    {
+      "name": "phone viewport overflow home",
+      "pass": true
+    },
+    {
+      "name": "phone component galleries fit viewport",
+      "pass": true
+    },
+    {
+      "name": "phone mobile drawer",
+      "pass": true
+    },
+    {
+      "name": "phone core form/upload interactions",
+      "pass": true
+    },
+    {
+      "name": "phone steps touch target >=44px",
+      "pass": true
+    },
+    {
+      "name": "small-phone catalog",
+      "pass": true
+    },
+    {
+      "name": "small-phone viewport overflow home",
+      "pass": true
+    },
+    {
+      "name": "small-phone component galleries fit viewport",
+      "pass": true
+    },
+    {
+      "name": "small-phone mobile drawer",
+      "pass": true
+    },
+    {
+      "name": "small-phone core form/upload interactions",
+      "pass": true
+    },
+    {
+      "name": "small-phone steps touch target >=44px",
+      "pass": true
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "pageErrors": []
+}

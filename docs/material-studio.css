@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,-apple-system,sans-serif;background:#e6eceb;color:#1a3943}
+.studio-shell{min-height:100vh;background:var(--pm-bg);color:var(--pm-text);padding:28px clamp(18px,4vw,56px) 44px}
+.studio-inner{max-width:1240px;margin:auto}
+.studio-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:0 0 18px;border-bottom:1px solid var(--pm-edge)}
+.studio-brand{display:flex;align-items:center;gap:14px}.studio-brand strong{font-size:21px;letter-spacing:-1px}.studio-brand a{color:var(--pm-muted);text-decoration:none}
+.studio-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.studio-nav button,.studio-tools button{font:inherit;font-weight:600;background:var(--pm-panel);border:1px solid var(--pm-edge);color:var(--pm-text);padding:10px 15px;border-radius:8px;cursor:pointer;min-height:44px}.studio-nav button[aria-pressed=true]{border-color:var(--pm-accent);color:var(--pm-accent);box-shadow:inset 0 -2px var(--pm-accent)}
+.studio-heading{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:28px 0 22px}.studio-heading h1{font-size:clamp(26px,4vw,40px);margin:0;letter-spacing:-1px;font-weight:650}.studio-heading p{color:var(--pm-muted);margin:4px 0 0}.studio-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.studio-tools label{display:flex;align-items:center;gap:6px;color:var(--pm-muted)}.studio-tools input{accent-color:var(--pm-accent)}
+.studio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.studio-panel{min-width:0;border:1px solid var(--pm-edge);border-radius:calc(var(--pm-radius) + 3px);padding:19px;background:var(--pm-panel);box-shadow:0 4px 9px var(--pm-shadow)}
+.studio-panel h2{font-size:15px;font-weight:650;margin:0 0 14px;display:flex;align-items:center;justify-content:space-between}.studio-panel h2 small{color:var(--pm-muted);font:11px ui-monospace,monospace}.studio-stack{display:grid;gap:15px}.studio-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.studio-row>div{min-width:0}.studio-sample{min-width:0;width:100%}.studio-wide{grid-column:span 2}.studio-note{color:var(--pm-muted);font-size:12px;margin:10px 0 0}.studio-status{margin:18px 0 0;color:var(--pm-muted);font:13px ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--pm-edge);padding:14px 0}.studio-panel .candy-input,.studio-panel .candy-slider{max-width:none}.studio-panel .candy-card{width:100%}.studio-panel .candy-table input[type=search]{width:100%}
+@media(max-width:960px){.studio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.studio-shell{padding:18px 14px 25px}.studio-grid{grid-template-columns:1fr}.studio-wide{grid-column:auto}.studio-heading{margin:18px 0}.studio-nav{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.studio-nav button{padding:8px 4px;font-size:12px}.studio-panel{padding:16px}.studio-top{align-items:flex-start}.studio-heading h1{font-size:28px}}
+/* Full 41-component workbench. A category switch helps surface related controls. */
+.studio-filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.studio-filters button,.studio-demo-actions button{border:1px solid var(--pm-edge);background:var(--pm-panel);color:var(--pm-text);cursor:pointer;padding:9px 14px;font:inherit;border-radius:9px;min-height:40px}
+.studio-filters button[aria-pressed=true]{border-color:var(--pm-accent);color:var(--pm-accent);box-shadow:inset 0 -2px var(--pm-accent)}
+.studio-grid{align-items:start}
+.studio-panel[hidden]{display:none!important}
+.studio-panel:has([data-sample="tooltip"]){min-height:170px;padding-top:45px}
+.studio-panel .candy{max-width:100%}
+.studio-panel .candy-transfer{container-type:inline-size}
+.studio-demo-actions{display:flex;gap:8px;margin-top:15px;flex-wrap:wrap}
+.studio-demo-actions button:disabled{opacity:.5;cursor:not-allowed}
+.studio-panel [data-sample=button]{padding:4px}
+.studio-panel [data-sample=login] .candy-login{max-width:100%}
+.studio-panel [data-sample=table]{overflow-x:auto;padding-bottom:10px}
+@media(max-width:620px){.studio-filters{gap:5px}.studio-filters button{font-size:12px;padding:7px 9px}.studio-wide{grid-column:auto}}

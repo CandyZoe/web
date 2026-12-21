@@ -1,0 +1,5 @@
+/* Strengthened visual focus & mobile usability for dimensional variants. */
+.candy:is([data-variant="machined-panel"],[data-variant="glass-vitrine"],[data-variant="floating-island"],[data-variant="book-fold"],[data-variant="turbine"],[data-variant="flight-deck"]){min-width:0;max-width:100%}
+.candy :is(button,[role="slider"],input,select):focus-visible{outline:3px solid #47b6e4!important;outline-offset:4px}
+@media(max-width:680px){.sample-stage{overflow-x:clip}.candy-card .cc-front,.candy-card .cc-back{padding:15px}.candy-card[data-variant="machined-panel"] .cc-front,.candy-card[data-variant="floating-island"] .cc-front{box-shadow:4px 7px 0 #4a687c,8px 12px 15px #16273c44}.candy button,.candy [role="slider"]{touch-action:manipulation}}
+@media(prefers-reduced-motion:reduce){.candy-card .cc-inner{transition:none!important}.candy-card .cc-front,.candy-card .cc-back{transition:none!important}}

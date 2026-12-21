@@ -1,0 +1,6 @@
+.candy-radio[data-variant="porcelain"] .cc-mark{border:4px double #285c99;background:#f9fcff}
+.candy-radio[data-variant="glass-cut"] .cc-mark{border:1px solid #7eafc9;background:radial-gradient(at 25% 20%,white,#a3c8e0);box-shadow:0 2px 5px #45678955}
+.candy-radio[data-variant="arcade"] .cc-mark{border:3px solid #302c43;background:#ffdc77;box-shadow:3px 3px #302c43}
+.candy-radio[data-variant="hex"] .cc-mark{border:0;border-radius:0;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);background:#c6d6df}
+.candy-radio[data-variant="hex"] input:checked+.cc-mark{background:#285c99}.candy-radio[data-variant=hex] .cc-mark:after{background:white;border-radius:0}
+.candy-radio[data-variant="ribbon"] .cc-mark{border:0;border-radius:0;background:#d9c5a1;clip-path:polygon(0 0,100% 0,100% 100%,50% 75%,0 100%)}

@@ -1,0 +1,5 @@
+.candy-toast[data-variant="ink-craft"] .cf-toast{background:#f6eddb;border:0;border-left:7px solid #a23c2d;border-radius:0}
+.candy-toast[data-variant="cyber-frame"] .cf-toast{background:#102a3e;color:#b5f8ff;border:1px solid #42d9ed;border-left:8px solid #42d9ed}
+.candy-toast[data-variant="jelly"] .cf-toast{background:#fff0f7;border-radius:24px;border:2px solid #f0a9cb;box-shadow:0 4px #d78aa9}
+.candy-toast[data-variant="receipt"] .cf-toast{border-radius:0;border-block:3px dashed #a58c62;background:#fff3d4}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

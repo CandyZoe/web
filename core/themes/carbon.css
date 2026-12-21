@@ -1,0 +1,21 @@
+/* Curated 碳纤机能 Carbon family — variant-specific structure and surface treatment. */
+[data-candy-theme="carbon"]{--candy-bg:#171c20;--candy-surface:#2d353b;--candy-text:#f5f6f7;--candy-muted:#64737d;--candy-accent:#f2b54a;--candy-line:#64737d;--candy-radius:3px;--candy-elevation:4px 5px 0 #101519;background:var(--candy-bg);color:var(--candy-text)}
+[data-candy-theme="carbon"] .candy{color:var(--candy-text)}
+.candy-button[data-variant="carbon"] .candy-button-face{background:repeating-linear-gradient(135deg,#343d42 0 7px,#242b30 7px 14px);color:#f5f6f7;border:2px solid #64737d;box-shadow:4px 5px 0 #101519;min-height:44px;border-radius:3px;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));text-shadow:none;letter-spacing:.045em}
+.candy-button[data-variant="carbon"] .candy-button-control:active .candy-button-face{transform:translateY(3px);box-shadow:0 2px 2px #0003}
+.candy-input[data-variant="carbon"] input{background:#2d353b;color:#f5f6f7;border:2px solid #64737d;border-radius:3px;min-height:44px;box-shadow:4px 5px 0 #101519;font-size:16px}
+.candy-input[data-variant="carbon"] .cc-title{color:#f5f6f7;position:static;font-size:12px}
+.candy-switch[data-variant="carbon"] .cc-mark{background:#64737d;border:2px solid #f2b54a;border-radius:3px;box-shadow:4px 5px 0 #101519}
+.candy-switch[data-variant="carbon"] input:checked+.cc-mark{background:#f2b54a}
+.candy-slider[data-variant="carbon"] input[type=range]{accent-color:#f2b54a;min-height:44px}
+.candy-slider[data-variant="carbon"] output{background:#2d353b;color:#f5f6f7;border:1px solid #64737d;border-radius:3px}
+.candy-tabs[data-variant="carbon"] .cn-item{background:#2d353b;color:#f5f6f7;border:1px solid #64737d;border-radius:3px;box-shadow:none;min-height:44px}
+.candy-tabs[data-variant="carbon"] .cn-item[aria-selected=true]{background:#f2b54a;color:#282f34;border-color:#f2b54a;box-shadow:inset 0 -4px 0 #0003}
+.candy-progress[data-variant="carbon"] .cf-track{background:#64737d;border-radius:3px;border:1px solid #f2b54a}
+.candy-progress[data-variant="carbon"] .cf-fill{background:#f2b54a;border-radius:3px}
+.candy-label[data-variant="carbon"] span{background:#2d353b;color:#f5f6f7;border:2px solid #f2b54a;border-radius:3px;box-shadow:4px 5px 0 #101519}
+.candy-card[data-variant="carbon"]{--c:#f2b54a;--bg:#2d353b;--fg:#f5f6f7;filter:drop-shadow(4px 5px 0 #101519)}
+
+.candy-switch[data-variant=carbon] .cc-mark{border-radius:0;outline:1px dashed #f2b54a;outline-offset:3px}.candy-label[data-variant=carbon] span{font-family:ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;clip-path:polygon(0 0,100% 0,100% 75%,90% 100%,0 100%)}.candy-progress[data-variant=carbon] .cf-fill{background:repeating-linear-gradient(90deg,#f2b54a 0 12px,#242b30 12px 15px)}.candy-tabs[data-variant=carbon] .cn-item{font-family:monospace;border-bottom-width:4px}
+
+@media(prefers-reduced-motion:reduce){.candy-card[data-variant=carbon]{transition:none}}

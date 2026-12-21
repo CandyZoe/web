@@ -1,0 +1,3 @@
+.candy-button[data-variant="porcelain"] .candy-button-face{background:#f9fcff;color:#174c89;border:4px double #285c99;border-radius:50% 12%;box-shadow:0 4px #b7cce1}
+.candy-button[data-variant="arcade"] .candy-button-face{background:radial-gradient(at 30% 20%,#ffb0a0,#c32b43 70%);border:5px solid #343043;border-radius:50%;min-height:64px;box-shadow:0 7px #343043;color:white}
+.candy-button[data-variant="glass-cut"] .candy-button-face{background:linear-gradient(135deg,#fff8,#8cc8df88,#fff9);clip-path:polygon(12% 0,88% 0,100% 50%,88% 100%,12% 100%,0 50%);padding:18px 30px;color:#16465e}

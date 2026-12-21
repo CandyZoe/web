@@ -1,0 +1,5 @@
+.candy-carousel[data-variant="cube"] .cd-slide{background:linear-gradient(135deg,#c4d3ec,#fff);box-shadow:7px 7px #8497b5;border-radius:0;animation:cd-cube .45s ease;transform-origin:left center}
+.candy-carousel[data-variant="cover"] .cd-slide{margin:8px 18px;box-shadow:-12px 4px #b4c0d6,12px 4px #b4c0d6,0 9px 15px #34456655;border-radius:2px;animation:cd-cover .4s ease}
+.candy-carousel[data-variant="fade"] .cd-slide{background:#eae3f3;animation:cd-fade .5s ease}
+.candy-carousel[data-variant="film"] .cd-slide{background:#263242;color:white;border-block:8px dotted #c4cdd9;border-radius:0}
+@keyframes cd-cube{from{transform:perspective(500px) rotateY(-75deg);opacity:.3}to{transform:none;opacity:1}}@keyframes cd-cover{from{transform:scale(.8);opacity:.3}to{transform:none;opacity:1}}@keyframes cd-fade{from{opacity:0}to{opacity:1}}

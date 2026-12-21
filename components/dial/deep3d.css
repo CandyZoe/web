@@ -1,0 +1,9 @@
+
+.candy-dial[data-variant="turbine"] .c17-surface{border:13px ridge #8196a5;background:repeating-conic-gradient(from 4deg,#344959 0 12deg,#9eafbc 13deg 18deg,#304459 19deg 30deg);box-shadow:inset 0 6px 14px #0c1c2e,0 9px 0 #40576a,0 20px 24px #172b4359}
+.candy-dial[data-variant="turbine"] .c17-needle{background:#77d8c5;box-shadow:0 0 9px #74e5d8}
+.candy-dial[data-variant="instrument-glass"] .c17-surface{border:9px double #8db7cf;background:radial-gradient(circle at 28% 22%,#fffffff5,#c6eff5 28%,#5599ab 65%,#28586e);box-shadow:inset 0 4px 7px #fff,0 10px 0 #568ca7,0 22px 28px #164a6855}
+.candy-dial[data-variant="brass-watch"] .c17-surface{border:10px ridge #c69f55;background:radial-gradient(circle,#fae9b4 0 49%,#87663b 50% 52%,#d6b675 53%);box-shadow:inset 0 4px #fff3ca,0 9px 0 #795a34,0 17px 24px #4d351e77}
+.candy-dial[data-variant="orbital-core"] .c17-surface{border:7px solid #6fe4eb;background:repeating-conic-gradient(#0b3453 0deg 16deg,#166480 17deg 19deg,#0b3453 20deg 30deg);box-shadow:0 0 0 9px #1c688b44,0 0 25px #3bd8e777,inset 0 0 28px #58e9e955}
+.candy-dial[data-variant="orbital-core"] .c17-needle{background:#85fff5;box-shadow:0 0 13px #72f6ef}
+
+@media(prefers-reduced-motion:reduce){.candy-dial *{transition:none!important;animation:none!important}}

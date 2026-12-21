@@ -1,0 +1,7 @@
+
+.candy-carousel[data-variant="gallery-wall"] .cd-carousel-card{transform:perspective(700px) rotateY(-9deg);border:9px ridge #a3afbd;background:linear-gradient(#fff,#dce8f2);box-shadow:13px 15px 0 #677b90,20px 25px 22px #21364d55}
+.candy-carousel[data-variant="projector"] .cd-carousel-card{border:2px solid #8cf5fa;border-radius:4px;background:linear-gradient(135deg,#0b2742,#1b5876);box-shadow:0 0 23px #3de5e966,0 12px 35px #0d52725c;transform:perspective(750px) rotateX(7deg)}
+.candy-carousel[data-variant="floating-plates"] .cd-carousel-card{border:2px solid #fff;border-radius:20px;background:linear-gradient(130deg,#ddf5ff,#88c3d5);box-shadow:0 10px 0 #6c9eae,0 20px 0 #8cb4c0,0 29px 22px #2f5e7555;transform:translateY(-8px)}
+.candy-carousel[data-variant="vinyl-deck"] .cd-carousel-card{border:10px solid #272733;border-radius:25px;background:repeating-radial-gradient(circle,#55545e 0 3px,#191a20 4px 9px);box-shadow:0 10px 0 #262633,0 16px 20px #0005}
+
+@media(prefers-reduced-motion:reduce){.candy-carousel *{transition:none!important;animation:none!important}}

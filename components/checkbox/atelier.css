@@ -1,0 +1,6 @@
+.candy-checkbox[data-variant="ink-craft"] .cc-mark{border-radius:50%;border:3px double #b44835;background:#f6eddb}
+.candy-checkbox[data-variant="ink-craft"] input:checked+.cc-mark:after{background:#a23c2d;border-radius:inherit}
+.candy-checkbox[data-variant="cyber-frame"] .cc-mark{clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%);background:#132e42;border:2px solid #52d8ed}
+.candy-checkbox[data-variant="cyber-frame"] input:checked+.cc-mark:after{background:#52d8ed;border-radius:inherit}
+.candy-checkbox[data-variant="jelly"] .cc-mark{border-radius:45%;background:#ffe1ef;box-shadow:inset 0 3px 3px white,0 4px #d78aa9}
+.candy-checkbox[data-variant="jelly"] input:checked+.cc-mark:after{background:#b83b78;border-radius:inherit}

@@ -1,0 +1,5 @@
+.candy-dropdown[data-variant="ink-craft"] .cn-trigger,.candy-dropdown[data-variant="ink-craft"] .cn-options{border:3px double #655746!important;background:#f6eddb!important;border-radius:0}
+.candy-dropdown[data-variant="cyber-frame"] .cn-trigger,.candy-dropdown[data-variant="cyber-frame"] .cn-options{background:#102a3e!important;color:#b5f8ff;border:1px solid #42d9ed!important;border-radius:0}
+.candy-dropdown[data-variant="jelly"] .cn-trigger,.candy-dropdown[data-variant="jelly"] .cn-options{background:#fff0f7!important;border:2px solid #f0a9cb!important;border-radius:20px}
+.candy-dropdown[data-variant="drawer"] .cn-options{border-left:6px solid #65758e;border-radius:0;animation:atelier-reveal .25s ease;transform-origin:top}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

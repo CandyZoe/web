@@ -1,0 +1,3 @@
+.candy-pagination[data-variant="chip"] button{border-radius:16px;background:#e5eaf3;color:#334e6a;border:2px solid #a3b0c5;box-shadow:none}
+.candy-pagination[data-variant="neon"] button{border-radius:0;background:#091d29;color:#8ff8fc;border:2px solid #42d9ed;box-shadow:0 0 7px #42d9ed}
+.candy-pagination[data-variant="folder"] button{border-radius:0;background:#f5e5c9;color:#334e6a;border:2px solid #a3b0c5;box-shadow:none}

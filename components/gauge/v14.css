@@ -1,0 +1,3 @@
+.candy-gauge[data-variant="blueprint"]{background:#132c45;color:#c6f5fb;border:3px dashed #58d6ef;border-radius:0;padding:8px}
+.candy-gauge[data-variant="warning"]{background:#e4c9a2;color:#643c24;border:3px solid #d27745;border-radius:9px;padding:8px}
+.candy-gauge[data-variant="luminous"]{background:#132c45;color:#c6f5fb;border:3px solid #58d6ef;border-radius:9px;padding:8px}

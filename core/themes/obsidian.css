@@ -1,0 +1,17 @@
+/* 曜石仪表 theme - independent dimensional variants for core components. */
+[data-candy-theme="obsidian"]{--candy-bg:#111820;--candy-surface:#1b2730;--candy-text:#ecf2f5;--candy-accent:#e4bd71;background:#111820;color:#ecf2f5}
+[data-candy-theme="obsidian"] .candy{color:#ecf2f5}
+.candy-button[data-variant="obsidian"] .candy-button-face{color:#f8e6c5;background:linear-gradient(150deg,#586775,#17232e 35%,#060c15 80%);border:2px solid #a79574;border-radius:7px;transform:translateY(-4px);box-shadow:inset 0 2px 1px #f3deb455,0 6px 0 #695b4a,0 13px 19px #05080e88;text-shadow:0 0 8px #f7c87766}
+.candy-input[data-variant="obsidian"] input{color:#f8e6c5;background:linear-gradient(#0b111a,#1e3039);border:2px ridge #85775c;box-shadow:inset 0 4px 10px #000a,0 5px 0 #394958;border-radius:5px;min-height:46px;font-size:16px}
+.candy-switch[data-variant="obsidian"] .cc-mark{background:linear-gradient(#364758,#0e1721);border:3px ridge #a79574;box-shadow:inset 0 4px 10px #0009,0 4px 0 #5e574b;border-radius:6px}
+.candy-slider[data-variant="obsidian"] input[type=range]{accent-color:#e4bd71;filter:drop-shadow(0 3px 2px #0008);min-height:44px}
+.candy-tabs[data-variant="obsidian"] .cn-item{color:#e9cf9a;background:linear-gradient(#354857,#121f2c);border:1px solid #8b795e;border-radius:5px 5px 0 0;box-shadow:0 5px 0 #655944;min-height:44px}
+.candy-tabs[data-variant="obsidian"] .cn-item[aria-selected=true]{background:linear-gradient(#6a5339,#332c27);color:#fff0c2;transform:translateY(4px);box-shadow:inset 0 2px 8px #0008}
+.candy-progress[data-variant="obsidian"] .cf-track{background:#0b111a;border:2px ridge #9f8562;box-shadow:inset 0 4px 6px #0009;border-radius:4px}
+.candy-progress[data-variant="obsidian"] .cf-fill{background:linear-gradient(180deg,#fff1b6,#ca8d39 50%,#614324);box-shadow:0 0 10px #e8bf76aa}
+.candy-card[data-variant="obsidian"] .cc-front,.candy-card[data-variant="obsidian"] .cc-back{background:linear-gradient(155deg,#344451,#111a23)!important;color:#f8edda;border:2px ridge #988368;box-shadow:12px 15px 0 #090f16,0 25px 35px #0008;transform:perspective(900px) rotateX(3deg)}
+.candy-label[data-variant="obsidian"] span{background:linear-gradient(#4b5b64,#101b24);border:2px solid #c0a779;color:#ffefcd;box-shadow:inset 0 1px #fff3,4px 6px 0 #65543f;border-radius:3px}
+@media(max-width:600px){.candy-button[data-variant="obsidian"] .candy-button-face,.candy-card[data-variant="obsidian"] .cc-front{transform:none!important}}
+@media(prefers-reduced-motion:reduce){[data-candy-theme="obsidian"] *,[data-candy-theme="obsidian"] *:before,[data-candy-theme="obsidian"] *:after{transition:none!important;animation:none!important}}
+
+[data-candy-theme="obsidian"] .candy-radio .cc-choice,[data-candy-theme="obsidian"] .candy-checkbox .cc-choice,[data-candy-theme="obsidian"] .candy-switch .cc-title,[data-candy-theme="obsidian"] .candy-slider .cc-title,[data-candy-theme="obsidian"] .candy-tabs .cn-panel{color:#f0ede6}

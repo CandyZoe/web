@@ -1,0 +1,48 @@
+{
+  "version": "0.15.0",
+  "tests": [
+    {
+      "name": "catalog 36 components and 517 styles",
+      "passed": true
+    },
+    {
+      "name": "transfer moving selections and events",
+      "passed": true
+    },
+    {
+      "name": "transfer UI real right-moving click",
+      "passed": true
+    },
+    {
+      "name": "steps state and buttons",
+      "passed": true
+    },
+    {
+      "name": "table virtual 1200 rows",
+      "passed": true
+    },
+    {
+      "name": "table editing and row mutation",
+      "passed": true
+    },
+    {
+      "name": "tree keyboard navigation and expand",
+      "passed": true
+    },
+    {
+      "name": "select aria keyboard and retained values",
+      "passed": true
+    },
+    {
+      "name": "themes all 32 components",
+      "passed": true
+    },
+    {
+      "name": "new styles in each group",
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "pageErrors": []
+}

@@ -1,0 +1,14 @@
+
+.candy-lever[data-variant="flight-deck"] .c18-lever{border:4px ridge #a6b4c3;background:linear-gradient(125deg,#e4edf3,#7b92a5);box-shadow:0 10px 0 #536678,0 19px 25px #19364d63;border-radius:9px}
+.candy-lever[data-variant="flight-deck"] .c18-lever-socket{background:linear-gradient(#1f3448,#3f596e);border:4px groove #6f8495;box-shadow:inset 0 9px 15px #0008}
+.candy-lever[data-variant="flight-deck"] .c18-lever-handle{background:linear-gradient(100deg,#6b7e8d,#f6f7f7,#455970);filter:drop-shadow(5px 10px 4px #1c2c3a66)}
+.candy-lever[data-variant="hydraulic"] .c18-lever{border:3px solid #616b76;background:repeating-linear-gradient(135deg,#e3aa4a 0 12px,#1d2934 12px 23px);border-radius:8px;box-shadow:0 8px 0 #35424f,0 16px 24px #1e2c3c66}
+.candy-lever[data-variant="hydraulic"] .c18-lever-socket{border:5px ridge #9aa8b7;background:#23313e}.candy-lever[data-variant="hydraulic"] .c18-lever-handle{background:linear-gradient(90deg,#e8b258,#8a5019);box-shadow:0 9px 0 #754b27}
+.candy-lever[data-variant="glass-capsule"] .c18-lever{border:2px solid #fff;border-radius:30px;background:linear-gradient(135deg,#eefcffaa,#82c9e68a);box-shadow:inset 3px 4px #fff,0 12px 0 #6aa2b8,0 20px 30px #356e8661;backdrop-filter:blur(9px)}
+.candy-lever[data-variant="glass-capsule"] .c18-lever-handle{background:linear-gradient(#fff,#6edcf1);box-shadow:0 0 15px #4ce9f9}
+.candy-lever[data-variant="console-switch"] .c18-lever{border:3px solid #59dbe8;background:linear-gradient(140deg,#0a293f,#173e60);box-shadow:0 0 0 6px #4deeff20,0 14px 25px #143c605c}
+.candy-lever[data-variant="console-switch"] .c18-lever-socket{background:#07192a;border:2px solid #348eaa}.candy-lever[data-variant="console-switch"] .c18-lever-handle{background:linear-gradient(#72faff,#2375a5);box-shadow:0 0 12px #72faff}
+.candy-lever[data-orientation="vertical"] .c18-lever-socket{height:190px;min-width:64px;max-width:92px;margin:auto;touch-action:none}
+.candy-lever[data-orientation="vertical"] .c18-lever-handle{transform:rotate(-90deg)}
+
+@media(prefers-reduced-motion:reduce){.candy-lever *{transition:none!important;animation:none!important}}

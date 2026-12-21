@@ -1,0 +1,11 @@
+/* Accessible segmented selector; independent formal CandyUI component. */
+CandyUI.register('segmented',{variants:{classic:'经典分段',industrial:'工业拨片',ink:'水墨章签',porcelain:'青花瓷片',arcade:'街机按钮',glass:'玻璃分层',vault:'机械舱体 · 凸起实体',origami:'折纸空间 · 层叠折面',holo3d:'全息投影 · 深度浮层',soft3d:'软陶浮雕 · 触感反馈','obsidian':'曜石仪表 · SEGMENTED','porcelain-3d':'浮雕陶瓷 · SEGMENTED','levitation':'磁悬浮舱 · SEGMENTED'},create(ctx){
+ const {root,options:o,signal,emit}=ctx;const wrap=document.createElement('div');wrap.className='c19-seg-track';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',o.text||'分段选择');root.append(wrap);
+ let disabled=!!o.disabled;let items=[];let value=o.value;
+ const normalize=x=>typeof x==='string'?{value:x,label:x}:{value:x.value??x.id,label:x.label??x.text??String(x.value??x.id)};
+ function render(){wrap.replaceChildren();items.forEach((item,i)=>{const b=document.createElement('button');b.type='button';b.className='c19-seg-item';b.textContent=item.label;b.setAttribute('aria-pressed',String(value===item.value));b.disabled=disabled;b.addEventListener('click',()=>setValue(item.value,true),{signal});b.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;e.preventDefault();let next=e.key==='Home'?0:e.key==='End'?items.length-1:(i+(e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:1)+items.length)%items.length;const nextButton=wrap.querySelectorAll('button')[next];nextButton?.focus();setValue(items[next].value,true);},{signal});wrap.append(b)});root.setAttribute('aria-disabled',String(disabled));}
+ function setValue(v,notify=false){if(!items.some(i=>i.value===v))return false;const changed=value!==v;value=v;wrap.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(items[i].value===v)));if(changed&&notify)emit('change',{value});return true;}
+ function setItems(next){items=(Array.isArray(next)?next:[]).map(normalize);if(!items.some(i=>i.value===value))value=items[0]?.value??null;render()}
+ setItems(o.items||[{value:'overview',label:'总览'},{value:'device',label:'设备'},{value:'report',label:'报告'}]);
+ return {getValue:()=>value,setValue(v){return setValue(v,true)},setItems,getItems:()=>items.map(i=>({...i})),disable(v=true){disabled=!!v;render()}};
+}});

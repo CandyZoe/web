@@ -1,0 +1,23 @@
+/* V0.19 premium polish: improve older, still registered variants without changing their IDs or behavior. */
+.candy-segmented[data-variant="classic"] .c19-seg-track{padding:6px;background:linear-gradient(160deg,#f5f8fc,#d6e1ef);box-shadow:inset 0 2px 4px #8da5c03b,0 5px 11px #52657e20;border:1px solid #b7c6d9}
+.candy-segmented[data-variant="classic"] .c19-seg-item[aria-pressed="true"]{background:linear-gradient(#667acc,#3c579a);box-shadow:inset 0 1px #fff6,0 4px 0 #304680,0 7px 9px #24386730;transform:translateY(-2px)}
+.candy-rating[data-variant="stars"] .c19-rating-star{filter:drop-shadow(0 2px 1px #9d78365c);transition:transform .16s ease}
+.candy-rating[data-variant="stars"] .c19-rating-track:active .c19-rating-star{transform:scale(.94)}
+.candy-skeleton[data-variant="profile"] .c19-sk-body{border-radius:19px;border:1px solid #cfdae7;background:linear-gradient(135deg,#fff,#f0f5fa);box-shadow:0 7px 18px #58728c18}
+.candy-skeleton[data-variant="profile"] .c19-sk-avatar{box-shadow:inset 2px 2px 5px #fff,0 4px 9px #6f8ca33c}
+.candy-lever[data-variant="industrial"] .c18-lever{box-shadow:inset 0 2px 3px #fff,0 8px 0 #75889a,0 15px 24px #46576b44;border:2px solid #9baec0}
+.candy-lever[data-variant="industrial"] .c18-lever-handle{filter:drop-shadow(4px 9px 3px #162c445e)}
+.candy-transfer[data-variant="classic"] .ctran-panel{background:linear-gradient(180deg,#fff,#f1f6fa);box-shadow:0 8px 16px #728ba51c;border:1px solid #b6c6d7}
+.candy-transfer[data-variant="classic"] .ctran-heading{background:linear-gradient(#eaf2fc,#d2e1f1);box-shadow:inset 0 1px #fff}
+.candy-steps[data-variant="horizontal"] .csteps-item button{transition:transform .17s ease,filter .17s ease;filter:drop-shadow(0 4px 3px #60799a25)}
+.candy-steps[data-variant="horizontal"] .csteps-item[data-state="current"] button{transform:translateY(-3px)}
+.candy-cascader[data-variant="columns"] .ccas-col{border:1px solid #b8cadd;box-shadow:0 7px 14px #54708c20;background:linear-gradient(#fff,#f6f9fd);border-radius:9px}
+.candy-cascader[data-variant="columns"] .ccas-option{min-height:36px;border-radius:6px}
+.candy-daterange[data-variant="classic"] .cdrange input{border:1px solid #b3c5d4;box-shadow:inset 0 2px 5px #90a5ba2b,0 3px 0 #c1ceda;min-height:44px;font-size:16px}
+.candy-timepicker[data-variant="clock"] .ctpick input{background:linear-gradient(#fff,#edf3fa);border:1px solid #a4b8cd;box-shadow:inset 0 1px #fff,0 4px 0 #b2c4d3;min-height:44px;font-size:16px}
+.candy-descriptions[data-variant="classic"] .cdesc-grid{border-radius:10px;overflow:hidden;border:1px solid #afbed0;box-shadow:0 8px 18px #6d86a424}
+.candy-descriptions[data-variant="classic"] .cdesc dt{background:linear-gradient(115deg,#f3f8fe,#dce9f4)}
+/* Help every old and new control communicate keyboard focus and touch readiness. */
+.candy :is(button,input,select,textarea,[role="slider"]):focus-visible{outline:3px solid #4aaee3!important;outline-offset:3px}
+@media(max-width:600px){.candy-transfer[data-variant="classic"] .ctran-panel{min-width:0}.candy :is(button,input[type="button"],input[type="submit"]){min-height:42px}}
+@media(prefers-reduced-motion:reduce){.candy-segmented[data-variant="classic"] .c19-seg-item,.candy-rating[data-variant="stars"] .c19-rating-star,.candy-steps[data-variant="horizontal"] .csteps-item button{transition:none;transform:none}}

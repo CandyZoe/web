@@ -1,0 +1,32 @@
+{
+  "version": "0.14.0",
+  "tests": [
+    {
+      "name": "32 components and 485 variants",
+      "passed": true
+    },
+    {
+      "name": "virtual tree limits DOM rows for 1500 items",
+      "passed": true
+    },
+    {
+      "name": "tree parent cascade and partial state",
+      "passed": true
+    },
+    {
+      "name": "select keyboard enter and escape",
+      "passed": true
+    },
+    {
+      "name": "18 new variants render and destroy",
+      "passed": true
+    },
+    {
+      "name": "CSS styling files and labels load",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "pageErrors": []
+}

@@ -1,0 +1,18 @@
+/* 磁悬浮舱 theme - independent dimensional variants for core components. */
+[data-candy-theme="levitation"]{--candy-bg:#091a2b;--candy-surface:#19354a;--candy-text:#e0faff;--candy-accent:#72f4ec;background:#091a2b;color:#e0faff}
+[data-candy-theme="levitation"] .candy{color:#e0faff}
+.candy-button[data-variant="levitation"] .candy-button-face{color:#d7ffff;background:linear-gradient(135deg,#235d6a,#13223f 62%,#337a86);border:1px solid #77f9ec;border-radius:9px;transform:perspective(650px) rotateX(8deg) translateY(-8px);box-shadow:0 0 0 5px #72f4ec16,0 12px 0 #114359,0 18px 26px #041d2aca,inset 0 1px #b6fff8}
+.candy-input[data-variant="levitation"] input{background:linear-gradient(135deg,#143348cc,#1a375e);border:1px solid #72f4ec;color:#e0faff;box-shadow:0 0 0 5px #72f4ec14,0 8px 25px #00ecff3b;border-radius:8px;min-height:46px;font-size:16px}
+.candy-switch[data-variant="levitation"] .cc-mark{background:linear-gradient(#193a5a,#0c223b);border:2px solid #79f5ea;box-shadow:0 0 12px #72f4ec55,0 6px 0 #12546b}
+.candy-switch[data-variant="levitation"] input:checked+.cc-mark{background:linear-gradient(#2dbbb6,#24759b)}
+.candy-slider[data-variant="levitation"] input[type=range]{min-height:44px;accent-color:#72f4ec;filter:drop-shadow(0 0 6px #72f4ecb9)}
+.candy-tabs[data-variant="levitation"] .cn-item{background:#183d54;color:#bdfbf4;border:1px solid #60e9e9;min-height:44px;transform:perspective(700px) rotateX(7deg);box-shadow:0 7px 0 #13364d,0 12px 18px #0008}
+.candy-tabs[data-variant="levitation"] .cn-item[aria-selected=true]{background:#246b76;transform:translateY(5px);box-shadow:0 0 14px #72f4ec88}
+.candy-progress[data-variant="levitation"] .cf-track{background:#091d2f;border:1px solid #4cc7d6;box-shadow:0 0 0 4px #00ffff13,inset 0 3px 9px #0009}
+.candy-progress[data-variant="levitation"] .cf-fill{background:linear-gradient(90deg,#3f98bd,#72f4ec);box-shadow:0 0 15px #72f4ecb5}
+.candy-card[data-variant="levitation"] .cc-front,.candy-card[data-variant="levitation"] .cc-back{background:linear-gradient(160deg,#164459,#12283c)!important;color:#ddffff;border:1px solid #77f9ed;box-shadow:0 0 0 7px #72f4ec16,12px 18px 0 #0b4a6066,0 26px 40px #0009;transform:perspective(850px) rotateY(-4deg) translateY(-4px)}
+.candy-label[data-variant="levitation"] span{color:#d5fffc;background:#174357;border:1px solid #72f4ec;clip-path:polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px);box-shadow:0 0 0 4px #72f4ec22,0 8px 15px #0009}
+@media(max-width:600px){.candy-button[data-variant="levitation"] .candy-button-face,.candy-card[data-variant="levitation"] .cc-front{transform:none!important}}
+@media(prefers-reduced-motion:reduce){[data-candy-theme="levitation"] *,[data-candy-theme="levitation"] *:before,[data-candy-theme="levitation"] *:after{transition:none!important;animation:none!important}}
+
+[data-candy-theme="levitation"] .candy-radio .cc-choice,[data-candy-theme="levitation"] .candy-checkbox .cc-choice,[data-candy-theme="levitation"] .candy-switch .cc-title,[data-candy-theme="levitation"] .candy-slider .cc-title,[data-candy-theme="levitation"] .candy-tabs .cn-panel{color:#defaff}

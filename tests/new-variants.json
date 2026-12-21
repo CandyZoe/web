@@ -1,0 +1,68 @@
+{
+  "label": [
+    "badge",
+    "tag",
+    "seal",
+    "ticket",
+    "lamp"
+  ],
+  "pagination": [
+    "numbers",
+    "compact",
+    "rail",
+    "ticket",
+    "dots"
+  ],
+  "tree": [
+    "folder",
+    "outline",
+    "circuit",
+    "paper",
+    "cards"
+  ],
+  "loading": [
+    "orbit",
+    "gear",
+    "bars",
+    "ink",
+    "pulse"
+  ],
+  "gauge": [
+    "dial",
+    "digital",
+    "vertical",
+    "radial",
+    "industrial"
+  ],
+  "slider": [
+    "ink-craft",
+    "cyber-frame",
+    "jelly"
+  ],
+  "tabs": [
+    "ink-craft",
+    "cyber-frame",
+    "jelly"
+  ],
+  "progress": [
+    "ink-craft",
+    "cyber-frame",
+    "jelly"
+  ],
+  "datepicker": [
+    "ledger",
+    "minimal"
+  ],
+  "upload": [
+    "terminal",
+    "polaroid"
+  ],
+  "table": [
+    "ledger",
+    "terminal"
+  ],
+  "form": [
+    "terminal",
+    "ledger"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": "0.12.0",
+  "new_variants": {
+    "tree": [
+      "search",
+      "checklist",
+      "compact",
+      "branch",
+      "explorer"
+    ],
+    "select": [
+      "cascade",
+      "tree",
+      "command",
+      "floating",
+      "ledger"
+    ],
+    "colorpicker": [
+      "alpha",
+      "gradient",
+      "spectrum",
+      "ink",
+      "metal"
+    ],
+    "card": [
+      "stack",
+      "ticket",
+      "fold"
+    ],
+    "timeline": [
+      "metro",
+      "ledger",
+      "neon"
+    ],
+    "login": [
+      "terminal",
+      "split",
+      "letter"
+    ]
+  }
+}

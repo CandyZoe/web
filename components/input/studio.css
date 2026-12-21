@@ -1,0 +1,4 @@
+.candy-input[data-variant="porcelain"] input{border:4px double #285c99;border-radius:18px 3px;background:#f9fcff;color:#174c89}
+.candy-input[data-variant="glass-cut"] input{background:linear-gradient(135deg,#fff9,#b7d9ef88);border:1px solid white;box-shadow:inset 0 2px 8px #527b9a33;border-radius:18px}
+.candy-input[data-variant="arcade"] input{border:3px solid #302c43;border-radius:0;box-shadow:4px 4px #302c43;background:#fff1ad;font-family:monospace}
+.candy-input[data-variant="notebook"] input{border:0;border-left:8px dotted #8b7156;border-bottom:2px solid #8b7156;background:#fff4db;border-radius:0}

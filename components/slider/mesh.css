@@ -1,0 +1,4 @@
+.candy-slider[data-variant=knob] .cc-mark,.candy-slider[data-variant=mesh][data-renderer=css] .cc-mark{display:block;width:100px;height:100px;border-radius:50%;background:conic-gradient(#aab6c6,#f6f8fc,#67768a,#d8e0eb,#aab6c6);border:7px ridge #b6c1cf;transform:rotate(calc((var(--fraction) - .5)*270deg));order:-1}
+.candy-slider[data-variant=knob] .cc-mark:after,.candy-slider[data-variant=mesh][data-renderer=css] .cc-mark:after{opacity:1;inset:5px auto auto 40%;width:6px;height:20px;background:#24465c}
+.candy-slider[data-variant=mesh][data-renderer=webgl] .cc-gl{display:block;width:120px;height:120px;order:-1;cursor:grab;touch-action:none}
+.candy-slider[data-variant=mesh] .cc-label{background:#d3dce7;padding:8px;border-radius:12px}

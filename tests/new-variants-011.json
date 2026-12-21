@@ -1,0 +1,108 @@
+{
+  "version": "0.11.0",
+  "added": {
+    "select": {
+      "porcelain": "青花选择",
+      "industrial": "工业选择",
+      "paper": "档案选择",
+      "cyber": "终端搜索",
+      "jelly": "果冻多选",
+      "arcade": "像素选择",
+      "glass": "玻璃选择",
+      "outline": "极简线框"
+    },
+    "colorpicker": {
+      "porcelain": "青花配色",
+      "industrial": "仪表色板",
+      "paper": "手工颜料",
+      "cyber": "终端调色",
+      "jelly": "果冻色盘",
+      "arcade": "像素色板",
+      "glass": "玻璃色盘"
+    },
+    "label": {
+      "metal": "金属铭牌",
+      "cyber": "赛博警示"
+    },
+    "tree": {
+      "mechanical": "机械节点",
+      "terminal": "终端目录"
+    },
+    "pagination": {
+      "cyber": "扫描分页",
+      "glass": "玻璃分页"
+    },
+    "gauge": {
+      "cyber": "赛博仪表",
+      "paper": "档案刻度"
+    },
+    "loading": {
+      "industrial": "机械螺旋",
+      "paper": "纸片加载"
+    },
+    "card": {
+      "classic": "经典卡片",
+      "glass": "玻璃卡片",
+      "flip": "翻转卡片",
+      "paper": "纸质档案",
+      "industrial": "工业金属",
+      "cyber": "全息数据",
+      "porcelain": "青花瓷",
+      "jelly": "果冻",
+      "arcade": "街机"
+    },
+    "timeline": {
+      "vertical": "纵向时间线",
+      "horizontal": "横向流程",
+      "industrial": "机械刻度",
+      "paper": "纸质档案",
+      "cyber": "赛博节点",
+      "porcelain": "青花节点",
+      "jelly": "软糖气泡",
+      "steps": "步骤导航",
+      "compact": "紧凑日志"
+    },
+    "login": {
+      "modern": "现代登录",
+      "industrial": "工业终端",
+      "paper": "纸质档案",
+      "cyber": "赛博认证",
+      "porcelain": "青花瓷",
+      "glass": "玻璃拟态",
+      "arcade": "复古街机",
+      "jelly": "果冻糖果"
+    }
+  },
+  "counts": {
+    "gauge": 13,
+    "toast": 14,
+    "datepicker": 15,
+    "colorpicker": 10,
+    "progress": 15,
+    "login": 8,
+    "loading": 13,
+    "table": 13,
+    "tabs": 15,
+    "card": 9,
+    "carousel": 14,
+    "switch": 14,
+    "menu": 14,
+    "slider": 15,
+    "label": 15,
+    "pagination": 13,
+    "dropdown": 14,
+    "radio": 14,
+    "button": 20,
+    "modal": 14,
+    "input": 15,
+    "upload": 15,
+    "form": 15,
+    "checkbox": 14,
+    "select": 11,
+    "breadcrumb": 14,
+    "accordion": 23,
+    "tree": 13,
+    "tooltip": 14,
+    "timeline": 9
+  }
+}

@@ -1,0 +1,5 @@
+.candy-tooltip[data-variant="ink-craft"] .cf-tip{background:#f6eddb;color:#655746;border:3px double #655746;border-radius:0}
+.candy-tooltip[data-variant="cyber-frame"] .cf-tip{background:#102a3e;color:#b5f8ff;border:1px solid #42d9ed;border-radius:0}
+.candy-tooltip[data-variant="jelly"] .cf-tip{background:#ffe1ef;color:#783c60;border-radius:24px;border:2px solid #f0a9cb}
+.candy-tooltip[data-variant="flag"] .cf-tip{border-radius:0;border-left:5px solid #e6b45b;transform:translateX(-30%)}
+@keyframes atelier-reveal{from{opacity:0;transform:scaleY(.15)}to{opacity:1;transform:none}}

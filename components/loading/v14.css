@@ -1,0 +1,3 @@
+.candy-loading[data-variant="dots-wave"]{background:#e9eff8;color:#5468b0;border:2px solid currentColor;border-radius:8px;padding:8px}
+.candy-loading[data-variant="blueprint"]{background:#14293e;color:#7ae5f9;border:2px dashed currentColor;border-radius:8px;padding:8px}
+.candy-loading[data-variant="gearbox"]{background:#10291f;color:#a8f9cf;border:2px solid currentColor;border-radius:8px;padding:8px}

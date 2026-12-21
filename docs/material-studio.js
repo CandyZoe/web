@@ -1,0 +1,102 @@
+(function(){
+'use strict';
+const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled');
+const themes={
+  obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度'},
+  'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影'},
+  levitation:{title:'磁悬浮舱',subtitle:'深海光学 · 悬浮导轨 · 冷光边缘'}
+};
+const options={
+ button:{text:'应用设置'},
+ input:{text:'设备名称',value:'Candy Studio'},
+ checkbox:{text:'自动保存',value:true},
+ radio:{text:'速度',items:[{value:'normal',label:'标准'},{value:'fine',label:'精细'}],value:'fine'},
+ switch:{text:'启用控制',value:true},
+ slider:{text:'输出强度',min:0,max:100,step:.1,value:56.7},
+ dial:{text:'精密旋钮',min:0,max:100,step:.1,value:37.5,unit:'%',fineDrag:true},
+ lever:{text:'机械拨杆',states:[{value:'stop',label:'停止'},{value:'idle',label:'待机'},{value:'run',label:'运行'}],value:'idle'},
+ gauge:{text:'负载',min:0,max:100,step:1,value:68,unit:'%'},
+ segmented:{text:'显示模式',items:[{value:'a',label:'概览'},{value:'b',label:'控制'},{value:'c',label:'详情'}],value:'b'},
+ tabs:{items:[{id:'a',label:'状态',content:'所有模块运行正常'},{id:'b',label:'参数',content:'精密模式 · 0.1 步进'}],value:'a'},
+ select:{items:[{value:'auto',label:'自动模式'},{value:'manual',label:'手动模式'},{value:'precision',label:'精密模式'}],value:'precision'},
+ progress:{value:63,text:'加载进度'},
+ label:{text:'在线 · 已连接'},
+ card:{title:'设备状态',content:'运行正常 · 所有模块已连接',status:'在线',backContent:'详细状态：已连接，数据同步正常。点击返回。'},
+ table:{items:[{id:'a',name:'通道 01',value:'37.5%',status:'正常'},{id:'b',name:'通道 02',value:'68.0%',status:'正常'},{id:'c',name:'通道 03',value:'0.0%',status:'待机'}],columns:[{key:'name',label:'通道'},{key:'value',label:'读数'},{key:'status',label:'状态'}]},
+ accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
+ breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
+ carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
+ cascader:{items:[{value:'project',label:'检测项目',children:[{value:'section',label:'管段',children:[{value:'record',label:'检测记录'}]},{value:'report',label:'报告'}]},{value:'device',label:'设备'}],value:['project','section']},
+ colorpicker:{value:'#477eae',alpha:true,gradient:true},
+ datepicker:{value:'2026-12-21'},
+ daterange:{value:['2026-12-15','2026-12-21']},
+ descriptions:{editable:true,items:[{key:'device',label:'设备编号',value:'C-001'},{key:'status',label:'状态',value:'正常'},{key:'precision',label:'精度',value:'0.1'}]},
+ dropdown:{items:[{id:'a',label:'精密模式'},{id:'b',label:'标准模式'},{id:'c',label:'省电模式'}],value:'a'},
+ form:{fields:[{name:'project',label:'项目名称',required:true,value:'Candy Studio'},{name:'code',label:'设备编号',required:true,pattern:'[A-Z]-[0-9]{3}',value:'C-001'}]},
+ loading:{text:'数据同步中',value:true},
+ login:{title:'工作空间登录',description:'本地表单演示',submitText:'登录'},
+ menu:{items:[{id:'a',label:'控制中心',children:[{id:'a1',label:'参数管理'}]},{id:'b',label:'数据管理'},{id:'c',label:'系统设置'}],value:'b'},
+ modal:{text:'打开确认窗口',title:'应用设备设置',content:'确认保存当前参数？',confirmText:'应用'},
+ pagination:{total:10,value:3},
+ rating:{max:5,step:0.5,value:3.5,text:'体验评分'},
+ skeleton:{value:true,content:'检测记录已加载'},
+ steps:{items:[{id:'a',label:'连接'},{id:'b',label:'采集'},{id:'c',label:'分析'}],value:1},
+ timeline:{items:[{id:'a',title:'设备连接',time:'09:00',content:'设备正常'},{id:'b',title:'检测开始',time:'09:15',content:'数据采集中'},{id:'c',title:'报告完成',time:'10:20',content:'准备复核'}],value:'b'},
+ timepicker:{value:'09:30:00'},
+ toast:{text:'触发通知',message:'设置已保存',duration:4000},
+ tooltip:{text:'悬停或聚焦',content:'支持精细调整与键盘操作'},
+ transfer:{items:[{id:'radar',label:'雷达'},{id:'camera',label:'相机'},{id:'sonar',label:'声呐'}],value:['camera']},
+ tree:{items:[{id:'a',label:'检测项目',children:[{id:'b',label:'管段 A'},{id:'c',label:'管段 B'}]},{id:'d',label:'历史报告'}],value:'b'},
+ upload:{accept:'.txt,.csv,.json',maxSize:2000000,maxFiles:4,text:'选择文件'}
+};
+let current='obsidian', instances={}, customOptions={};
+function record(type,e){log.textContent=type+' / '+e.type+(e.value===undefined||type==='login'?'':' · '+JSON.stringify(e.value))}
+function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:current,onAction:e=>record(name,e)});}}
+function setTheme(id){if(!themes[id])return;current=id;scope.dataset.candyTheme=id;title.textContent=themes[id].title;subtitle.textContent=themes[id].subtitle;document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(id)}
+document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
+disabled.addEventListener('change',()=>{for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
+document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;mountAll();log.textContent='已恢复样例初始值'});
+document.querySelectorAll('[data-demo-toggle]').forEach(button=>button.addEventListener('click',()=>{const name=button.dataset.demoToggle,instance=instances[name];instance.setValue(!instance.getValue());button.textContent=instance.getValue()?'停止加载':'开始加载';}));
+document.querySelectorAll('[data-demo-action]').forEach(button=>button.addEventListener('click',()=>{const [name,action]=button.dataset.demoAction.split(':');instances[name]?.[action]?.();}));
+disabled.addEventListener('change',()=>document.querySelectorAll('[data-demo-toggle],[data-demo-action]').forEach(b=>b.disabled=disabled.checked));
+document.getElementById('studioReset').addEventListener('click',()=>document.querySelectorAll('[data-demo-toggle],[data-demo-action]').forEach(b=>{b.disabled=false;if(b.dataset.demoToggle)b.textContent='停止加载';}));
+document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const key=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('.studio-panel[data-group]').forEach(panel=>panel.hidden=key!=='all'&&panel.dataset.group!==key);}));
+// Open a real, independent preview for configuration; apply explicitly to the originating card.
+function editParameters(name,panel){
+  const dialog=document.createElement('dialog');dialog.className='cui-dialog';dialog.setAttribute('aria-label','控件参数调试');
+  dialog.innerHTML='<div class="cui-dialog-head"><h2></h2><button type="button" class="cui-parameter-btn" data-close>关闭</button></div><div class="cui-dialog-grid"><section class="cui-dialog-preview"><div class="cui-dialog-preview-title"><span>实时预览</span><select aria-label="预览主题"><option value="obsidian">曜石仪表</option><option value="porcelain-3d">浮雕陶瓷</option><option value="levitation">磁悬浮舱</option></select></div><div class="cui-dialog-stage"></div><p>参数即时生效；预览主题仅供比较，同步时保留工作台主题。</p><div style="padding:0 14px 14px"><button type="button" class="cui-parameter-btn cui-primary" data-apply>应用到当前控件</button></div></section><div class="cui-parameter-editor"></div></div>';
+  const stage=dialog.querySelector('.cui-dialog-stage'),themeSelect=dialog.querySelector('select'),editorHost=dialog.querySelector('.cui-parameter-editor'),previewTitle=dialog.querySelector('h2');
+  previewTitle.textContent=panel.querySelector('h2').firstChild.textContent.trim()+' · 参数调试';
+  document.body.append(dialog);
+  let preview=null,opts={...options[name],...(customOptions[name]||{}),variant:current,style:instances[name].getStyle()};
+  if(instances[name].getValue&& !['login','table','form','upload','button','modal','toast','tooltip'].includes(name)){try{opts.value=instances[name].getValue();}catch{}}
+  function draw(next){
+    const host=document.createElement('div'),candidate=CandyUI[name].render({elem:host,...next});
+    preview?.destroy();preview=candidate;opts={...next};stage.replaceChildren(preview.root);stage.dataset.candyTheme=opts.variant;themeSelect.value=opts.variant;
+  }
+  try{draw(opts);}catch(e){dialog.remove();log.textContent='参数预览错误：'+e.message;return;}
+  const {variant:initialVariant,style:initialStyle,...initialData}=opts;
+  const editor=CandyStyleEditor.mount(editorHost,{name,getInstance:()=>preview,getOptions:()=>opts,applyOptions:draw});
+  themeSelect.addEventListener('change',()=>{preview.setVariant(themeSelect.value);opts.variant=themeSelect.value;stage.dataset.candyTheme=opts.variant;editor.refresh(true)});
+  dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+  dialog.querySelector('[data-apply]').onclick=()=>{
+    const {variant,style,...data}=opts;
+    try{
+      const original=instances[name],previous=customOptions[name]||{},newStyle=preview.getStyle();
+      const hasOptionsChange=JSON.stringify(initialData)!==JSON.stringify(data);
+      if(hasOptionsChange){
+        const host=document.createElement('div'),candidate=CandyUI[name].render({...data,elem:host,variant:current,style:newStyle,disabled:disabled.checked,onAction:e=>record(name,e)});
+        original.destroy();panel.querySelector('[data-sample]').replaceChildren(candidate.root);instances[name]=candidate;
+      }else{original.resetStyle();original.setStyle(newStyle);}
+      customOptions[name]={...(hasOptionsChange?data:previous),style:newStyle};log.textContent=name+' / 参数已应用';dialog.close();
+    }catch(e){editorHost.querySelector('.cui-parameter-status').textContent='应用失败：'+e.message;}
+  };
+  dialog.addEventListener('close',()=>{preview?.destroy();dialog.remove();},{once:true});
+  dialog.showModal();
+}
+for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
+  const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button');
+  button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
+}
+mountAll();setTheme(current);window.materialStudio={get theme(){return current},get instances(){return instances},setTheme};
+})();
