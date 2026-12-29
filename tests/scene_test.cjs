@@ -205,6 +205,15 @@ function testContextRestoreFailureFallsBackSafely() {
   scene.destroy();
 }
 
+function testGraphicsFallbackReportsSpecificReason() {
+  const env = makeEnvironment();
+  const reports = [];
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian', onStatus: state => reports.push(state) });
+  scene.setGraphics('fallback');
+  assert.equal(reports.at(-1).reason, 'graphics-fallback');
+  scene.destroy();
+}
+
 function testDestroyDisconnectsResourcesAndHandlesZeroSizeResize() {
   const env = makeEnvironment();
   const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian' });
@@ -227,5 +236,6 @@ testQualityControlsSynchronizeMotionAndGraphics();
 testQualityEventUpdatesScenePolicy();
 testContextLossStopsAndContextRestoreResumesScene();
 testContextRestoreFailureFallsBackSafely();
+testGraphicsFallbackReportsSpecificReason();
 testDestroyDisconnectsResourcesAndHandlesZeroSizeResize();
-console.log('scene runtime tests: 11 passed');
+console.log('scene runtime tests: 12 passed');

@@ -167,7 +167,7 @@
       status.graphics = next;
       if (next === 'fallback') {
         markFallback('graphics-fallback');
-        report('graphics');
+        report('graphics-fallback');
         return next;
       }
       if (!status.available || !gl) {
