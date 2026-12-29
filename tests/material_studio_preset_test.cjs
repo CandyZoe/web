@@ -29,8 +29,12 @@ assert.match(script, /components:/, 'preset must contain component snapshots');
 assert.match(script, /theme:\s*current/, 'preset must contain the active theme');
 assert.match(script, /style:/, 'preset must retain component style overrides');
 assert.match(script, /#\$\{name\}-target/, 'code export must provide component target placeholders');
-assert.match(script, /exportPreset\([^)]*['"]json['"]/, 'JSON export action');
-assert.match(script, /exportPreset\([^)]*['"]code['"]/, 'CandyUI code export action');
+assert.match(script, /exportPreset\(.*['"]json['"]/, 'JSON export action');
+assert.match(script, /exportPreset\(.*['"]code['"]/, 'CandyUI code export action');
+assert.match(script, /for\(const instance of Object\.values\(instances\)\)instance\.destroy\(\)/, 'restore must destroy current instances before rebuilding');
+assert.match(script, /setTheme\(preset\.theme\)/, 'restore must reapply the saved theme');
+assert.match(script, /component\.variant/, 'code export must retain the saved component variant');
+assert.match(script, /component\.style/, 'code export must retain the saved component style');
 assert.doesNotMatch(script, /exportPreset\([^)]*onAction/, 'code export must not include callbacks');
 
 console.log('material studio preset contract: controls, local storage, snapshot, restore, JSON/code export');
