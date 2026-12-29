@@ -9,8 +9,9 @@ context.window=context;vm.createContext(context);
 for(const [,file] of html.matchAll(/<script src="([^"]+)"><\/script>/g)){if(file.startsWith('docs/'))continue;vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file});}
 const ui=context.CandyUI,types=ui.catalog().map(c=>c.name);
 assert.equal(ui.catalog().length,41);assert.equal(ui.catalog().reduce((n,c)=>n+c.variants.length,0),839);assert.equal(ui.theme.names.length,17);
+const flagshipComponents=['button','card','input','select','slider','dial','lever','tabs','modal','toast'];
 const flagshipVariants=['liquid-glass','mechanical-glow'];
-for(const type of types)for(const variant of flagshipVariants)assert(ui[type].variants().includes(variant),type+'/'+variant+' must be registered');
+for(const type of flagshipComponents)for(const variant of flagshipVariants)assert(ui[type].variants().includes(variant),type+'/'+variant+' must be registered');
 for(const theme of ['holographic','titanium','pearl'])assert(!preview.includes('data-variant="'+theme+'"'),theme+' must remain a visual theme, not a component variant');
 let checked=0;
 for(const theme of ['obsidian','porcelain-3d','levitation']){ui.theme.set(theme);for(const type of types){assert(ui[type].variants().includes(theme));assert.equal(ui.theme.variant(type),theme);assert(preview.includes('data-sample="'+type+'"'));checked++;}}

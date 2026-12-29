@@ -1,5 +1,5 @@
 (function(){'use strict';
-const variants={'turbine':'涡轮传动旋钮','instrument-glass':'仪表玻璃旋钮','brass-watch':'黄铜钟表旋钮','orbital-core':'轨道能量旋钮',machined:'精密车削旋钮',inkstone:'砚台墨盘',crystal:'折射晶体旋钮',jelly:'果冻弹性旋钮',oscilloscope:'示波终端',porcelain:'青花刻度旋钮','mesh-live':'WebGL实体旋钮','obsidian':'曜石仪表 · DIAL','porcelain-3d':'浮雕陶瓷 · DIAL','levitation':'磁悬浮舱 · DIAL'};
+const variants={'turbine':'涡轮传动旋钮','instrument-glass':'仪表玻璃旋钮','brass-watch':'黄铜钟表旋钮','orbital-core':'轨道能量旋钮',machined:'精密车削旋钮',inkstone:'砚台墨盘',crystal:'折射晶体旋钮',jelly:'果冻弹性旋钮',oscilloscope:'示波终端',porcelain:'青花刻度旋钮','mesh-live':'WebGL实体旋钮','obsidian':'曜石仪表 · DIAL','porcelain-3d':'浮雕陶瓷 · DIAL','levitation':'磁悬浮舱 · DIAL','liquid-glass':'液态玻璃 · DIAL','mechanical-glow':'发光机械 · DIAL'};
 CandyUI.register('dial',{variants,create(ctx){const {root:r,options:o,signal,emit}=ctx;
 const min=Number.isFinite(+o.min)?+o.min:0,max=Number.isFinite(+o.max)?+o.max:100;
 if(max<=min)throw Error('dial max must be larger than min');
