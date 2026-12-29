@@ -17,6 +17,10 @@ function testContainsAccessibleSceneSurface() {
   assert.match(html, /class="studio-scene"/);
   assert.match(html, /id="studioSceneCanvas"/);
   assert.match(html, /id="studioSceneStatus"[^>]*aria-live="polite"/);
+  assert.match(html, /id="studioSceneMotion"/);
+  assert.match(html, /id="studioSceneGraphics"/);
+  assert.match(html, /id="studioSceneFps"[^>]*aria-live="polite"/);
+  assert.match(html, /id="studioSceneReason"[^>]*aria-live="polite"/);
   assert.match(html, /CSS fallback/);
 }
 
@@ -25,6 +29,10 @@ function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /scene\.setTheme\(id\)/);
   assert.match(script, /candy:/);
   assert.match(script, /scene\.pulse\(/);
+  assert.match(script, /CandyUI\.quality\.setPreferences\(/);
+  assert.match(script, /scene\.setMotion\(/);
+  assert.match(script, /scene\.setGraphics\(/);
+  assert.match(script, /sceneControls/);
   assert.match(script, /materialStudio.*scene|scene.*materialStudio/s);
 }
 

@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme');
+const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
 const themes={
   obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度'},
   'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影'},
@@ -51,10 +51,16 @@ const options={
 };
 let current='obsidian', instances={}, customOptions={}, scene=null;
 function record(type,e){log.textContent=type+' / '+e.type+(e.value===undefined||type==='login'?'':' · '+JSON.stringify(e.value))}
-function updateSceneStatus(state){if(!sceneStatus||!state)return;sceneStatus.textContent=state.available?(state.active?'WebGL active':'WebGL paused'):'CSS fallback';sceneTheme.textContent=(state.theme||current).replace('-3d','').toUpperCase();}
-function initScene(){if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:current,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';}}
+function syncSceneControls(state=scene?.status){if(!state)return;if(sceneMotion)sceneMotion.checked=state.motion!=='reduce';sceneGraphics.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.sceneGraphics===state.graphics)));}
+function sceneReasonLabel(reason){return ({ready:'ready',frame:'running',pulse:'event pulse',theme:'theme sync',motion:'motion sync',graphics:'graphics sync',enabled:'enabled sync','context-lost':'context lost','context-restored':'context restored','context-restore-failed':'restore failed','graphics-fallback':'CSS fallback','graphics-restore-failed':'WebGL unavailable',fallback:'fallback'})[reason]||reason||'ready';}
+function updateSceneStatus(state){if(!sceneStatus||!state)return;sceneStatus.textContent=state.available?(state.active?'WebGL active':'WebGL paused'):'CSS fallback';sceneTheme.textContent=(state.theme||current).replace('-3d','').toUpperCase();if(sceneFps)sceneFps.textContent=state.fpsEstimate?String(state.fpsEstimate):'—';if(sceneReason)sceneReason.textContent=sceneReasonLabel(state.reason);syncSceneControls(state);}
+function applySceneMotion(mode){CandyUI.quality.setPreferences({motion:mode});if(scene)scene.setMotion(mode);syncSceneControls(scene?.status);}
+function applySceneGraphics(mode){CandyUI.quality.setPreferences({graphics:mode});if(scene)scene.setGraphics(mode);syncSceneControls(scene?.status);}
+function initScene(){if(sceneMotion){const prefs=CandyUI.quality?.getPreferences?.()||{};sceneMotion.checked=prefs.motion!=='reduce';}if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:current,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';if(sceneReason)sceneReason.textContent='init failed';}}
 const sceneEventTypes=['change','click','input','open','close','select','invalid','submit','confirm','files','progress','uploadStart','uploadSuccess','uploadError','cellChange','pageChange','loaded','move'];
 sceneEventTypes.forEach(type=>scope.addEventListener('candy:'+type,e=>{const component=e.target.closest?.('.candy')?.className.match(/candy-([\w-]+)/)?.[1]||'studio';if(scene)scene.pulse({type,component,value:e.detail?.value});},true));
+sceneMotion?.addEventListener('change',()=>applySceneMotion(sceneMotion.checked?'system':'reduce'));
+sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGraphics(button.dataset.sceneGraphics)));
 function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:current,onAction:e=>record(name,e)});}}
 function setTheme(id){if(!themes[id])return;current=id;scope.dataset.candyTheme=id;title.textContent=themes[id].title;subtitle.textContent=themes[id].subtitle;if(scene)scene.setTheme(id);updateSceneStatus(scene?.status||{theme:id,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(id)}
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
@@ -102,5 +108,5 @@ for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
   const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button');
   button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
 }
-initScene();mountAll();setTheme(current);window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},setTheme};
+initScene();mountAll();setTheme(current);window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},sceneControls:{setMotion:applySceneMotion,setGraphics:applySceneGraphics,get status(){return scene?.status||null}},setTheme};
 })();
