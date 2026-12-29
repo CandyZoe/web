@@ -8,6 +8,8 @@
     'porcelain-3d': { colors: ['#d8e2e0', '#7faaa8', '#f6fbeb'], speed: 0.28, grid: 8, glow: 0.58 },
     levitation: { colors: ['#07152a', '#183c62', '#67e4e2'], speed: 0.72, grid: 12, glow: 1.05 }
   };
+  const MOTIONS = ['system', 'reduce', 'full'];
+  const GRAPHICS = ['auto', 'fallback', 'webgl'];
 
   const VERTEX = 'attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }';
   const FRAGMENT = `
@@ -48,21 +50,41 @@
   function create(options = {}) {
     const canvas = typeof options.elem === 'string' ? document.querySelector(options.elem) : options.elem;
     const initialTheme = THEMES[options.theme] ? options.theme : 'obsidian';
-    const status = { available: false, active: false, theme: initialTheme, fpsEstimate: null, lastPulse: null };
+    const preferences = g.CandyUI?.quality?.getPreferences?.() || {};
+    const initialMotion = MOTIONS.includes(preferences.motion) ? preferences.motion : 'system';
+    const initialGraphics = GRAPHICS.includes(preferences.graphics) ? preferences.graphics : 'auto';
+    const status = { available: false, active: false, theme: initialTheme, fpsEstimate: null, lastPulse: null, motion: initialMotion, graphics: initialGraphics, reason: null, contextLost: false };
     let gl = null, program = null, buffer = null, vertexShader = null, fragmentShader = null, raf = 0, destroyed = false, enabled = options.enabled !== false;
     let observer = null, pulse = 0, pulseUntil = 0, lastFrame = 0, fpsFrames = 0, fpsStarted = 0;
-    let resizeFallback = null, visibilityFallback = null;
+    let resizeFallback = null, visibilityFallback = null, qualityListener = null, contextLostListener = null, contextRestoredListener = null;
 
     const report = reason => options.onStatus?.({ ...status, reason });
     const reducedMotion = () => {
-      const prefs = g.CandyUI?.quality?.getPreferences?.();
-      return prefs?.motion === 'reduce' || !!g.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      return status.motion === 'reduce' || status.motion === 'system' && !!g.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     };
-    const canUseWebGL = () => g.CandyUI?.quality?.allowWebGL?.() !== false && typeof canvas?.getContext === 'function';
+    const canUseWebGL = () => status.graphics !== 'fallback' && g.CandyUI?.quality?.allowWebGL?.() !== false && typeof canvas?.getContext === 'function';
 
-    function markFallback() {
+    function disposeResources(releaseGpu = true) {
+      if (releaseGpu && gl) {
+        if (buffer) gl.deleteBuffer?.(buffer);
+        if (program) gl.deleteProgram?.(program);
+        if (vertexShader) gl.deleteShader?.(vertexShader);
+        if (fragmentShader) gl.deleteShader?.(fragmentShader);
+      }
+      gl = null; program = null; buffer = null; vertexShader = null; fragmentShader = null;
+    }
+
+    function stopLoop() {
+      if (raf) { g.cancelAnimationFrame(raf); raf = 0; }
+    }
+
+    function markFallback(reason = 'fallback') {
+      stopLoop();
+      disposeResources();
       status.available = false;
       status.active = false;
+      status.contextLost = false;
+      status.reason = reason;
       if (canvas) {
         canvas.hidden = true;
         canvas.dataset.sceneFallback = 'true';
@@ -82,6 +104,7 @@
     function setup() {
       if (!canvas || !canUseWebGL()) return false;
       try {
+        disposeResources();
         gl = canvas.getContext('webgl', { alpha: true, antialias: true, premultipliedAlpha: true });
         if (!gl) return false;
         vertexShader = shader(gl.VERTEX_SHADER, VERTEX);
@@ -99,11 +122,13 @@
         gl.enable?.(gl.BLEND);
         gl.blendFunc?.(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
         status.available = true;
+        status.contextLost = false;
         canvas.hidden = false;
         canvas.dataset.sceneFallback = 'false';
         canvas.parentElement?.classList?.remove('studio-scene--fallback');
         return true;
       } catch {
+        disposeResources();
         return false;
       }
     }
@@ -128,8 +153,40 @@
       return next;
     }
 
+    function setMotion(next) {
+      if (!MOTIONS.includes(next)) throw Error('Unknown motion setting: ' + next);
+      status.motion = next;
+      if (reducedMotion()) stopLoop();
+      else if (enabled && status.available && !status.contextLost) schedule();
+      report('motion');
+      return next;
+    }
+
+    function setGraphics(next) {
+      if (!GRAPHICS.includes(next)) throw Error('Unknown graphics setting: ' + next);
+      status.graphics = next;
+      if (next === 'fallback') {
+        markFallback('graphics-fallback');
+        report('graphics');
+        return next;
+      }
+      if (!status.available || !gl) {
+        if (!setup()) {
+          markFallback('graphics-restore-failed');
+          report('graphics-restore-failed');
+          return next;
+        }
+        resize();
+      }
+      status.active = enabled && !status.contextLost;
+      status.reason = 'graphics';
+      report('graphics');
+      schedule();
+      return next;
+    }
+
     function draw(now) {
-      if (!gl || !program || destroyed || !enabled || !status.available) return;
+      if (!gl || !program || destroyed || !enabled || !status.available || status.contextLost) return;
       const theme = THEMES[status.theme];
       const elapsed = Math.max(0, now - (lastFrame || now));
       lastFrame = now;
@@ -155,7 +212,7 @@
     }
 
     function schedule() {
-      if (raf || destroyed || !status.available || !enabled || reducedMotion() || document.hidden) return;
+      if (raf || destroyed || !status.available || !enabled || status.contextLost || reducedMotion() || document.hidden) return;
       raf = g.requestAnimationFrame(now => { raf = 0; draw(now); schedule(); });
     }
 
@@ -170,8 +227,8 @@
 
     function setEnabled(next) {
       enabled = !!next;
-      status.active = status.available && enabled;
-      if (!enabled && raf) { g.cancelAnimationFrame(raf); raf = 0; }
+      status.active = status.available && enabled && !status.contextLost;
+      if (!enabled) stopLoop();
       if (enabled) schedule();
       report('enabled');
       return enabled;
@@ -180,23 +237,56 @@
     function destroy() {
       if (destroyed) return;
       destroyed = true;
-      if (raf) { g.cancelAnimationFrame(raf); raf = 0; }
+      stopLoop();
       observer?.disconnect?.();
       if (resizeFallback) g.removeEventListener?.('resize', resizeFallback);
       if (visibilityFallback) document.removeEventListener?.('visibilitychange', visibilityFallback);
-      if (gl) {
-        if (buffer) gl.deleteBuffer(buffer);
-        if (program) gl.deleteProgram(program);
-        if (vertexShader) gl.deleteShader(vertexShader);
-        if (fragmentShader) gl.deleteShader(fragmentShader);
-      }
+      if (qualityListener) document.removeEventListener?.('candy:qualitychange', qualityListener);
+      if (contextLostListener) canvas?.removeEventListener?.('webglcontextlost', contextLostListener);
+      if (contextRestoredListener) canvas?.removeEventListener?.('webglcontextrestored', contextRestoredListener);
+      disposeResources();
       status.active = false;
       report('destroy');
     }
 
+    qualityListener = event => {
+      const next = event?.detail || {};
+      if (MOTIONS.includes(next.motion)) setMotion(next.motion);
+      if (GRAPHICS.includes(next.graphics) && next.graphics !== status.graphics) setGraphics(next.graphics);
+    };
+    contextLostListener = event => {
+      event?.preventDefault?.();
+      if (destroyed) return;
+      stopLoop();
+      disposeResources(false);
+      status.available = false;
+      status.active = false;
+      status.contextLost = true;
+      status.reason = 'context-lost';
+      report('context-lost');
+    };
+    contextRestoredListener = () => {
+      if (destroyed || status.graphics === 'fallback') return;
+      status.contextLost = false;
+      if (!setup()) {
+        markFallback('context-restore-failed');
+        report('context-restore-failed');
+        return;
+      }
+      status.active = enabled;
+      status.reason = 'context-restored';
+      resize();
+      schedule();
+      report('context-restored');
+    };
+
+    document.addEventListener?.('candy:qualitychange', qualityListener);
+    canvas?.addEventListener?.('webglcontextlost', contextLostListener);
+    canvas?.addEventListener?.('webglcontextrestored', contextRestoredListener);
+
     if (!setup()) {
-      markFallback();
-      return { setTheme, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status }; } };
+      markFallback('fallback');
+      return { setTheme, setMotion, setGraphics, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status }; } };
     }
 
     status.active = enabled;
@@ -207,7 +297,7 @@
     document.addEventListener?.('visibilitychange', visibilityFallback);
     schedule();
     report('ready');
-    return { setTheme, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status, lastPulse: status.lastPulse && { ...status.lastPulse } }; } };
+    return { setTheme, setMotion, setGraphics, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status, lastPulse: status.lastPulse && { ...status.lastPulse } }; } };
   }
 
   g.CandyScene = { themes: Object.keys(THEMES), create };

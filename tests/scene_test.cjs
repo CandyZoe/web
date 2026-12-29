@@ -8,6 +8,7 @@ function makeEnvironment({ webgl = true, reducedMotion = false, allowWebGL = tru
   const rafQueue = new Map();
   const observers = [];
   const glCalls = { viewport: [], drawArrays: 0, deleted: 0 };
+  const canvasListeners = new Map();
   let nextFrame = 1;
 
   const gl = webgl ? {
@@ -26,16 +27,20 @@ function makeEnvironment({ webgl = true, reducedMotion = false, allowWebGL = tru
     drawArrays() { glCalls.drawArrays++; }
   } : null;
 
+  let currentGl = gl;
   const canvas = {
     width: 0, height: 0, hidden: false, style: {}, dataset: {}, parentElement: { classList: { add() {}, remove() {} } },
     getBoundingClientRect: () => ({ width: 320, height: 180 }),
-    getContext: () => gl
+    getContext: () => currentGl,
+    addEventListener(type, handler) { canvasListeners.set(type, handler); },
+    removeEventListener(type, handler) { if (canvasListeners.get(type) === handler) canvasListeners.delete(type); }
   };
   const listeners = new Map();
   const document = {
     hidden: false,
     addEventListener(type, handler) { listeners.set(type, handler); },
-    removeEventListener(type, handler) { if (listeners.get(type) === handler) listeners.delete(type); }
+    removeEventListener(type, handler) { if (listeners.get(type) === handler) listeners.delete(type); },
+    dispatchEvent(event) { listeners.get(event.type)?.(event); }
   };
   const window = {
     devicePixelRatio: 2,
@@ -67,7 +72,10 @@ function makeEnvironment({ webgl = true, reducedMotion = false, allowWebGL = tru
   context.window.cancelAnimationFrame = context.cancelAnimationFrame;
   vm.createContext(context);
   return {
-    canvas, context, glCalls, observers, listeners,
+    canvas, context, glCalls, observers, listeners, canvasListeners,
+    emitCanvas(type, event = {}) { canvasListeners.get(type)?.({ type, ...event }); },
+    emitDocument(type, event = {}) { document.dispatchEvent({ type, ...event }); },
+    disableWebGL() { currentGl = null; },
     flushFrame() { const [id, callback] = rafQueue.entries().next().value || []; if (id) { rafQueue.delete(id); callback(1000); } },
     queuedFrames() { return rafQueue.size; }
   };
@@ -138,6 +146,65 @@ function testReducedMotionKeepsStaticSceneWithoutLoop() {
   scene.destroy();
 }
 
+function testQualityControlsSynchronizeMotionAndGraphics() {
+  const env = makeEnvironment();
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian' });
+  assert.equal(scene.status.motion, 'system');
+  assert.equal(scene.status.graphics, 'auto');
+  scene.setMotion('reduce');
+  assert.equal(scene.status.motion, 'reduce');
+  assert.equal(env.queuedFrames(), 0);
+  assert.throws(() => scene.setMotion('turbo'), /Unknown motion setting/);
+  scene.setGraphics('fallback');
+  assert.equal(scene.status.graphics, 'fallback');
+  assert.equal(scene.status.available, false);
+  assert.throws(() => scene.setGraphics('canvas'), /Unknown graphics setting/);
+  scene.destroy();
+}
+
+function testQualityEventUpdatesScenePolicy() {
+  const env = makeEnvironment();
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian' });
+  env.emitDocument('candy:qualitychange', { detail: { motion: 'reduce', graphics: 'fallback' } });
+  assert.equal(scene.status.motion, 'reduce');
+  assert.equal(scene.status.graphics, 'fallback');
+  assert.equal(scene.status.available, false);
+  scene.destroy();
+}
+
+function testContextLossStopsAndContextRestoreResumesScene() {
+  const env = makeEnvironment();
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'levitation' });
+  let prevented = false;
+  env.emitCanvas('webglcontextlost', { preventDefault() { prevented = true; } });
+  assert.equal(prevented, true);
+  assert.equal(scene.status.contextLost, true);
+  assert.equal(scene.status.active, false);
+  assert.equal(scene.status.reason, 'context-lost');
+  env.emitCanvas('webglcontextrestored');
+  assert.equal(scene.status.contextLost, false);
+  assert.equal(scene.status.available, true);
+  assert.equal(scene.status.active, true);
+  assert.equal(scene.status.reason, 'context-restored');
+  env.flushFrame();
+  assert.ok(env.glCalls.drawArrays > 0);
+  scene.destroy();
+}
+
+function testContextRestoreFailureFallsBackSafely() {
+  const env = makeEnvironment();
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'porcelain-3d' });
+  env.emitCanvas('webglcontextlost', { preventDefault() {} });
+  env.disableWebGL();
+  env.emitCanvas('webglcontextrestored');
+  assert.equal(scene.status.available, false);
+  assert.equal(scene.status.active, false);
+  assert.equal(scene.status.contextLost, false);
+  assert.equal(scene.status.reason, 'context-restore-failed');
+  assert.equal(env.canvas.hidden, true);
+  scene.destroy();
+}
+
 function testDestroyDisconnectsResourcesAndHandlesZeroSizeResize() {
   const env = makeEnvironment();
   const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian' });
@@ -156,5 +223,9 @@ testUnknownInitialThemeUsesSafeDefault();
 testPulseSchedulesBoundedVisualFeedback();
 testFallsBackWithoutWebGLOrWhenPolicyDisablesIt();
 testReducedMotionKeepsStaticSceneWithoutLoop();
+testQualityControlsSynchronizeMotionAndGraphics();
+testQualityEventUpdatesScenePolicy();
+testContextLossStopsAndContextRestoreResumesScene();
+testContextRestoreFailureFallsBackSafely();
 testDestroyDisconnectsResourcesAndHandlesZeroSizeResize();
-console.log('scene runtime tests: 7 passed');
+console.log('scene runtime tests: 11 passed');
