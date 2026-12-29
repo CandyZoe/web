@@ -6,7 +6,10 @@
   const THEMES = {
     obsidian: { colors: ['#09131d', '#202c39', '#e4bd71'], speed: 0.45, grid: 10, glow: 0.82 },
     'porcelain-3d': { colors: ['#d8e2e0', '#7faaa8', '#f6fbeb'], speed: 0.28, grid: 8, glow: 0.58 },
-    levitation: { colors: ['#07152a', '#183c62', '#67e4e2'], speed: 0.72, grid: 12, glow: 1.05 }
+    levitation: { colors: ['#07152a', '#183c62', '#67e4e2'], speed: 0.72, grid: 12, glow: 1.05 },
+    holographic: { colors: ['#080718', '#2a1852', '#63f5ff'], speed: 0.9, grid: 14, glow: 1.2 },
+    titanium: { colors: ['#12171d', '#394550', '#b9e8ff'], speed: 0.36, grid: 11, glow: 0.62 },
+    pearl: { colors: ['#eef4f4', '#b9cfe2', '#f5b7d9'], speed: 0.22, grid: 7, glow: 0.44 }
   };
   const MOTIONS = ['system', 'reduce', 'full'];
   const GRAPHICS = ['auto', 'fallback', 'webgl'];
