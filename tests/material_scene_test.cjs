@@ -5,6 +5,7 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'material-studio.html'), 'utf8');
 const script = fs.readFileSync(path.join(root, 'docs', 'material-studio.js'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'docs', 'material-studio.css'), 'utf8');
 
 function testLoadsSceneBeforeStudioBridge() {
   const sceneIndex = html.indexOf('core/scene.js');
@@ -36,7 +37,16 @@ function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /materialStudio.*scene|scene.*materialStudio/s);
 }
 
+function testStylesControlConsoleResponsively() {
+  assert.match(css, /\.studio-scene-controls/);
+  assert.match(css, /\.studio-scene-graphics/);
+  assert.match(css, /\.studio-scene-runtime/);
+  assert.match(css, /@media\(max-width:620px\)[\s\S]*\.studio-scene-controls/);
+  assert.match(css, /@media\(prefers-reduced-motion:reduce\)[\s\S]*\.studio-scene-controls/);
+}
+
 testLoadsSceneBeforeStudioBridge();
 testContainsAccessibleSceneSurface();
 testBridgeCreatesSceneAndForwardsThemeAndEvents();
-console.log('material scene integration tests: 3 passed');
+testStylesControlConsoleResponsively();
+console.log('material scene integration tests: 4 passed');
