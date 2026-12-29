@@ -259,4 +259,3 @@ git status --short
 ```
 
 Only commit if verification required a tracked adjustment; otherwise leave the working tree clean after the task commits.
-
