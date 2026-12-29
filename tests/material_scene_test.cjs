@@ -45,13 +45,13 @@ function testVisualThemePacksAreRegisteredWithoutNewComponentVariants() {
   const stylesheetIndex = html.indexOf('core/themes/visual-packs.css');
   const v3Index = html.indexOf('core/premium-material-v3.css');
   assert.ok(stylesheetIndex > v3Index, 'visual theme CSS must load after premium v3');
-  for (const theme of ['holographic', 'titanium', 'pearl']) {
+  for (const theme of ['holographic', 'titanium', 'pearl', 'liquid-glass', 'mechanical-glow']) {
     assert.match(html, new RegExp('data-style="' + theme + '"'));
     assert.match(script, new RegExp(theme + ':\\{[^}]*variant:', 's'));
     assert.match(script, new RegExp(theme + ':\\{[^}]*scene:', 's'));
     assert.match(visualCss, new RegExp('data-candy-theme="' + theme + '"'));
   }
-  assert.equal((html.match(/data-style="/g) || []).length, 6);
+  assert.equal((html.match(/data-style="/g) || []).length, 8);
   assert.match(script, /scope\.dataset\.candyTheme=id/);
   assert.doesNotMatch(script, /instance\.setVariant\(id\)/);
 }
