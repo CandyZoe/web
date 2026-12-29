@@ -47,7 +47,8 @@
 
   function create(options = {}) {
     const canvas = typeof options.elem === 'string' ? document.querySelector(options.elem) : options.elem;
-    const status = { available: false, active: false, theme: options.theme || 'obsidian', fpsEstimate: null, lastPulse: null };
+    const initialTheme = THEMES[options.theme] ? options.theme : 'obsidian';
+    const status = { available: false, active: false, theme: initialTheme, fpsEstimate: null, lastPulse: null };
     let gl = null, program = null, buffer = null, vertexShader = null, fragmentShader = null, raf = 0, destroyed = false, enabled = options.enabled !== false;
     let observer = null, pulse = 0, pulseUntil = 0, lastFrame = 0, fpsFrames = 0, fpsStarted = 0;
     let resizeFallback = null, visibilityFallback = null;

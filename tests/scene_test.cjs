@@ -98,6 +98,13 @@ function testSwitchesThemeAndRejectsUnknownTheme() {
   scene.destroy();
 }
 
+function testUnknownInitialThemeUsesSafeDefault() {
+  const env = makeEnvironment();
+  const scene = loadScene(env).create({ elem: env.canvas, theme: 'unknown' });
+  assert.equal(scene.status.theme, 'obsidian');
+  scene.destroy();
+}
+
 function testPulseSchedulesBoundedVisualFeedback() {
   const env = makeEnvironment();
   const scene = loadScene(env).create({ elem: env.canvas, theme: 'porcelain-3d' });
@@ -145,8 +152,9 @@ function testDestroyDisconnectsResourcesAndHandlesZeroSizeResize() {
 
 testCreatesSceneAndResizesCanvas();
 testSwitchesThemeAndRejectsUnknownTheme();
+testUnknownInitialThemeUsesSafeDefault();
 testPulseSchedulesBoundedVisualFeedback();
 testFallsBackWithoutWebGLOrWhenPolicyDisablesIt();
 testReducedMotionKeepsStaticSceneWithoutLoop();
 testDestroyDisconnectsResourcesAndHandlesZeroSizeResize();
-console.log('scene runtime tests: 6 passed');
+console.log('scene runtime tests: 7 passed');
