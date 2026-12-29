@@ -30,6 +30,26 @@
     linear-gradient(145deg, #d7e7e8 0%, #f8f6f3 47%, #bcd4e2 100%) !important;
 }
 
+.studio-shell[data-candy-theme="liquid-glass"] {
+  --pack-accent: #b9f3ff;
+  --pack-accent-2: #d8c9ff;
+  --pack-ink: #153b5c;
+  background:
+    radial-gradient(circle at 10% 0%, #ffffffdd 0, #d8f3ff99 18%, transparent 42%),
+    radial-gradient(circle at 92% 12%, #d8c9ff66, transparent 30%),
+    linear-gradient(145deg, #b9dff0 0%, #edfaff 45%, #abc8df 100%) !important;
+}
+
+.studio-shell[data-candy-theme="mechanical-glow"] {
+  --pack-accent: #38e3ff;
+  --pack-accent-2: #8cf4ff;
+  --pack-ink: #d8f7ff;
+  background:
+    radial-gradient(circle at 14% 0%, #36d9ff22, transparent 30%),
+    radial-gradient(circle at 88% 14%, #6ee7ff18, transparent 26%),
+    linear-gradient(145deg, #061019 0%, #101f2c 48%, #050b12 100%) !important;
+}
+
 .studio-shell[data-candy-theme="holographic"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]),
 .studio-shell[data-candy-theme="titanium"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]),
 .studio-shell[data-candy-theme="pearl"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) {
@@ -177,16 +197,49 @@
 
 .studio-shell[data-candy-theme="holographic"] .studio-nav [data-style="holographic"],
 .studio-shell[data-candy-theme="titanium"] .studio-nav [data-style="titanium"],
-.studio-shell[data-candy-theme="pearl"] .studio-nav [data-style="pearl"] {
+.studio-shell[data-candy-theme="pearl"] .studio-nav [data-style="pearl"],
+.studio-shell[data-candy-theme="liquid-glass"] .studio-nav [data-style="liquid-glass"],
+.studio-shell[data-candy-theme="mechanical-glow"] .studio-nav [data-style="mechanical-glow"] {
   color: var(--pack-accent);
   border-color: var(--pack-accent);
   box-shadow: 0 0 16px color-mix(in srgb, var(--pack-accent) 42%, transparent);
 }
 
+.studio-shell[data-candy-theme="liquid-glass"] .candy:is([data-variant="levitation"],[data-variant="obsidian"],[data-variant="porcelain-3d"]),
+.studio-shell[data-candy-theme="mechanical-glow"] .candy:is([data-variant="levitation"],[data-variant="obsidian"],[data-variant="porcelain-3d"]) {
+  --pm-accent: var(--pack-accent);
+  --pm-glow: color-mix(in srgb, var(--pack-accent) 58%, transparent);
+  --pm-edge: var(--pack-accent);
+}
+
+.studio-shell[data-candy-theme="liquid-glass"] .candy:is([data-variant="levitation"],[data-variant="obsidian"],[data-variant="porcelain-3d"]) {
+  --pm-panel: #eefaff;
+  --pm-well: #c4e3ef;
+  --pm-lo: #9fc5d8;
+  --pm-text: #153b5c;
+  --pm-muted: #426582;
+  --pm-radius: 16px;
+  --pm-panel-radius: 22px;
+  --pm-key-radius: 14px;
+}
+
+.studio-shell[data-candy-theme="mechanical-glow"] .candy:is([data-variant="levitation"],[data-variant="obsidian"],[data-variant="porcelain-3d"]) {
+  --pm-panel: #1b3142;
+  --pm-well: #08141f;
+  --pm-lo: #071019;
+  --pm-text: #d8f7ff;
+  --pm-muted: #86b2c1;
+  --pm-radius: 4px;
+  --pm-panel-radius: 6px;
+  --pm-key-radius: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .studio-shell[data-candy-theme="holographic"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
   .studio-shell[data-candy-theme="titanium"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
-  .studio-shell[data-candy-theme="pearl"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) * {
+  .studio-shell[data-candy-theme="pearl"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
+  .studio-shell[data-candy-theme="liquid-glass"] .candy:is([data-variant="liquid-glass"],[data-variant="mechanical-glow"],[data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
+  .studio-shell[data-candy-theme="mechanical-glow"] .candy:is([data-variant="liquid-glass"],[data-variant="mechanical-glow"],[data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) * {
     animation: none !important;
     transition: none !important;
   }
@@ -194,7 +247,9 @@
 
 [data-candy-motion="reduce"] .studio-shell[data-candy-theme="holographic"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
 [data-candy-motion="reduce"] .studio-shell[data-candy-theme="titanium"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
-[data-candy-motion="reduce"] .studio-shell[data-candy-theme="pearl"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) * {
+[data-candy-motion="reduce"] .studio-shell[data-candy-theme="pearl"] .candy:is([data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
+[data-candy-motion="reduce"] .studio-shell[data-candy-theme="liquid-glass"] .candy:is([data-variant="liquid-glass"],[data-variant="mechanical-glow"],[data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) *,
+[data-candy-motion="reduce"] .studio-shell[data-candy-theme="mechanical-glow"] .candy:is([data-variant="liquid-glass"],[data-variant="mechanical-glow"],[data-variant="obsidian"],[data-variant="porcelain-3d"],[data-variant="levitation"]) * {
   animation: none !important;
   transition: none !important;
 }

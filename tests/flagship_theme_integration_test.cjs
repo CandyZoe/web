@@ -8,11 +8,12 @@ const themes=['liquid-glass','mechanical-glow'];
 const flagship=['button','card','input','select','slider','dial','lever','tabs','modal','toast'];
 for(const theme of themes){
   assert.match(html,new RegExp('data-style="'+theme+'"'),theme+' theme button');
-  assert.match(script,new RegExp(theme+':\\{[^}]*variant:', 's'),theme+' theme variant');
-  assert.match(script,new RegExp(theme+':\\{[^}]*scene:', 's'),theme+' theme scene');
-  assert.match(script,new RegExp(theme+':\\{[^}]*flagship:true', 's'),theme+' flagship marker');
-  assert.match(script,new RegExp(theme+':\\{[^}]*fallbackVariant:\'levitation\'', 's'),theme+' fallback variant');
-  assert.match(scene,new RegExp(theme+':\\s*\\{'),theme+' scene registration');
+  const key='[\'\"]?'+theme+'[\'\"]?\\s*:';
+  assert.match(script,new RegExp(key+'\\s*\\{[^}]*variant:', 's'),theme+' theme variant');
+  assert.match(script,new RegExp(key+'\\s*\\{[^}]*scene:', 's'),theme+' theme scene');
+  assert.match(script,new RegExp(key+'\\s*\\{[^}]*flagship:true', 's'),theme+' flagship marker');
+  assert.match(script,new RegExp(key+'\\s*\\{[^}]*fallbackVariant:\'levitation\'', 's'),theme+' fallback variant');
+  assert.match(scene,new RegExp(key+'\\s*\\{'),theme+' scene registration');
   assert.match(visualCss,new RegExp('data-candy-theme="'+theme+'"'),theme+' visual pack');
 }
 assert.equal((html.match(/data-style="/g)||[]).length,8,'Material Studio must expose eight theme buttons');

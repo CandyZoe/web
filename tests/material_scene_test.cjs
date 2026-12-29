@@ -31,7 +31,7 @@ function testContainsAccessibleSceneSurface() {
 function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /CandyScene\.create\(/);
   assert.match(script, /scene\.setTheme\(theme\.scene\)/);
-  assert.match(script, /instance\.setVariant\(theme\.variant\)/);
+  assert.match(script, /instance\.setVariant\(resolveVariant\(name,theme\)\)/);
   assert.match(script, /candy:/);
   assert.match(script, /scene\.pulse\(/);
   assert.match(script, /CandyUI\.quality\.setPreferences\(/);
@@ -47,8 +47,9 @@ function testVisualThemePacksAreRegisteredWithoutNewComponentVariants() {
   assert.ok(stylesheetIndex > v3Index, 'visual theme CSS must load after premium v3');
   for (const theme of ['holographic', 'titanium', 'pearl', 'liquid-glass', 'mechanical-glow']) {
     assert.match(html, new RegExp('data-style="' + theme + '"'));
-    assert.match(script, new RegExp(theme + ':\\{[^}]*variant:', 's'));
-    assert.match(script, new RegExp(theme + ':\\{[^}]*scene:', 's'));
+    const key = "['\"]?" + theme + "['\"]?\\s*:";
+    assert.match(script, new RegExp(key + "\\s*\\{[^}]*variant:", 's'));
+    assert.match(script, new RegExp(key + "\\s*\\{[^}]*scene:", 's'));
     assert.match(visualCss, new RegExp('data-candy-theme="' + theme + '"'));
   }
   assert.equal((html.match(/data-style="/g) || []).length, 8);
