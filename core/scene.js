@@ -9,7 +9,9 @@
     levitation: { colors: ['#07152a', '#183c62', '#67e4e2'], speed: 0.72, grid: 12, glow: 1.05 },
     holographic: { colors: ['#080718', '#2a1852', '#63f5ff'], speed: 0.9, grid: 14, glow: 1.2 },
     titanium: { colors: ['#12171d', '#394550', '#b9e8ff'], speed: 0.36, grid: 11, glow: 0.62 },
-    pearl: { colors: ['#eef4f4', '#b9cfe2', '#f5b7d9'], speed: 0.22, grid: 7, glow: 0.44 }
+    pearl: { colors: ['#eef4f4', '#b9cfe2', '#f5b7d9'], speed: 0.22, grid: 7, glow: 0.44 },
+    'liquid-glass': { colors: ['#d8f3ff', '#6fabc8', '#dffbff'], speed: 0.34, grid: 16, glow: 0.9 },
+    'mechanical-glow': { colors: ['#07111a', '#1f3c4d', '#38e3ff'], speed: 0.68, grid: 13, glow: 1.15 }
   };
   const MOTIONS = ['system', 'reduce', 'full'];
   const GRAPHICS = ['auto', 'fallback', 'webgl'];
