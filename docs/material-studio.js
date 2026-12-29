@@ -81,20 +81,22 @@ document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListen
 // Open a real, independent preview for configuration; apply explicitly to the originating card.
 function editParameters(name,panel){
   const dialog=document.createElement('dialog');dialog.className='cui-dialog';dialog.setAttribute('aria-label','控件参数调试');
-  dialog.innerHTML='<div class="cui-dialog-head"><h2></h2><button type="button" class="cui-parameter-btn" data-close>关闭</button></div><div class="cui-dialog-grid"><section class="cui-dialog-preview"><div class="cui-dialog-preview-title"><span>实时预览</span><select aria-label="预览主题"><option value="obsidian">曜石仪表</option><option value="porcelain-3d">浮雕陶瓷</option><option value="levitation">磁悬浮舱</option></select></div><div class="cui-dialog-stage"></div><p>参数即时生效；预览主题仅供比较，同步时保留工作台主题。</p><div style="padding:0 14px 14px"><button type="button" class="cui-parameter-btn cui-primary" data-apply>应用到当前控件</button></div></section><div class="cui-parameter-editor"></div></div>';
+  dialog.innerHTML='<div class="cui-dialog-head"><h2></h2><button type="button" class="cui-parameter-btn" data-close>关闭</button></div><div class="cui-dialog-grid"><section class="cui-dialog-preview"><div class="cui-dialog-preview-title"><span>实时预览</span><select aria-label="预览主题"></select></div><div class="cui-dialog-stage"></div><p>参数即时生效；预览主题仅供比较，同步时保留工作台主题。</p><div style="padding:0 14px 14px"><button type="button" class="cui-parameter-btn cui-primary" data-apply>应用到当前控件</button></div></section><div class="cui-parameter-editor"></div></div>';
   const stage=dialog.querySelector('.cui-dialog-stage'),themeSelect=dialog.querySelector('select'),editorHost=dialog.querySelector('.cui-parameter-editor'),previewTitle=dialog.querySelector('h2');
+  Object.entries(themes).forEach(([id,theme])=>{const option=document.createElement('option');option.value=id;option.textContent=theme.title;themeSelect.append(option);});
+  let previewThemeId=current;
   previewTitle.textContent=panel.querySelector('h2').firstChild.textContent.trim()+' · 参数调试';
   document.body.append(dialog);
   let preview=null,opts={...options[name],...(customOptions[name]||{}),variant:resolveVariant(name,themes[current]),style:instances[name].getStyle()};
   if(instances[name].getValue&& !['login','table','form','upload','button','modal','toast','tooltip'].includes(name)){try{opts.value=instances[name].getValue();}catch{}}
   function draw(next){
-    const host=document.createElement('div'),candidate=CandyUI[name].render({elem:host,...next});
-    preview?.destroy();preview=candidate;opts={...next};stage.replaceChildren(preview.root);stage.dataset.candyTheme=opts.variant;themeSelect.value=opts.variant;
+    const host=document.createElement('div'),previewVariant=resolveVariant(name,themes[previewThemeId]),candidate=CandyUI[name].render({elem:host,...next,variant:previewVariant});
+    preview?.destroy();preview=candidate;opts={...next,variant:previewVariant};stage.replaceChildren(preview.root);stage.dataset.candyTheme=previewThemeId;themeSelect.value=previewThemeId;
   }
   try{draw(opts);}catch(e){dialog.remove();log.textContent='参数预览错误：'+e.message;return;}
   const {variant:initialVariant,style:initialStyle,...initialData}=opts;
   const editor=CandyStyleEditor.mount(editorHost,{name,getInstance:()=>preview,getOptions:()=>opts,applyOptions:draw});
-  themeSelect.addEventListener('change',()=>{preview.setVariant(themeSelect.value);opts.variant=themeSelect.value;stage.dataset.candyTheme=opts.variant;editor.refresh(true)});
+  themeSelect.addEventListener('change',()=>{previewThemeId=themeSelect.value;draw(opts);editor.refresh(true)});
   dialog.querySelector('[data-close]').onclick=()=>dialog.close();
   dialog.querySelector('[data-apply]').onclick=()=>{
     const {variant,style,...data}=opts;
