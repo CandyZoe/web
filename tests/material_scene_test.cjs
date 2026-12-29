@@ -6,6 +6,9 @@ const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'material-studio.html'), 'utf8');
 const script = fs.readFileSync(path.join(root, 'docs', 'material-studio.js'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'docs', 'material-studio.css'), 'utf8');
+const visualCss = fs.existsSync(path.join(root, 'core', 'themes', 'visual-packs.css'))
+  ? fs.readFileSync(path.join(root, 'core', 'themes', 'visual-packs.css'), 'utf8')
+  : '';
 
 function testLoadsSceneBeforeStudioBridge() {
   const sceneIndex = html.indexOf('core/scene.js');
@@ -27,7 +30,8 @@ function testContainsAccessibleSceneSurface() {
 
 function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /CandyScene\.create\(/);
-  assert.match(script, /scene\.setTheme\(id\)/);
+  assert.match(script, /scene\.setTheme\(themes\[id\]\.scene\)/);
+  assert.match(script, /instance\.setVariant\(themes\[id\]\.variant\)/);
   assert.match(script, /candy:/);
   assert.match(script, /scene\.pulse\(/);
   assert.match(script, /CandyUI\.quality\.setPreferences\(/);
@@ -35,6 +39,21 @@ function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /scene\.setGraphics\(/);
   assert.match(script, /sceneControls/);
   assert.match(script, /materialStudio.*scene|scene.*materialStudio/s);
+}
+
+function testVisualThemePacksAreRegisteredWithoutNewComponentVariants() {
+  const stylesheetIndex = html.indexOf('core/themes/visual-packs.css');
+  const v3Index = html.indexOf('core/premium-material-v3.css');
+  assert.ok(stylesheetIndex > v3Index, 'visual theme CSS must load after premium v3');
+  for (const theme of ['holographic', 'titanium', 'pearl']) {
+    assert.match(html, new RegExp('data-style="' + theme + '"'));
+    assert.match(script, new RegExp(theme + ':\\{[^}]*variant:', 's'));
+    assert.match(script, new RegExp(theme + ':\\{[^}]*scene:', 's'));
+    assert.match(visualCss, new RegExp('data-candy-theme="' + theme + '"'));
+  }
+  assert.equal((html.match(/data-style="/g) || []).length, 6);
+  assert.match(script, /scope\.dataset\.candyTheme=id/);
+  assert.doesNotMatch(script, /instance\.setVariant\(id\)/);
 }
 
 function testStylesControlConsoleResponsively() {

@@ -102,6 +102,11 @@ function testSwitchesThemeAndRejectsUnknownTheme() {
   const scene = loadScene(env).create({ elem: env.canvas, theme: 'obsidian' });
   scene.setTheme('levitation');
   assert.equal(scene.status.theme, 'levitation');
+  for (const theme of ['holographic', 'titanium', 'pearl']) {
+    assert.ok(loadScene(env).themes.includes(theme), theme + ' must be registered');
+    scene.setTheme(theme);
+    assert.equal(scene.status.theme, theme);
+  }
   assert.throws(() => scene.setTheme('unknown'), /Unknown scene theme/);
   scene.destroy();
 }
