@@ -30,8 +30,8 @@ function testContainsAccessibleSceneSurface() {
 
 function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /CandyScene\.create\(/);
-  assert.match(script, /scene\.setTheme\(themes\[id\]\.scene\)/);
-  assert.match(script, /instance\.setVariant\(themes\[id\]\.variant\)/);
+  assert.match(script, /scene\.setTheme\(theme\.scene\)/);
+  assert.match(script, /instance\.setVariant\(theme\.variant\)/);
   assert.match(script, /candy:/);
   assert.match(script, /scene\.pulse\(/);
   assert.match(script, /CandyUI\.quality\.setPreferences\(/);
@@ -67,5 +67,6 @@ function testStylesControlConsoleResponsively() {
 testLoadsSceneBeforeStudioBridge();
 testContainsAccessibleSceneSurface();
 testBridgeCreatesSceneAndForwardsThemeAndEvents();
+testVisualThemePacksAreRegisteredWithoutNewComponentVariants();
 testStylesControlConsoleResponsively();
-console.log('material scene integration tests: 4 passed');
+console.log('material scene integration tests: 5 passed');

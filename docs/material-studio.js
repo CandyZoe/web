@@ -2,9 +2,12 @@
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
 const themes={
-  obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度'},
-  'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影'},
-  levitation:{title:'磁悬浮舱',subtitle:'深海光学 · 悬浮导轨 · 冷光边缘'}
+  obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度',variant:'obsidian',scene:'obsidian',accent:'#e4bd71'},
+  'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影',variant:'porcelain-3d',scene:'porcelain-3d',accent:'#7faaa8'},
+  levitation:{title:'磁悬浮舱',subtitle:'深海光学 · 悬浮导轨 · 冷光边缘',variant:'levitation',scene:'levitation',accent:'#67e4e2'},
+  holographic:{title:'全息棱镜',subtitle:'紫青霓虹 · 玻璃边缘 · 全息色带',variant:'levitation',scene:'holographic',accent:'#63f5ff'},
+  titanium:{title:'钛合金舱',subtitle:'冷灰金属 · 机械切角 · 白色高光',variant:'obsidian',scene:'titanium',accent:'#b9e8ff'},
+  pearl:{title:'珍珠陶境',subtitle:'柔白釉面 · 彩色折射 · 轻盈悬浮',variant:'porcelain-3d',scene:'pearl',accent:'#f5b7d9'}
 };
 const options={
  button:{text:'应用设置'},
@@ -56,16 +59,16 @@ function sceneReasonLabel(reason){return ({ready:'ready',frame:'running',pulse:'
 function updateSceneStatus(state){if(!sceneStatus||!state)return;sceneStatus.textContent=state.available?(state.active?'WebGL active':'WebGL paused'):'CSS fallback';sceneTheme.textContent=(state.theme||current).replace('-3d','').toUpperCase();if(sceneFps)sceneFps.textContent=state.fpsEstimate?String(state.fpsEstimate):'—';if(sceneReason)sceneReason.textContent=sceneReasonLabel(state.reason);syncSceneControls(state);}
 function applySceneMotion(mode){CandyUI.quality.setPreferences({motion:mode});if(scene)scene.setMotion(mode);syncSceneControls(scene?.status);}
 function applySceneGraphics(mode){CandyUI.quality.setPreferences({graphics:mode});if(scene)scene.setGraphics(mode);syncSceneControls(scene?.status);}
-function initScene(){if(sceneMotion){const prefs=CandyUI.quality?.getPreferences?.()||{};sceneMotion.checked=prefs.motion!=='reduce';}if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:current,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';if(sceneReason)sceneReason.textContent='init failed';}}
+function initScene(){if(sceneMotion){const prefs=CandyUI.quality?.getPreferences?.()||{};sceneMotion.checked=prefs.motion!=='reduce';}if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:themes[current].scene,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';if(sceneReason)sceneReason.textContent='init failed';}}
 const sceneEventTypes=['change','click','input','open','close','select','invalid','submit','confirm','files','progress','uploadStart','uploadSuccess','uploadError','cellChange','pageChange','loaded','move'];
 sceneEventTypes.forEach(type=>scope.addEventListener('candy:'+type,e=>{const component=e.target.closest?.('.candy')?.className.match(/candy-([\w-]+)/)?.[1]||'studio';if(scene)scene.pulse({type,component,value:e.detail?.value});},true));
 sceneMotion?.addEventListener('change',()=>applySceneMotion(sceneMotion.checked?'system':'reduce'));
 sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGraphics(button.dataset.sceneGraphics)));
-function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:current,onAction:e=>record(name,e)});}}
-function setTheme(id){if(!themes[id])return;current=id;scope.dataset.candyTheme=id;title.textContent=themes[id].title;subtitle.textContent=themes[id].subtitle;if(scene)scene.setTheme(id);updateSceneStatus(scene?.status||{theme:id,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(id)}
+function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:themes[current].variant,onAction:e=>record(name,e)});}}
+function setTheme(id){const theme=themes[id];if(!theme)return;current=id;scope.dataset.candyTheme=id;title.textContent=theme.title;subtitle.textContent=theme.subtitle;if(scene)scene.setTheme(theme.scene);updateSceneStatus(scene?.status||{theme:theme.scene,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(theme.variant)}
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
 disabled.addEventListener('change',()=>{if(scene)scene.setEnabled(!disabled.checked);for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
-document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();if(scene)scene.setTheme(current);log.textContent='已恢复样例初始值'});
+document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();if(scene)scene.setTheme(themes[current].scene);log.textContent='已恢复样例初始值'});
 document.querySelectorAll('[data-demo-toggle]').forEach(button=>button.addEventListener('click',()=>{const name=button.dataset.demoToggle,instance=instances[name];instance.setValue(!instance.getValue());button.textContent=instance.getValue()?'停止加载':'开始加载';}));
 document.querySelectorAll('[data-demo-action]').forEach(button=>button.addEventListener('click',()=>{const [name,action]=button.dataset.demoAction.split(':');instances[name]?.[action]?.();}));
 disabled.addEventListener('change',()=>document.querySelectorAll('[data-demo-toggle],[data-demo-action]').forEach(b=>b.disabled=disabled.checked));
