@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled');
+const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme');
 const themes={
   obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度'},
   'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影'},
@@ -49,13 +49,17 @@ const options={
  tree:{items:[{id:'a',label:'检测项目',children:[{id:'b',label:'管段 A'},{id:'c',label:'管段 B'}]},{id:'d',label:'历史报告'}],value:'b'},
  upload:{accept:'.txt,.csv,.json',maxSize:2000000,maxFiles:4,text:'选择文件'}
 };
-let current='obsidian', instances={}, customOptions={};
+let current='obsidian', instances={}, customOptions={}, scene=null;
 function record(type,e){log.textContent=type+' / '+e.type+(e.value===undefined||type==='login'?'':' · '+JSON.stringify(e.value))}
+function updateSceneStatus(state){if(!sceneStatus||!state)return;sceneStatus.textContent=state.available?(state.active?'WebGL active':'WebGL paused'):'CSS fallback';sceneTheme.textContent=(state.theme||current).replace('-3d','').toUpperCase();}
+function initScene(){if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:current,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';}}
+const sceneEventTypes=['change','click','input','open','close','select','invalid','submit','confirm','files','progress','uploadStart','uploadSuccess','uploadError','cellChange','pageChange','loaded','move'];
+sceneEventTypes.forEach(type=>scope.addEventListener('candy:'+type,e=>{const component=e.target.closest?.('.candy')?.className.match(/candy-([\w-]+)/)?.[1]||'studio';if(scene)scene.pulse({type,component,value:e.detail?.value});},true));
 function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:current,onAction:e=>record(name,e)});}}
-function setTheme(id){if(!themes[id])return;current=id;scope.dataset.candyTheme=id;title.textContent=themes[id].title;subtitle.textContent=themes[id].subtitle;document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(id)}
+function setTheme(id){if(!themes[id])return;current=id;scope.dataset.candyTheme=id;title.textContent=themes[id].title;subtitle.textContent=themes[id].subtitle;if(scene)scene.setTheme(id);updateSceneStatus(scene?.status||{theme:id,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(id)}
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
-disabled.addEventListener('change',()=>{for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
-document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;mountAll();log.textContent='已恢复样例初始值'});
+disabled.addEventListener('change',()=>{if(scene)scene.setEnabled(!disabled.checked);for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
+document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();if(scene)scene.setTheme(current);log.textContent='已恢复样例初始值'});
 document.querySelectorAll('[data-demo-toggle]').forEach(button=>button.addEventListener('click',()=>{const name=button.dataset.demoToggle,instance=instances[name];instance.setValue(!instance.getValue());button.textContent=instance.getValue()?'停止加载':'开始加载';}));
 document.querySelectorAll('[data-demo-action]').forEach(button=>button.addEventListener('click',()=>{const [name,action]=button.dataset.demoAction.split(':');instances[name]?.[action]?.();}));
 disabled.addEventListener('change',()=>document.querySelectorAll('[data-demo-toggle],[data-demo-action]').forEach(b=>b.disabled=disabled.checked));
@@ -98,5 +102,5 @@ for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
   const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button');
   button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
 }
-mountAll();setTheme(current);window.materialStudio={get theme(){return current},get instances(){return instances},setTheme};
+initScene();mountAll();setTheme(current);window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},setTheme};
 })();
