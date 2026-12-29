@@ -1,14 +1,17 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
-const themes={
+ const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
+ const themes={
   obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度',variant:'obsidian',scene:'obsidian',accent:'#e4bd71'},
   'porcelain-3d':{title:'浮雕陶瓷',subtitle:'温润白釉 · 青瓷光泽 · 柔和阴影',variant:'porcelain-3d',scene:'porcelain-3d',accent:'#7faaa8'},
   levitation:{title:'磁悬浮舱',subtitle:'深海光学 · 悬浮导轨 · 冷光边缘',variant:'levitation',scene:'levitation',accent:'#67e4e2'},
   holographic:{title:'全息棱镜',subtitle:'紫青霓虹 · 玻璃边缘 · 全息色带',variant:'levitation',scene:'holographic',accent:'#63f5ff'},
   titanium:{title:'钛合金舱',subtitle:'冷灰金属 · 机械切角 · 白色高光',variant:'obsidian',scene:'titanium',accent:'#b9e8ff'},
-  pearl:{title:'珍珠陶境',subtitle:'柔白釉面 · 彩色折射 · 轻盈悬浮',variant:'porcelain-3d',scene:'pearl',accent:'#f5b7d9'}
-};
+   pearl:{title:'珍珠陶境',subtitle:'柔白釉面 · 彩色折射 · 轻盈悬浮',variant:'porcelain-3d',scene:'pearl',accent:'#f5b7d9'},
+   'liquid-glass':{title:'液态玻璃',subtitle:'冷白折射 · 半透明层叠 · 柔光边缘',variant:'liquid-glass',flagship:true,fallbackVariant:'levitation',scene:'liquid-glass',accent:'#b9f3ff'},
+   'mechanical-glow':{title:'发光机械',subtitle:'深色合金 · 冷光槽线 · 压感反馈',variant:'mechanical-glow',flagship:true,fallbackVariant:'levitation',scene:'mechanical-glow',accent:'#38e3ff'}
+ };
 const options={
  button:{text:'应用设置'},
  input:{text:'设备名称',value:'Candy Studio'},
@@ -52,7 +55,8 @@ const options={
  tree:{items:[{id:'a',label:'检测项目',children:[{id:'b',label:'管段 A'},{id:'c',label:'管段 B'}]},{id:'d',label:'历史报告'}],value:'b'},
  upload:{accept:'.txt,.csv,.json',maxSize:2000000,maxFiles:4,text:'选择文件'}
 };
-let current='obsidian', instances={}, customOptions={}, scene=null;
+ let current='obsidian', instances={}, customOptions={}, scene=null;
+ function resolveVariant(name,theme){const candidate=theme.flagship&&flagshipComponents.has(name)?theme.variant:(theme.fallbackVariant||theme.variant);const available=CandyUI[name]?.variants?.()||[];return available.includes(candidate)?candidate:(available[0]||candidate)}
 function record(type,e){log.textContent=type+' / '+e.type+(e.value===undefined||type==='login'?'':' · '+JSON.stringify(e.value))}
 function syncSceneControls(state=scene?.status){if(!state)return;if(sceneMotion)sceneMotion.checked=state.motion!=='reduce';sceneGraphics.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.sceneGraphics===state.graphics)));}
 function sceneReasonLabel(reason){return ({ready:'ready',frame:'running',pulse:'event pulse',theme:'theme sync',motion:'motion sync',graphics:'graphics sync',enabled:'enabled sync','context-lost':'context lost','context-restored':'context restored','context-restore-failed':'restore failed','graphics-fallback':'CSS fallback','graphics-restore-failed':'WebGL unavailable',fallback:'fallback'})[reason]||reason||'ready';}
@@ -64,8 +68,8 @@ const sceneEventTypes=['change','click','input','open','close','select','invalid
 sceneEventTypes.forEach(type=>scope.addEventListener('candy:'+type,e=>{const component=e.target.closest?.('.candy')?.className.match(/candy-([\w-]+)/)?.[1]||'studio';if(scene)scene.pulse({type,component,value:e.detail?.value});},true));
 sceneMotion?.addEventListener('change',()=>applySceneMotion(sceneMotion.checked?'system':'reduce'));
 sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGraphics(button.dataset.sceneGraphics)));
-function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:themes[current].variant,onAction:e=>record(name,e)});}}
-function setTheme(id){const theme=themes[id];if(!theme)return;current=id;scope.dataset.candyTheme=id;title.textContent=theme.title;subtitle.textContent=theme.subtitle;if(scene)scene.setTheme(theme.scene);updateSceneStatus(scene?.status||{theme:theme.scene,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const instance of Object.values(instances))instance.setVariant(theme.variant)}
+ function mountAll(){for(const [name,opts] of Object.entries(options)){instances[name]=CandyUI[name].render({...opts,...(customOptions[name]||{}),elem:document.querySelector('[data-sample="'+name+'"]'),variant:resolveVariant(name,themes[current]),onAction:e=>record(name,e)});}}
+ function setTheme(id){const theme=themes[id];if(!theme)return;current=id;scope.dataset.candyTheme=id;title.textContent=theme.title;subtitle.textContent=theme.subtitle;if(scene)scene.setTheme(theme.scene);updateSceneStatus(scene?.status||{theme:theme.scene,available:false,active:false});document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===id)));for(const [name,instance] of Object.entries(instances))instance.setVariant(resolveVariant(name,theme))}
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
 disabled.addEventListener('change',()=>{if(scene)scene.setEnabled(!disabled.checked);for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
 document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();if(scene)scene.setTheme(themes[current].scene);log.textContent='已恢复样例初始值'});
@@ -81,7 +85,7 @@ function editParameters(name,panel){
   const stage=dialog.querySelector('.cui-dialog-stage'),themeSelect=dialog.querySelector('select'),editorHost=dialog.querySelector('.cui-parameter-editor'),previewTitle=dialog.querySelector('h2');
   previewTitle.textContent=panel.querySelector('h2').firstChild.textContent.trim()+' · 参数调试';
   document.body.append(dialog);
-  let preview=null,opts={...options[name],...(customOptions[name]||{}),variant:current,style:instances[name].getStyle()};
+  let preview=null,opts={...options[name],...(customOptions[name]||{}),variant:resolveVariant(name,themes[current]),style:instances[name].getStyle()};
   if(instances[name].getValue&& !['login','table','form','upload','button','modal','toast','tooltip'].includes(name)){try{opts.value=instances[name].getValue();}catch{}}
   function draw(next){
     const host=document.createElement('div'),candidate=CandyUI[name].render({elem:host,...next});
@@ -98,7 +102,7 @@ function editParameters(name,panel){
       const original=instances[name],previous=customOptions[name]||{},newStyle=preview.getStyle();
       const hasOptionsChange=JSON.stringify(initialData)!==JSON.stringify(data);
       if(hasOptionsChange){
-        const host=document.createElement('div'),candidate=CandyUI[name].render({...data,elem:host,variant:current,style:newStyle,disabled:disabled.checked,onAction:e=>record(name,e)});
+        const host=document.createElement('div'),candidate=CandyUI[name].render({...data,elem:host,variant:resolveVariant(name,themes[current]),style:newStyle,disabled:disabled.checked,onAction:e=>record(name,e)});
         original.destroy();panel.querySelector('[data-sample]').replaceChildren(candidate.root);instances[name]=candidate;
       }else{original.resetStyle();original.setStyle(newStyle);}
       customOptions[name]={...(hasOptionsChange?data:previous),style:newStyle};log.textContent=name+' / 参数已应用';dialog.close();
