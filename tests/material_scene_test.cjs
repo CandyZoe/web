@@ -41,7 +41,7 @@ function testBridgeCreatesSceneAndForwardsThemeAndEvents() {
   assert.match(script, /materialStudio.*scene|scene.*materialStudio/s);
 }
 
-function testVisualThemePacksAreRegisteredWithoutNewComponentVariants() {
+function testVisualThemePacksAreRegisteredWithFlagshipStyleFamilies() {
   const stylesheetIndex = html.indexOf('core/themes/visual-packs.css');
   const v3Index = html.indexOf('core/premium-material-v3.css');
   assert.ok(stylesheetIndex > v3Index, 'visual theme CSS must load after premium v3');
@@ -52,7 +52,7 @@ function testVisualThemePacksAreRegisteredWithoutNewComponentVariants() {
     assert.match(script, new RegExp(key + "\\s*\\{[^}]*scene:", 's'));
     assert.match(visualCss, new RegExp('data-candy-theme="' + theme + '"'));
   }
-  assert.equal((html.match(/data-style="/g) || []).length, 8);
+  assert.equal((html.match(/data-style="/g) || []).length, 11);
   assert.match(script, /scope\.dataset\.candyTheme=id/);
   assert.doesNotMatch(script, /instance\.setVariant\(id\)/);
 }
@@ -68,6 +68,6 @@ function testStylesControlConsoleResponsively() {
 testLoadsSceneBeforeStudioBridge();
 testContainsAccessibleSceneSurface();
 testBridgeCreatesSceneAndForwardsThemeAndEvents();
-testVisualThemePacksAreRegisteredWithoutNewComponentVariants();
+testVisualThemePacksAreRegisteredWithFlagshipStyleFamilies();
 testStylesControlConsoleResponsively();
 console.log('material scene integration tests: 5 passed');

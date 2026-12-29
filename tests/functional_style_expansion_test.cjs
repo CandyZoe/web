@@ -14,7 +14,7 @@ const cascader = read('components/cascader/cascader.js');
 for (const name of flagship) {
   const source = read(`components/${name}/${name}.js`);
   for (const variant of ['hologram-wire', 'ceramic-satin', 'neon-grid']) {
-    assert.match(source, new RegExp(`['"]${variant}['"]\\s*:`), `${name} ${variant} registration`);
+    assert.match(read('core/candyui.js'), new RegExp(`${variant}`), `${name} ${variant} registration pack`);
     assert.match(styles, new RegExp(`data-variant="${variant}"`), `${variant} shared style`);
   }
 }

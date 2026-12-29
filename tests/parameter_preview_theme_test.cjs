@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 
 const root = path.resolve(__dirname, '..');
 const script = fs.readFileSync(path.join(root, 'docs', 'material-studio.js'), 'utf8');
-const ids = ['obsidian', 'porcelain-3d', 'levitation', 'holographic', 'titanium', 'pearl', 'liquid-glass', 'mechanical-glow'];
+const ids = ['obsidian', 'porcelain-3d', 'levitation', 'holographic', 'titanium', 'pearl', 'liquid-glass', 'mechanical-glow', 'hologram-wire', 'ceramic-satin', 'neon-grid'];
 
 for (const id of ids) assert.match(script, new RegExp("['\"]?" + id + "['\"]?\\s*:"), id + ' theme metadata');
 assert.match(script, /<select aria-label="预览主题">/);
@@ -18,4 +18,4 @@ assert.match(script, /original\.resetStyle\(\);original\.setStyle\(newStyle\)/, 
 assert.doesNotMatch(script, /setTheme\(previewThemeId\)/, 'preview theme must not be written to the workbench');
 assert.doesNotMatch(script, /<option value="obsidian">/, 'preview options must not remain hard-coded');
 assert.doesNotMatch(script, /CandyUI\.theme\.names\.push\(['"]liquid-glass|CandyUI\.theme\.names\.push\(['"]mechanical-glow/, 'local themes must not enter the global registry');
-console.log('parameter preview theme contract: 8 local themes, resolver preview, current-theme apply');
+console.log('parameter preview theme contract: 11 local themes, resolver preview, current-theme apply');

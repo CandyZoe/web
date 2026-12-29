@@ -16,7 +16,7 @@ for(const theme of themes){
   assert.match(scene,new RegExp(key+'\\s*\\{'),theme+' scene registration');
   assert.match(visualCss,new RegExp('data-candy-theme="'+theme+'"'),theme+' visual pack');
 }
-assert.equal((html.match(/data-style="/g)||[]).length,8,'Material Studio must expose eight theme buttons');
+assert.equal((html.match(/data-style="/g)||[]).length,11,'Material Studio must expose eleven theme buttons');
 for(const component of flagship)assert.match(script,new RegExp(component),component+' must remain in the flagship set');
 assert.match(script,/flagshipComponents/,'flagship component set');
 assert.match(script,/function resolveVariant\(name,theme\)/,'shared variant resolver');
