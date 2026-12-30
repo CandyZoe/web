@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
-document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 53'));
+document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 56'));
 const newControlPanels=[...document.querySelectorAll('.studio-new-control')],studioGrid=scope?.querySelector('.studio-grid');
 if(studioGrid)for(const panel of newControlPanels)studioGrid.append(panel);
  const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
@@ -47,6 +47,9 @@ const options={
  viewport:{camera:{preset:'perspective',rotation:'orbit',zoom:1}},
  inspector:{groups:[{id:'camera',label:'相机参数',fields:[{id:'fov',label:'视场角',type:'number',value:60,min:30,max:120,step:1},{id:'near',label:'近裁剪面',type:'number',value:.1,min:.01,max:10,step:.01}]},{id:'render',label:'渲染设置',fields:[{id:'quality',label:'渲染质量',type:'select',value:'high',options:[{value:'low',label:'低'},{value:'high',label:'高'}]},{id:'shadows',label:'启用阴影',type:'toggle',value:true}]}]},
  notification:{items:[{id:'n1',type:'warning',title:'温度通道波动',content:'通道 03 在过去 5 分钟内出现异常波动'},{id:'n2',type:'success',title:'场景已同步',content:'三维场景资源同步完成',read:true},{id:'n3',type:'info',title:'新的检测记录',content:'检测报告已生成，可前往报告中心查看'}]},
+ scenegraph:{nodes:[{id:'root',label:'检测场景',children:[{id:'radar',label:'雷达阵列',children:[{id:'sensor',label:'温度探头'}]},{id:'camera',label:'视觉终端',locked:true}]}],value:'sensor'},
+ transform:{value:{position:{x:1.2,y:.4,z:-2.1},rotation:{x:0,y:15,z:0},scale:{x:1,y:1,z:1}},mode:'local'},
+ assetbrowser:{items:[{id:'radar-mesh',name:'雷达阵列',type:'模型',meta:'2.4 MB',icon:'◇'},{id:'metal-mat',name:'曜石金属',type:'材质',meta:'PBR · 4K',icon:'◆'},{id:'normal-map',name:'表面法线',type:'纹理',meta:'2048 × 2048',icon:'▦'},{id:'camera-rig',name:'检测相机',type:'预设',meta:'透视 · 60°',icon:'◉'}],value:'radar-mesh'},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
