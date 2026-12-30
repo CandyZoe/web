@@ -1,0 +1,222 @@
+/* Style packs for extension controls: shared interaction contracts, stronger
+   industrial, editorial, and cyber visual languages. */
+
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="hologram"] {
+  --ext-ink: #e8fbff;
+  --ext-muted: #91c9d2;
+  --ext-shell: linear-gradient(145deg, #102d3a, #071722 68%);
+  --ext-panel: #123b4a;
+  --ext-well: #08232f;
+  --ext-edge: #5de7f4;
+  --ext-accent: #77f7ff;
+  --ext-shadow: 0 0 0 1px #5de7f426, 0 14px 28px #06141c80;
+  color: var(--ext-ink);
+  font-family: "Bahnschrift", "Segoe UI", sans-serif;
+}
+
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="ceramic"] {
+  --ext-ink: #463426;
+  --ext-muted: #866a54;
+  --ext-shell: linear-gradient(145deg, #fffdf8, #ead7c4 78%);
+  --ext-panel: #fffaf1;
+  --ext-well: #f2e4d4;
+  --ext-edge: #c99e78;
+  --ext-accent: #ad6841;
+  --ext-shadow: 0 8px 18px #8153352b, inset 0 1px #fff;
+  color: var(--ext-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="neon"] {
+  --ext-ink: #ffeafb;
+  --ext-muted: #d7a4d5;
+  --ext-shell: linear-gradient(145deg, #291846, #110d25 78%);
+  --ext-panel: #2b1d50;
+  --ext-well: #17102f;
+  --ext-edge: #ff63db;
+  --ext-accent: #6cf7ff;
+  --ext-shadow: 0 0 0 1px #ff63db38, 0 0 28px #b83cff38;
+  color: var(--ext-ink);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+/* industrial: instrument bay, scanlines, hard cyan edge */
+.candy-kanban[data-variant="hologram"] .ck-board,
+.candy-heatmap[data-variant="hologram"] .ch-grid,
+.candy-splitter[data-variant="hologram"],
+.candy-command[data-variant="hologram"] .cc-list,
+.candy-workflow[data-variant="hologram"] .cw-wrap,
+.candy-scenegraph[data-variant="hologram"] .csg-wrap,
+.candy-sequencer[data-variant="hologram"] .cseq-wrap {
+  position: relative;
+  overflow: hidden;
+  border-color: var(--ext-edge);
+  background-image: linear-gradient(#7ffcff0b 1px, transparent 1px), linear-gradient(90deg, #7ffcff0b 1px, transparent 1px), var(--ext-shell);
+  background-size: 18px 18px, 18px 18px, auto;
+  box-shadow: var(--ext-shadow);
+}
+
+.candy-kanban[data-variant="hologram"] .ck-board::before,
+.candy-heatmap[data-variant="hologram"] .ch-grid::before,
+.candy-splitter[data-variant="hologram"]::before,
+.candy-workflow[data-variant="hologram"] .cw-wrap::before,
+.candy-scenegraph[data-variant="hologram"] .csg-wrap::before,
+.candy-sequencer[data-variant="hologram"] .cseq-wrap::before {
+  content: "SYS // LIVE";
+  position: absolute;
+  top: 7px;
+  right: 12px;
+  z-index: 1;
+  color: var(--ext-accent);
+  font: 700 9px/1 "Bahnschrift", sans-serif;
+  letter-spacing: .16em;
+  opacity: .8;
+  pointer-events:none;
+}
+
+.candy-kanban[data-variant="hologram"] .ck-lane,
+.candy-kanban[data-variant="hologram"] .ck-card,
+.candy-heatmap[data-variant="hologram"] .ch-cell,
+.candy-splitter[data-variant="hologram"] .cs-pane,
+.candy-command[data-variant="hologram"] .cc-item,
+.candy-workflow[data-variant="hologram"] .cw-node rect,
+.candy-scenegraph[data-variant="hologram"] :is(.csg-label,.csg-visibility,.csg-lock),
+.candy-sequencer[data-variant="hologram"] :is(.cseq-lane,.cseq-play,.cseq-head button) {
+  border-color: #5de7f477;
+  background: linear-gradient(145deg, #1a5363cc, #0b2b38cc);
+  color: var(--ext-ink);
+  box-shadow: inset 0 1px #d4ffff24, 0 5px 12px #06141c4d;
+}
+
+.candy-heatmap[data-variant="hologram"] .ch-cell:hover,
+.candy-heatmap[data-variant="hologram"] .ch-cell[aria-selected="true"],
+.candy-command[data-variant="hologram"] .cc-item:hover,
+.candy-command[data-variant="hologram"] .cc-item[aria-selected="true"],
+.candy-scenegraph[data-variant="hologram"] .csg-label[aria-pressed="true"] {
+  border-color: var(--ext-accent);
+  box-shadow: 0 0 16px #62efff55, inset 0 1px #fff5;
+}
+
+/* editorial: warm paper, ink rules, tactile depth */
+.candy-kanban[data-variant="ceramic"] .ck-board,
+.candy-heatmap[data-variant="ceramic"] .ch-grid,
+.candy-splitter[data-variant="ceramic"],
+.candy-command[data-variant="ceramic"] .cc-list,
+.candy-workflow[data-variant="ceramic"] .cw-wrap,
+.candy-scenegraph[data-variant="ceramic"] .csg-wrap,
+.candy-sequencer[data-variant="ceramic"] .cseq-wrap {
+  border: 2px solid var(--ext-edge);
+  background: repeating-linear-gradient(0deg, #ad68410c 0 1px, transparent 1px 28px), var(--ext-shell);
+  box-shadow: var(--ext-shadow);
+}
+
+.candy-kanban[data-variant="ceramic"] .ck-lane,
+.candy-kanban[data-variant="ceramic"] .ck-card,
+.candy-heatmap[data-variant="ceramic"] .ch-cell,
+.candy-splitter[data-variant="ceramic"] .cs-pane,
+.candy-command[data-variant="ceramic"] .cc-item,
+.candy-workflow[data-variant="ceramic"] .cw-node rect,
+.candy-scenegraph[data-variant="ceramic"] :is(.csg-label,.csg-visibility,.csg-lock),
+.candy-sequencer[data-variant="ceramic"] :is(.cseq-lane,.cseq-play,.cseq-head button) {
+  border-color: #c99e78;
+  background: linear-gradient(145deg, #fffdf8, #f1dfca);
+  color: var(--ext-ink);
+  box-shadow: inset 0 1px #fff, 0 5px 10px #81533522;
+}
+
+.candy-kanban[data-variant="ceramic"] .ck-lane h3,
+.candy-heatmap[data-variant="ceramic"] :is(.ch-column,.ch-row),
+.candy-sequencer[data-variant="ceramic"] .cseq-track strong {
+  color: var(--ext-accent);
+  letter-spacing: .04em;
+}
+
+.candy-command[data-variant="ceramic"] .cc-input,
+.candy-command[data-variant="ceramic"] .cc-list {
+  border-color: var(--ext-edge);
+  background: var(--ext-well);
+  color: var(--ext-ink);
+  box-shadow: inset 0 2px 6px #8153351c, 0 5px 12px #8153351c;
+}
+
+/* cyber: violet surfaces, luminous rails, visible grid */
+.candy-kanban[data-variant="neon"] .ck-board,
+.candy-heatmap[data-variant="neon"] .ch-grid,
+.candy-splitter[data-variant="neon"],
+.candy-command[data-variant="neon"] .cc-list,
+.candy-workflow[data-variant="neon"] .cw-wrap,
+.candy-scenegraph[data-variant="neon"] .csg-wrap,
+.candy-sequencer[data-variant="neon"] .cseq-wrap {
+  border-color: var(--ext-edge);
+  background-image: linear-gradient(#ff63db12 1px, transparent 1px), linear-gradient(90deg, #6cf7ff12 1px, transparent 1px), var(--ext-shell);
+  background-size: 22px 22px, 22px 22px, auto;
+  box-shadow: var(--ext-shadow);
+}
+
+.candy-kanban[data-variant="neon"] .ck-lane,
+.candy-kanban[data-variant="neon"] .ck-card,
+.candy-heatmap[data-variant="neon"] .ch-cell,
+.candy-splitter[data-variant="neon"] .cs-pane,
+.candy-command[data-variant="neon"] .cc-item,
+.candy-workflow[data-variant="neon"] .cw-node rect,
+.candy-scenegraph[data-variant="neon"] :is(.csg-label,.csg-visibility,.csg-lock),
+.candy-sequencer[data-variant="neon"] :is(.cseq-lane,.cseq-play,.cseq-head button) {
+  border-color: #ff63db99;
+  background: linear-gradient(145deg, #442367, #21173f);
+  color: var(--ext-ink);
+  box-shadow: inset 0 1px #fff2, 0 0 13px #b83cff2e;
+}
+
+.candy-command[data-variant="neon"] :is(.cc-input,.cc-list) {
+  border-color: var(--ext-edge);
+  background: #17102f;
+  color: var(--ext-ink);
+  box-shadow: inset 0 0 14px #b83cff2b, 0 0 12px #ff63db22;
+}
+
+.candy-workflow[data-variant="neon"] .cw-edge { stroke: var(--ext-accent); filter: drop-shadow(0 0 4px #6cf7ff); }
+.candy-workflow[data-variant="neon"] :is(.cw-node:hover,.cw-node:focus,.cw-node[aria-selected="true"]) rect { stroke: var(--ext-accent); filter: drop-shadow(0 0 8px #6cf7ff); }
+.candy-sequencer[data-variant="neon"] .cseq-keyframe { color: var(--ext-accent); filter: drop-shadow(0 0 5px #6cf7ff); }
+
+/* Material Studio maps its three global material families to these existing
+   extension variants. Keep the packs visible there too without registering
+   another variant or changing any component behavior. */
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="obsidian"] {
+  --ext-ink: #e8fbff; --ext-muted: #91c9d2; --ext-shell: linear-gradient(145deg, #102d3a, #071722 68%);
+  --ext-panel: #123b4a; --ext-well: #08232f; --ext-edge: #5de7f4; --ext-accent: #77f7ff;
+  --ext-shadow: 0 0 0 1px #5de7f426, 0 14px 28px #06141c80; color: var(--ext-ink);
+}
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="porcelain-3d"] {
+  --ext-ink: #463426; --ext-muted: #866a54; --ext-shell: linear-gradient(145deg, #fffdf8, #ead7c4 78%);
+  --ext-panel: #fffaf1; --ext-well: #f2e4d4; --ext-edge: #c99e78; --ext-accent: #ad6841;
+  --ext-shadow: 0 8px 18px #8153352b, inset 0 1px #fff; color: var(--ext-ink);
+}
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant="levitation"] {
+  --ext-ink: #ffeafb; --ext-muted: #d7a4d5; --ext-shell: linear-gradient(145deg, #291846, #110d25 78%);
+  --ext-panel: #2b1d50; --ext-well: #17102f; --ext-edge: #ff63db; --ext-accent: #6cf7ff;
+  --ext-shadow: 0 0 0 1px #ff63db38, 0 0 28px #b83cff38; color: var(--ext-ink);
+}
+
+:is(.candy-kanban[data-variant="obsidian"] .ck-board,.candy-heatmap[data-variant="obsidian"] .ch-grid,.candy-splitter[data-variant="obsidian"],.candy-command[data-variant="obsidian"] .cc-list,.candy-workflow[data-variant="obsidian"] .cw-wrap,.candy-scenegraph[data-variant="obsidian"] .csg-wrap,.candy-sequencer[data-variant="obsidian"] .cseq-wrap),
+:is(.candy-kanban[data-variant="porcelain-3d"] .ck-board,.candy-heatmap[data-variant="porcelain-3d"] .ch-grid,.candy-splitter[data-variant="porcelain-3d"],.candy-command[data-variant="porcelain-3d"] .cc-list,.candy-workflow[data-variant="porcelain-3d"] .cw-wrap,.candy-scenegraph[data-variant="porcelain-3d"] .csg-wrap,.candy-sequencer[data-variant="porcelain-3d"] .cseq-wrap),
+:is(.candy-kanban[data-variant="levitation"] .ck-board,.candy-heatmap[data-variant="levitation"] .ch-grid,.candy-splitter[data-variant="levitation"],.candy-command[data-variant="levitation"] .cc-list,.candy-workflow[data-variant="levitation"] .cw-wrap,.candy-scenegraph[data-variant="levitation"] .csg-wrap,.candy-sequencer[data-variant="levitation"] .cseq-wrap) {
+  position: relative; border-color: var(--ext-edge); background: var(--ext-shell); box-shadow: var(--ext-shadow);
+}
+:is(.candy-kanban[data-variant="obsidian"] .ck-card,.candy-kanban[data-variant="obsidian"] .ck-lane,.candy-heatmap[data-variant="obsidian"] .ch-cell,.candy-splitter[data-variant="obsidian"] .cs-pane,.candy-command[data-variant="obsidian"] .cc-item,.candy-workflow[data-variant="obsidian"] .cw-node rect,.candy-scenegraph[data-variant="obsidian"] :is(.csg-label,.csg-visibility,.csg-lock),.candy-sequencer[data-variant="obsidian"] :is(.cseq-lane,.cseq-play,.cseq-head button)),
+:is(.candy-kanban[data-variant="porcelain-3d"] .ck-card,.candy-kanban[data-variant="porcelain-3d"] .ck-lane,.candy-heatmap[data-variant="porcelain-3d"] .ch-cell,.candy-splitter[data-variant="porcelain-3d"] .cs-pane,.candy-command[data-variant="porcelain-3d"] .cc-item,.candy-workflow[data-variant="porcelain-3d"] .cw-node rect,.candy-scenegraph[data-variant="porcelain-3d"] :is(.csg-label,.csg-visibility,.csg-lock),.candy-sequencer[data-variant="porcelain-3d"] :is(.cseq-lane,.cseq-play,.cseq-head button)),
+:is(.candy-kanban[data-variant="levitation"] .ck-card,.candy-kanban[data-variant="levitation"] .ck-lane,.candy-heatmap[data-variant="levitation"] .ch-cell,.candy-splitter[data-variant="levitation"] .cs-pane,.candy-command[data-variant="levitation"] .cc-item,.candy-workflow[data-variant="levitation"] .cw-node rect,.candy-scenegraph[data-variant="levitation"] :is(.csg-label,.csg-visibility,.csg-lock),.candy-sequencer[data-variant="levitation"] :is(.cseq-lane,.cseq-play,.cseq-head button)) {
+  border-color: color-mix(in srgb, var(--ext-edge) 70%, transparent); background: var(--ext-panel); color: var(--ext-ink);
+}
+
+:is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant] :is(button,input,[role="button"],[role="separator"]):focus-visible {
+  outline: 2px solid var(--ext-accent);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ext-accent) 28%, transparent), var(--ext-shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.candy-kanban,.candy-heatmap,.candy-splitter,.candy-command,.candy-workflow,.candy-scenegraph,.candy-sequencer)[data-variant] * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
