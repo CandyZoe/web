@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
-document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 44'));
+document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 47'));
 const newControlPanels=[...document.querySelectorAll('.studio-new-control')],studioGrid=scope?.querySelector('.studio-grid');
 if(studioGrid)for(const panel of newControlPanels)studioGrid.append(panel);
  const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
@@ -38,6 +38,9 @@ const options={
  kanban:{lanes:[{id:'backlog',label:'待处理'},{id:'doing',label:'处理中'},{id:'done',label:'已完成'}],items:[{id:'task-a',lane:'backlog',title:'校准雷达阵列',content:'优先级 P1'},{id:'task-b',lane:'doing',title:'复核温度曲线',content:'今日 16:00 前'},{id:'task-c',lane:'done',title:'同步检测报告',content:'已归档'}]},
  heatmap:{rows:[{id:'A',label:'A区'},{id:'B',label:'B区'},{id:'C',label:'C区'}],columns:[{id:'m1',label:'09:00'},{id:'m2',label:'12:00'},{id:'m3',label:'15:00'},{id:'m4',label:'18:00'}],cells:[{row:'A',column:'m1',value:42,label:'42%'},{row:'A',column:'m2',value:76,label:'76%'},{row:'A',column:'m3',value:58,label:'58%'},{row:'A',column:'m4',value:88,label:'88%'},{row:'B',column:'m1',value:35,label:'35%'},{row:'B',column:'m2',value:64,label:'64%'},{row:'B',column:'m3',value:91,label:'91%'},{row:'B',column:'m4',value:72,label:'72%'},{row:'C',column:'m1',value:18,label:'18%'},{row:'C',column:'m2',value:46,label:'46%'},{row:'C',column:'m3',value:69,label:'69%'},{row:'C',column:'m4',value:54,label:'54%'}]},
  splitter:{direction:'vertical',sizes:[62,38],minSize:[20,20],firstContent:'实时控制区 · 主面板',secondContent:'事件日志 · 辅助面板'},
+ command:{items:[{id:'scene.reset',label:'重置三维场景',keywords:'场景 复位'},{id:'table.export',label:'导出当前表格',keywords:'数据 文件'},{id:'theme.obsidian',label:'切换曜石主题',keywords:'主题 视觉'}]},
+ gantt:{range:{start:'2026-01-01',end:'2026-01-18'},items:[{id:'phase-a',label:'传感器校准',start:'2026-01-02',end:'2026-01-08',progress:72},{id:'phase-b',label:'数据复核',start:'2026-01-06',end:'2026-01-14',progress:46},{id:'phase-c',label:'报告发布',start:'2026-01-12',end:'2026-01-17',progress:18,milestone:true}]},
+ radar:{label:'设备健康多维指标',dimensions:[{id:'response',label:'响应'},{id:'stable',label:'稳定'},{id:'coverage',label:'覆盖'},{id:'efficiency',label:'效率'},{id:'safety',label:'安全'}],values:[84,72,91,66,88]},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
