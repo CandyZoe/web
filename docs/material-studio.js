@@ -1,6 +1,9 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
+document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 44'));
+const newControlPanels=[...document.querySelectorAll('.studio-new-control')],studioGrid=scope?.querySelector('.studio-grid');
+if(studioGrid)for(const panel of newControlPanels)studioGrid.append(panel);
  const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
  const themes={
   obsidian:{title:'曜石仪表',subtitle:'深石墨 · 拉丝金属 · 香槟刻度',variant:'obsidian',scene:'obsidian',accent:'#e4bd71'},
@@ -32,6 +35,9 @@ const options={
  label:{text:'在线 · 已连接'},
  card:{title:'设备状态',content:'运行正常 · 所有模块已连接',status:'在线',backContent:'详细状态：已连接，数据同步正常。点击返回。'},
  table:{items:[{id:'a',name:'通道 01',value:'37.5%',status:'正常'},{id:'b',name:'通道 02',value:'68.0%',status:'正常'},{id:'c',name:'通道 03',value:'0.0%',status:'待机'}],columns:[{key:'name',label:'通道'},{key:'value',label:'读数'},{key:'status',label:'状态'}]},
+ kanban:{lanes:[{id:'backlog',label:'待处理'},{id:'doing',label:'处理中'},{id:'done',label:'已完成'}],items:[{id:'task-a',lane:'backlog',title:'校准雷达阵列',content:'优先级 P1'},{id:'task-b',lane:'doing',title:'复核温度曲线',content:'今日 16:00 前'},{id:'task-c',lane:'done',title:'同步检测报告',content:'已归档'}]},
+ heatmap:{rows:[{id:'A',label:'A区'},{id:'B',label:'B区'},{id:'C',label:'C区'}],columns:[{id:'m1',label:'09:00'},{id:'m2',label:'12:00'},{id:'m3',label:'15:00'},{id:'m4',label:'18:00'}],cells:[{row:'A',column:'m1',value:42,label:'42%'},{row:'A',column:'m2',value:76,label:'76%'},{row:'A',column:'m3',value:58,label:'58%'},{row:'A',column:'m4',value:88,label:'88%'},{row:'B',column:'m1',value:35,label:'35%'},{row:'B',column:'m2',value:64,label:'64%'},{row:'B',column:'m3',value:91,label:'91%'},{row:'B',column:'m4',value:72,label:'72%'},{row:'C',column:'m1',value:18,label:'18%'},{row:'C',column:'m2',value:46,label:'46%'},{row:'C',column:'m3',value:69,label:'69%'},{row:'C',column:'m4',value:54,label:'54%'}]},
+ splitter:{direction:'vertical',sizes:[62,38],minSize:[20,20],firstContent:'实时控制区 · 主面板',secondContent:'事件日志 · 辅助面板'},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
