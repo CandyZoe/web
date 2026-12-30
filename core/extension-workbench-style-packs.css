@@ -1,0 +1,233 @@
+/* Extended workbench packs for the remaining 3D authoring controls.
+   industrial = instrument bay, editorial = tactile studio, cyber = signal deck. */
+
+:is(
+  .candy-gantt[data-variant="hologram"], .candy-radar[data-variant="hologram"],
+  .candy-contextmenu[data-variant="hologram"], .candy-virtual[data-variant="hologram"],
+  .candy-viewport[data-variant="hologram"], .candy-inspector[data-variant="hologram"],
+  .candy-notification[data-variant="hologram"], .candy-transform[data-variant="hologram"],
+  .candy-assetbrowser[data-variant="hologram"], .candy-materialeditor[data-variant="hologram"],
+  .candy-lightstudio[data-variant="hologram"],
+  .candy-gantt[data-variant="obsidian"], .candy-radar[data-variant="obsidian"],
+  .candy-contextmenu[data-variant="obsidian"], .candy-virtual[data-variant="obsidian"],
+  .candy-viewport[data-variant="obsidian"], .candy-inspector[data-variant="obsidian"],
+  .candy-notification[data-variant="obsidian"], .candy-transform[data-variant="obsidian"],
+  .candy-assetbrowser[data-variant="obsidian"], .candy-materialeditor[data-variant="obsidian"],
+  .candy-lightstudio[data-variant="obsidian"]
+) {
+  --wb-ink: #e8fbff;
+  --wb-muted: #91c9d2;
+  --wb-shell: linear-gradient(145deg, #102d3a, #071722 70%);
+  --wb-panel: #123b4a;
+  --wb-well: #08232f;
+  --wb-edge: #5de7f4;
+  --wb-accent: #77f7ff;
+  --wb-shadow: 0 0 0 1px #5de7f426, 0 14px 28px #06141c80;
+  color: var(--wb-ink);
+  font-family: "Bahnschrift", "Segoe UI", sans-serif;
+}
+
+:is(
+  .candy-gantt[data-variant="ceramic"], .candy-radar[data-variant="ceramic"],
+  .candy-contextmenu[data-variant="ceramic"], .candy-virtual[data-variant="ceramic"],
+  .candy-viewport[data-variant="ceramic"], .candy-inspector[data-variant="ceramic"],
+  .candy-notification[data-variant="ceramic"], .candy-transform[data-variant="ceramic"],
+  .candy-assetbrowser[data-variant="ceramic"], .candy-materialeditor[data-variant="ceramic"],
+  .candy-lightstudio[data-variant="ceramic"],
+  .candy-gantt[data-variant="porcelain-3d"], .candy-radar[data-variant="porcelain-3d"],
+  .candy-contextmenu[data-variant="porcelain-3d"], .candy-virtual[data-variant="porcelain-3d"],
+  .candy-viewport[data-variant="porcelain-3d"], .candy-inspector[data-variant="porcelain-3d"],
+  .candy-notification[data-variant="porcelain-3d"], .candy-transform[data-variant="porcelain-3d"],
+  .candy-assetbrowser[data-variant="porcelain-3d"], .candy-materialeditor[data-variant="porcelain-3d"],
+  .candy-lightstudio[data-variant="porcelain-3d"]
+) {
+  --wb-ink: #463426;
+  --wb-muted: #866a54;
+  --wb-shell: linear-gradient(145deg, #fffdf8, #ead7c4 78%);
+  --wb-panel: #fffaf1;
+  --wb-well: #f2e4d4;
+  --wb-edge: #c99e78;
+  --wb-accent: #ad6841;
+  --wb-shadow: 0 8px 18px #8153352b, inset 0 1px #fff;
+  color: var(--wb-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+:is(
+  .candy-gantt[data-variant="neon"], .candy-radar[data-variant="neon"],
+  .candy-contextmenu[data-variant="neon"], .candy-virtual[data-variant="neon"],
+  .candy-viewport[data-variant="neon"], .candy-inspector[data-variant="neon"],
+  .candy-notification[data-variant="neon"], .candy-transform[data-variant="neon"],
+  .candy-assetbrowser[data-variant="neon"], .candy-materialeditor[data-variant="neon"],
+  .candy-lightstudio[data-variant="neon"],
+  .candy-gantt[data-variant="levitation"], .candy-radar[data-variant="levitation"],
+  .candy-contextmenu[data-variant="levitation"], .candy-virtual[data-variant="levitation"],
+  .candy-viewport[data-variant="levitation"], .candy-inspector[data-variant="levitation"],
+  .candy-notification[data-variant="levitation"], .candy-transform[data-variant="levitation"],
+  .candy-assetbrowser[data-variant="levitation"], .candy-materialeditor[data-variant="levitation"],
+  .candy-lightstudio[data-variant="levitation"]
+) {
+  --wb-ink: #ffeafb;
+  --wb-muted: #d7a4d5;
+  --wb-shell: linear-gradient(145deg, #291846, #110d25 78%);
+  --wb-panel: #2b1d50;
+  --wb-well: #17102f;
+  --wb-edge: #ff63db;
+  --wb-accent: #6cf7ff;
+  --wb-shadow: 0 0 0 1px #ff63db38, 0 0 28px #b83cff38;
+  color: var(--wb-ink);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+/* industrial: instrument bay shells, scanlines, and hard cyan rails */
+:is(
+  .candy-gantt[data-variant="hologram"], .candy-radar[data-variant="hologram"],
+  .candy-contextmenu[data-variant="hologram"], .candy-virtual[data-variant="hologram"],
+  .candy-viewport[data-variant="hologram"], .candy-inspector[data-variant="hologram"],
+  .candy-notification[data-variant="hologram"], .candy-transform[data-variant="hologram"],
+  .candy-assetbrowser[data-variant="hologram"], .candy-materialeditor[data-variant="hologram"],
+  .candy-lightstudio[data-variant="hologram"],
+  .candy-gantt[data-variant="obsidian"], .candy-radar[data-variant="obsidian"],
+  .candy-contextmenu[data-variant="obsidian"], .candy-virtual[data-variant="obsidian"],
+  .candy-viewport[data-variant="obsidian"], .candy-inspector[data-variant="obsidian"],
+  .candy-notification[data-variant="obsidian"], .candy-transform[data-variant="obsidian"],
+  .candy-assetbrowser[data-variant="obsidian"], .candy-materialeditor[data-variant="obsidian"],
+  .candy-lightstudio[data-variant="obsidian"]
+) :is(.cg-wrap,.cr-svg,.cm-menu,.cv-viewport,.cvp-wrap,.ci-group,.cn-item,.ctr-wrap,.cab-wrap,.cme-wrap,.cls-wrap) {
+  border-color: var(--wb-edge);
+  background-image: linear-gradient(#7ffcff0b 1px, transparent 1px), linear-gradient(90deg, #7ffcff0b 1px, transparent 1px), var(--wb-shell);
+  background-size: 18px 18px, 18px 18px, auto;
+  box-shadow: var(--wb-shadow);
+}
+
+:is(
+  .candy-gantt[data-variant="hologram"], .candy-radar[data-variant="hologram"],
+  .candy-contextmenu[data-variant="hologram"], .candy-virtual[data-variant="hologram"],
+  .candy-viewport[data-variant="hologram"], .candy-inspector[data-variant="hologram"],
+  .candy-notification[data-variant="hologram"], .candy-transform[data-variant="hologram"],
+  .candy-assetbrowser[data-variant="hologram"], .candy-materialeditor[data-variant="hologram"],
+  .candy-lightstudio[data-variant="hologram"],
+  .candy-gantt[data-variant="obsidian"], .candy-radar[data-variant="obsidian"],
+  .candy-contextmenu[data-variant="obsidian"], .candy-virtual[data-variant="obsidian"],
+  .candy-viewport[data-variant="obsidian"], .candy-inspector[data-variant="obsidian"],
+  .candy-notification[data-variant="obsidian"], .candy-transform[data-variant="obsidian"],
+  .candy-assetbrowser[data-variant="obsidian"], .candy-materialeditor[data-variant="obsidian"],
+  .candy-lightstudio[data-variant="obsidian"]
+) :is(.cg-header,.cg-label,.cg-track,.cr-dimension,.cm-item,.cv-item,.cvp-button,.cvp-mode,.cvp-reset,.ci-control,.cn-all-read,.cn-filter,.cn-item button,.ctr-mode,.ctr-reset,.ctr-input,.cab-filter,.cab-card,.cab-search,.cme-head button,.cme-field select,.cls-head button,.cls-field select) {
+  border-color: #5de7f477;
+  background: linear-gradient(145deg, #1a5363cc, #0b2b38cc);
+  color: var(--wb-ink);
+  box-shadow: inset 0 1px #d4ffff24, 0 5px 12px #06141c4d;
+}
+
+/* editorial: warm paper, ink rules, tactile depth */
+:is(
+  .candy-gantt[data-variant="ceramic"], .candy-radar[data-variant="ceramic"],
+  .candy-contextmenu[data-variant="ceramic"], .candy-virtual[data-variant="ceramic"],
+  .candy-viewport[data-variant="ceramic"], .candy-inspector[data-variant="ceramic"],
+  .candy-notification[data-variant="ceramic"], .candy-transform[data-variant="ceramic"],
+  .candy-assetbrowser[data-variant="ceramic"], .candy-materialeditor[data-variant="ceramic"],
+  .candy-lightstudio[data-variant="ceramic"],
+  .candy-gantt[data-variant="porcelain-3d"], .candy-radar[data-variant="porcelain-3d"],
+  .candy-contextmenu[data-variant="porcelain-3d"], .candy-virtual[data-variant="porcelain-3d"],
+  .candy-viewport[data-variant="porcelain-3d"], .candy-inspector[data-variant="porcelain-3d"],
+  .candy-notification[data-variant="porcelain-3d"], .candy-transform[data-variant="porcelain-3d"],
+  .candy-assetbrowser[data-variant="porcelain-3d"], .candy-materialeditor[data-variant="porcelain-3d"],
+  .candy-lightstudio[data-variant="porcelain-3d"]
+) :is(.cg-wrap,.cr-svg,.cm-menu,.cv-viewport,.cvp-wrap,.ci-group,.cn-item,.ctr-wrap,.cab-wrap,.cme-wrap,.cls-wrap) {
+  border: 2px solid var(--wb-edge);
+  background: repeating-linear-gradient(0deg, #ad68410c 0 1px, transparent 1px 28px), var(--wb-shell);
+  box-shadow: var(--wb-shadow);
+}
+
+:is(
+  .candy-gantt[data-variant="ceramic"], .candy-radar[data-variant="ceramic"],
+  .candy-contextmenu[data-variant="ceramic"], .candy-virtual[data-variant="ceramic"],
+  .candy-viewport[data-variant="ceramic"], .candy-inspector[data-variant="ceramic"],
+  .candy-notification[data-variant="ceramic"], .candy-transform[data-variant="ceramic"],
+  .candy-assetbrowser[data-variant="ceramic"], .candy-materialeditor[data-variant="ceramic"],
+  .candy-lightstudio[data-variant="ceramic"],
+  .candy-gantt[data-variant="porcelain-3d"], .candy-radar[data-variant="porcelain-3d"],
+  .candy-contextmenu[data-variant="porcelain-3d"], .candy-virtual[data-variant="porcelain-3d"],
+  .candy-viewport[data-variant="porcelain-3d"], .candy-inspector[data-variant="porcelain-3d"],
+  .candy-notification[data-variant="porcelain-3d"], .candy-transform[data-variant="porcelain-3d"],
+  .candy-assetbrowser[data-variant="porcelain-3d"], .candy-materialeditor[data-variant="porcelain-3d"],
+  .candy-lightstudio[data-variant="porcelain-3d"]
+) :is(.cg-label,.cg-header,.cr-dimension,.cm-item,.cv-item,.cvp-button,.cvp-mode,.cvp-reset,.ci-control,.cn-all-read,.cn-filter,.cn-item button,.ctr-mode,.ctr-reset,.ctr-input,.cab-filter,.cab-card,.cab-search,.cme-head button,.cme-field select,.cls-head button,.cls-field select) {
+  border-color: #c99e78;
+  background: linear-gradient(145deg, #fffdf8, #f1dfca);
+  color: var(--wb-ink);
+  box-shadow: inset 0 1px #fff, 0 5px 10px #81533522;
+}
+
+/* cyber: violet surfaces, luminous rails, and a visible signal grid */
+:is(
+  .candy-gantt[data-variant="neon"], .candy-radar[data-variant="neon"],
+  .candy-contextmenu[data-variant="neon"], .candy-virtual[data-variant="neon"],
+  .candy-viewport[data-variant="neon"], .candy-inspector[data-variant="neon"],
+  .candy-notification[data-variant="neon"], .candy-transform[data-variant="neon"],
+  .candy-assetbrowser[data-variant="neon"], .candy-materialeditor[data-variant="neon"],
+  .candy-lightstudio[data-variant="neon"],
+  .candy-gantt[data-variant="levitation"], .candy-radar[data-variant="levitation"],
+  .candy-contextmenu[data-variant="levitation"], .candy-virtual[data-variant="levitation"],
+  .candy-viewport[data-variant="levitation"], .candy-inspector[data-variant="levitation"],
+  .candy-notification[data-variant="levitation"], .candy-transform[data-variant="levitation"],
+  .candy-assetbrowser[data-variant="levitation"], .candy-materialeditor[data-variant="levitation"],
+  .candy-lightstudio[data-variant="levitation"]
+) :is(.cg-wrap,.cr-svg,.cm-menu,.cv-viewport,.cvp-wrap,.ci-group,.cn-item,.ctr-wrap,.cab-wrap,.cme-wrap,.cls-wrap) {
+  border-color: var(--wb-edge);
+  background-image: linear-gradient(#ff63db12 1px, transparent 1px), linear-gradient(90deg, #6cf7ff12 1px, transparent 1px), var(--wb-shell);
+  background-size: 22px 22px, 22px 22px, auto;
+  box-shadow: var(--wb-shadow);
+}
+
+:is(
+  .candy-gantt[data-variant="neon"], .candy-radar[data-variant="neon"],
+  .candy-contextmenu[data-variant="neon"], .candy-virtual[data-variant="neon"],
+  .candy-viewport[data-variant="neon"], .candy-inspector[data-variant="neon"],
+  .candy-notification[data-variant="neon"], .candy-transform[data-variant="neon"],
+  .candy-assetbrowser[data-variant="neon"], .candy-materialeditor[data-variant="neon"],
+  .candy-lightstudio[data-variant="neon"],
+  .candy-gantt[data-variant="levitation"], .candy-radar[data-variant="levitation"],
+  .candy-contextmenu[data-variant="levitation"], .candy-virtual[data-variant="levitation"],
+  .candy-viewport[data-variant="levitation"], .candy-inspector[data-variant="levitation"],
+  .candy-notification[data-variant="levitation"], .candy-transform[data-variant="levitation"],
+  .candy-assetbrowser[data-variant="levitation"], .candy-materialeditor[data-variant="levitation"],
+  .candy-lightstudio[data-variant="levitation"]
+) :is(.cg-header,.cg-label,.cg-track,.cr-dimension,.cm-item,.cv-item,.cvp-button,.cvp-mode,.cvp-reset,.ci-control,.cn-all-read,.cn-filter,.cn-item button,.ctr-mode,.ctr-reset,.ctr-input,.cab-filter,.cab-card,.cab-search,.cme-head button,.cme-field select,.cls-head button,.cls-field select) {
+  border-color: #ff63db99;
+  background: linear-gradient(145deg, #442367, #21173f);
+  color: var(--wb-ink);
+  box-shadow: inset 0 1px #fff2, 0 0 13px #b83cff2e;
+}
+
+/* Shared workbench polish: preserve native behavior while clarifying hierarchy. */
+:is(.candy-gantt,.candy-radar,.candy-contextmenu,.candy-virtual,.candy-viewport,.candy-inspector,.candy-notification,.candy-transform,.candy-assetbrowser,.candy-materialeditor,.candy-lightstudio)[data-variant] :is(button,input,select,textarea,[role="button"]):focus-visible {
+  outline: 2px solid var(--wb-accent, #b77a3b);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--wb-accent, #b77a3b) 28%, transparent), var(--wb-shadow, 0 5px 12px #16394218);
+}
+
+:is(.candy-gantt,.candy-radar,.candy-contextmenu,.candy-virtual,.candy-viewport,.candy-inspector,.candy-notification,.candy-transform,.candy-assetbrowser,.candy-materialeditor,.candy-lightstudio) :is(.cg-list,.cn-list,.cab-grid,.cv-viewport) {
+  content-visibility: auto;
+}
+
+:is(.candy-gantt,.candy-radar,.candy-contextmenu,.candy-virtual,.candy-viewport,.candy-inspector,.candy-notification,.candy-transform,.candy-assetbrowser,.candy-materialeditor,.candy-lightstudio)[data-variant] :is(.cg-wrap,.cr-svg,.cv-viewport,.cvp-wrap,.ci-group,.cn-item,.ctr-wrap,.cab-wrap,.cme-wrap,.cls-wrap) {
+  position: relative;
+}
+
+:is(.candy-gantt,.candy-radar,.candy-contextmenu,.candy-virtual,.candy-viewport,.candy-inspector,.candy-notification,.candy-transform,.candy-assetbrowser,.candy-materialeditor,.candy-lightstudio)[data-variant] :is(.cg-wrap,.cr-svg,.cm-menu,.cvp-wrap,.ci-group,.cn-item,.ctr-wrap,.cab-wrap,.cme-wrap,.cls-wrap)::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid color-mix(in srgb, var(--wb-accent, #b77a3b) 18%, transparent);
+  border-radius: inherit;
+  pointer-events:none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.candy-gantt,.candy-radar,.candy-contextmenu,.candy-virtual,.candy-viewport,.candy-inspector,.candy-notification,.candy-transform,.candy-assetbrowser,.candy-materialeditor,.candy-lightstudio)[data-variant] * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
