@@ -1,0 +1,66 @@
+/* Shared interaction finish for existing controls. Preserve each variant's material identity. */
+.candy :is(button, input, select, textarea, [role="slider"]):focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--candy-accent, #2aa5c8) 72%, white);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--candy-accent, #2aa5c8) 20%, transparent), 0 8px 22px color-mix(in srgb, var(--candy-text, #233149) 12%, transparent);
+}
+
+.candy :is(input, select, textarea):focus-visible {
+  border-color: color-mix(in srgb, var(--candy-accent, #2aa5c8) 72%, white);
+}
+
+@media (hover: hover) {
+  .candy .candy-button-control:not(:disabled):hover .candy-button-face {
+    filter: brightness(1.055) saturate(1.08);
+  }
+
+  .candy .candy-button-control:not(:disabled):active .candy-button-face {
+    filter: brightness(.98) saturate(.98);
+  }
+
+  .candy-tabs .cn-item:not(:disabled):hover,
+  .candy-segmented .c19-seg-item:not(:disabled):hover,
+  .candy-card .cc-action:hover {
+    filter: brightness(1.045) saturate(1.06);
+    transform: translateY(-1px);
+  }
+
+  .candy :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label:hover,
+  .candy :is(.candy-checkbox, .candy-radio) .cc-choice:hover {
+    color: color-mix(in srgb, var(--candy-accent, #2aa5c8) 78%, var(--candy-text, #233149));
+  }
+}
+
+.candy :is(button, input, select, textarea):disabled,
+.candy.cc-disabled {
+  cursor: not-allowed;
+  filter: saturate(.72);
+}
+
+.candy :is(button, input, select, textarea):disabled {
+  box-shadow: none;
+}
+
+.candy.cc-disabled :is(.cc-label, .cc-choice, .cc-action),
+.candy.cc-disabled .candy-button-control {
+  cursor: not-allowed;
+}
+
+@media (pointer: coarse) {
+  .candy :is(.candy-button-control, .cc-action, .cn-item, .c19-seg-item) {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .candy :is(.candy-button-control .candy-button-face, .candy-tabs .cn-item, .candy-segmented .c19-seg-item, .candy-card .cc-action, .cc-label, .cc-choice) {
+    transition: none !important;
+  }
+
+  .candy .candy-button-control:not(:disabled):hover .candy-button-face,
+  .candy-tabs .cn-item:hover,
+  .candy-segmented .c19-seg-item:hover,
+  .candy-card .cc-action:hover {
+    transform: none;
+  }
+}
