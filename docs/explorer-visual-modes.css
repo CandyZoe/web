@@ -1,0 +1,169 @@
+/* User-selectable Explorer shell modes. Bright is the default; cockpit is opt-in. */
+body.explorer-body .visual-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #b8dce9;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #f8feff, #edf5ff);
+  color: #176f91;
+  box-shadow: 0 7px 18px rgba(55, 107, 136, 0.1), 0 0 0 1px #fff inset;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+body.explorer-body .visual-mode-toggle:hover {
+  border-color: #52b9d8;
+  background: linear-gradient(135deg, #ffffff, #e9faff);
+  color: #0e607f;
+  transform: translateY(-1px);
+}
+
+.visual-mode-glyph { font-size: 15px; line-height: 1; }
+
+body.explorer-body[data-visual-mode="cockpit"] {
+  background:
+    radial-gradient(circle at 82% -8%, rgba(71, 204, 255, 0.2), transparent 34%),
+    radial-gradient(circle at 8% 18%, rgba(124, 92, 255, 0.16), transparent 31%),
+    linear-gradient(135deg, #06101c 0%, #0a1728 47%, #07101c 100%);
+  color: #e7f2ff;
+  color-scheme: dark;
+}
+
+body.explorer-body[data-visual-mode="cockpit"]::before {
+  pointer-events: none;
+  opacity: 0.3;
+  background-image:
+    linear-gradient(rgba(99, 231, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99, 231, 255, 0.045) 1px, transparent 1px);
+}
+
+body.explorer-body[data-visual-mode="cockpit"]::after {
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(100, 232, 255, 0.13), rgba(151, 123, 255, 0.04) 42%, transparent 70%);
+}
+
+body.explorer-body[data-visual-mode="cockpit"] .visual-mode-toggle {
+  border-color: rgba(99, 231, 255, 0.28);
+  background: linear-gradient(135deg, rgba(99, 231, 255, 0.14), rgba(156, 140, 255, 0.14));
+  color: #c8f5ff;
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+}
+
+body.explorer-body[data-visual-mode="cockpit"] .visual-mode-toggle:hover {
+  border-color: rgba(99, 231, 255, 0.64);
+  background: rgba(99, 231, 255, 0.22);
+  color: #fff;
+}
+
+body.explorer-body[data-visual-mode="cockpit"] .app-header {
+  background: rgba(7, 17, 31, 0.82);
+  border-bottom-color: rgba(98, 187, 230, 0.22);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.2), 0 1px 0 rgba(255, 255, 255, 0.05) inset;
+}
+
+body.explorer-body[data-visual-mode="cockpit"] .brand-name { color: #f2f8ff; text-shadow: 0 0 22px rgba(99, 231, 255, 0.18); }
+body.explorer-body[data-visual-mode="cockpit"] .brand-name span { color: #63e7ff; }
+body.explorer-body[data-visual-mode="cockpit"] .brand-name small { color: #7897b8; }
+body.explorer-body[data-visual-mode="cockpit"] .build-tag { background: rgba(99, 231, 255, 0.09); color: #63e7ff; border: 1px solid rgba(99, 231, 255, 0.22); }
+body.explorer-body[data-visual-mode="cockpit"] .header-hint { color: #7692b0; }
+body.explorer-body[data-visual-mode="cockpit"] .doc-link { border-color: rgba(134, 184, 219, 0.24); background: rgba(255, 255, 255, 0.035); color: #cfe4f8; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+body.explorer-body[data-visual-mode="cockpit"] .doc-link:hover { border-color: rgba(99, 231, 255, 0.6); color: #fff; background: rgba(99, 231, 255, 0.08); }
+
+body.explorer-body[data-visual-mode="cockpit"] .app-sidebar {
+  background: linear-gradient(180deg, rgba(9, 21, 37, 0.9), rgba(7, 16, 29, 0.82));
+  border-right-color: rgba(92, 161, 206, 0.18);
+  box-shadow: 18px 0 48px rgba(0, 0, 0, 0.12);
+}
+
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-heading { color: #6f8da9; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-btn,
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-item { color: #9ab0c7; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-btn small,
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-item span:last-child { color: #6b849e; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-btn:hover,
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-item:hover { background: rgba(99, 231, 255, 0.07); color: #e8f7ff; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-btn.active,
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-item.active { color: #e9fbff; background: linear-gradient(105deg, rgba(99, 231, 255, 0.16), rgba(141, 117, 255, 0.12)); border-color: rgba(99, 231, 255, 0.28); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16), 0 0 22px rgba(99, 231, 255, 0.08) inset; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-icon { background: rgba(151, 185, 218, 0.1); color: #a7c7e4; }
+body.explorer-body[data-visual-mode="cockpit"] .mode-btn.active .mode-icon { background: rgba(99, 231, 255, 0.16); color: #63e7ff; box-shadow: 0 0 16px rgba(99, 231, 255, 0.16); }
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-group { color: #6885a1; }
+body.explorer-body[data-visual-mode="cockpit"] .sidebar-foot { border-top-color: rgba(92, 161, 206, 0.18); color: #6d88a2; }
+
+body.explorer-body[data-visual-mode="cockpit"] .breadcrumbs,
+body.explorer-body[data-visual-mode="cockpit"] .top-actions-right { color: #7894b0; }
+body.explorer-body[data-visual-mode="cockpit"] .mobile-drawer { border-color: rgba(99, 231, 255, 0.25); background: rgba(13, 32, 54, 0.85); color: #c4e7f7; }
+body.explorer-body[data-visual-mode="cockpit"] .hero-slim { border-color: rgba(99, 231, 255, 0.28); background: radial-gradient(circle at 85% 12%, rgba(99, 231, 255, 0.27), transparent 31%), radial-gradient(circle at 66% 120%, rgba(156, 140, 255, 0.22), transparent 35%), linear-gradient(115deg, rgba(12, 31, 53, 0.97), rgba(13, 30, 52, 0.78) 58%, rgba(18, 30, 60, 0.9)); box-shadow: 0 24px 70px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.04) inset, 0 0 60px rgba(52, 172, 226, 0.08); }
+body.explorer-body[data-visual-mode="cockpit"] .hero-kicker { color: #63e7ff; text-shadow: 0 0 18px rgba(99, 231, 255, 0.34); }
+body.explorer-body[data-visual-mode="cockpit"] .hero-slim h1 { color: #f2faff; text-shadow: 0 6px 30px rgba(0, 0, 0, 0.3); }
+body.explorer-body[data-visual-mode="cockpit"] .hero-slim p:last-child { color: #a5bdd4; }
+body.explorer-body[data-visual-mode="cockpit"] .hero-stat { border-left-color: rgba(99, 231, 255, 0.26); }
+body.explorer-body[data-visual-mode="cockpit"] .hero-stat strong { color: #63e7ff; text-shadow: 0 0 18px rgba(99, 231, 255, 0.3); }
+body.explorer-body[data-visual-mode="cockpit"] .hero-stat span { color: #86a2bc; }
+
+body.explorer-body[data-visual-mode="cockpit"] .search-box,
+body.explorer-body[data-visual-mode="cockpit"] .quiet-action { border-color: rgba(101, 172, 214, 0.25); background: rgba(13, 28, 47, 0.74); color: #b7cde0; box-shadow: 0 14px 28px rgba(0, 0, 0, 0.13), 0 0 0 1px rgba(255, 255, 255, 0.025) inset; }
+body.explorer-body[data-visual-mode="cockpit"] .search-box input { color: #e5f4ff; }
+body.explorer-body[data-visual-mode="cockpit"] .search-box input::placeholder { color: #718ba5; }
+body.explorer-body[data-visual-mode="cockpit"] .search-box > span { color: #63e7ff; }
+body.explorer-body[data-visual-mode="cockpit"] .quiet-action:hover { border-color: rgba(99, 231, 255, 0.55); color: #effbff; background: rgba(99, 231, 255, 0.1); }
+body.explorer-body[data-visual-mode="cockpit"] .section-heading { border-bottom-color: rgba(92, 161, 206, 0.13); }
+body.explorer-body[data-visual-mode="cockpit"] .section-heading h2 { color: #ecf8ff; }
+body.explorer-body[data-visual-mode="cockpit"] .section-heading p { color: #7894b0; }
+body.explorer-body[data-visual-mode="cockpit"] .comp-card,
+body.explorer-body[data-visual-mode="cockpit"] .theme-card,
+body.explorer-body[data-visual-mode="cockpit"] .sample-card,
+body.explorer-body[data-visual-mode="cockpit"] .inspector,
+body.explorer-body[data-visual-mode="cockpit"] .empty-state { border-color: rgba(101, 172, 214, 0.2); background: linear-gradient(145deg, rgba(16, 35, 58, 0.88), rgba(10, 23, 40, 0.76)); box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16), 0 0 0 1px rgba(255, 255, 255, 0.025) inset; }
+body.explorer-body[data-visual-mode="cockpit"] .comp-card:hover,
+body.explorer-body[data-visual-mode="cockpit"] .theme-card:hover,
+body.explorer-body[data-visual-mode="cockpit"] .sample-card:hover { border-color: rgba(99, 231, 255, 0.56); box-shadow: 0 24px 48px rgba(0, 0, 0, 0.27), 0 0 28px rgba(99, 231, 255, 0.1), 0 0 0 1px rgba(99, 231, 255, 0.16) inset; background: linear-gradient(145deg, rgba(20, 45, 70, 0.94), rgba(11, 25, 45, 0.84)); }
+body.explorer-body[data-visual-mode="cockpit"] .comp-card .comp-icon { background: linear-gradient(135deg, rgba(99, 231, 255, 0.2), rgba(156, 140, 255, 0.2)); color: #63e7ff; box-shadow: 0 0 20px rgba(99, 231, 255, 0.12), 0 0 0 1px rgba(99, 231, 255, 0.18) inset; }
+body.explorer-body[data-visual-mode="cockpit"] .comp-card strong,
+body.explorer-body[data-visual-mode="cockpit"] .theme-card-meta strong,
+body.explorer-body[data-visual-mode="cockpit"] .sample-head strong { color: #e9f6ff; }
+body.explorer-body[data-visual-mode="cockpit"] .comp-card .latin,
+body.explorer-body[data-visual-mode="cockpit"] .comp-count,
+body.explorer-body[data-visual-mode="cockpit"] .theme-card-meta small,
+body.explorer-body[data-visual-mode="cockpit"] .sample-head small,
+body.explorer-body[data-visual-mode="cockpit"] .sample-bottom span { color: #7894b0; }
+body.explorer-body[data-visual-mode="cockpit"] .theme-card-meta { border-top-color: rgba(92, 161, 206, 0.13); }
+body.explorer-body[data-visual-mode="cockpit"] .theme-card-meta .arrow,
+body.explorer-body[data-visual-mode="cockpit"] .detail-eyebrow,
+body.explorer-body[data-visual-mode="cockpit"] .back-link { color: #63e7ff; }
+body.explorer-body[data-visual-mode="cockpit"] .detail-heading h2,
+body.explorer-body[data-visual-mode="cockpit"] .inspector-header h2 { color: #eff9ff; }
+body.explorer-body[data-visual-mode="cockpit"] .detail-heading p:last-child,
+body.explorer-body[data-visual-mode="cockpit"] .detail-actions,
+body.explorer-body[data-visual-mode="cockpit"] .inspector-side > label { color: #86a1bb; }
+body.explorer-body[data-visual-mode="cockpit"] .detail-actions select,
+body.explorer-body[data-visual-mode="cockpit"] .inspector-side input:not([type=checkbox]),
+body.explorer-body[data-visual-mode="cockpit"] .inspector-side select { border-color: rgba(101, 172, 214, 0.28); background: rgba(6, 18, 32, 0.7); color: #d7ecfb; }
+body.explorer-body[data-visual-mode="cockpit"] .sample-head { background: rgba(17, 38, 62, 0.62); }
+body.explorer-body[data-visual-mode="cockpit"] .sample-bottom { border-top-color: rgba(92, 161, 206, 0.14); }
+body.explorer-body[data-visual-mode="cockpit"] .try-btn { background: linear-gradient(135deg, rgba(99, 231, 255, 0.16), rgba(156, 140, 255, 0.16)); color: #bff4ff; border: 1px solid rgba(99, 231, 255, 0.25); }
+body.explorer-body[data-visual-mode="cockpit"] .pagination-bar button { border-color: rgba(101, 172, 214, 0.24); background: rgba(13, 28, 47, 0.76); color: #bcd4e8; }
+body.explorer-body[data-visual-mode="cockpit"] .pagination-bar span { color: #89a2ba; }
+body.explorer-body[data-visual-mode="cockpit"] .inspector-side #inspectStage { border-color: rgba(99, 231, 255, 0.25); background: rgba(6, 17, 30, 0.58); }
+body.explorer-body[data-visual-mode="cockpit"] #inspectLog { background: rgba(6, 17, 30, 0.65); color: #85a4bd; }
+body.explorer-body[data-visual-mode="cockpit"] .inspector-code { background: linear-gradient(145deg, #0d2238, #091522); border-color: rgba(99, 231, 255, 0.14); }
+body.explorer-body[data-visual-mode="cockpit"] .theme-mix { border-color: rgba(101, 172, 214, 0.23); }
+body.explorer-body[data-visual-mode="cockpit"] .empty-state { color: #86a0b8; }
+body.explorer-body[data-visual-mode="cockpit"] .app-footer { border-top-color: rgba(92, 161, 206, 0.17); color: #6f8aa4; }
+body.explorer-body[data-visual-mode="cockpit"] .app-footer span { color: #63e7ff; }
+body.explorer-body[data-visual-mode="cockpit"] .drawer-backdrop { background: rgba(2, 9, 18, 0.72); }
+body.explorer-body[data-visual-mode="cockpit"] button:focus-visible,
+body.explorer-body[data-visual-mode="cockpit"] a:focus-visible,
+body.explorer-body[data-visual-mode="cockpit"] input:focus-visible,
+body.explorer-body[data-visual-mode="cockpit"] select:focus-visible { outline-color: #63e7ff; box-shadow: 0 0 0 5px rgba(99, 231, 255, 0.14); }
+
+@media (prefers-reduced-motion: reduce) {
+  body.explorer-body .visual-mode-toggle { transition: none; }
+}
+
+@media (max-width: 600px) {
+  body.explorer-body .visual-mode-label { display: none; }
+  body.explorer-body .visual-mode-toggle { padding: 7px 9px; }
+}
