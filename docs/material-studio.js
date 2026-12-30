@@ -50,6 +50,9 @@ const options={
  scenegraph:{nodes:[{id:'root',label:'检测场景',children:[{id:'radar',label:'雷达阵列',children:[{id:'sensor',label:'温度探头'}]},{id:'camera',label:'视觉终端',locked:true}]}],value:'sensor'},
  transform:{value:{position:{x:1.2,y:.4,z:-2.1},rotation:{x:0,y:15,z:0},scale:{x:1,y:1,z:1}},mode:'local'},
  assetbrowser:{items:[{id:'radar-mesh',name:'雷达阵列',type:'模型',meta:'2.4 MB',icon:'◇'},{id:'metal-mat',name:'曜石金属',type:'材质',meta:'PBR · 4K',icon:'◆'},{id:'normal-map',name:'表面法线',type:'纹理',meta:'2048 × 2048',icon:'▦'},{id:'camera-rig',name:'检测相机',type:'预设',meta:'透视 · 60°',icon:'◉'}],value:'radar-mesh'},
+ materialeditor:{value:{color:'#477eae',metallic:.72,roughness:.34,emission:.08,opacity:1,blend:'opaque'}},
+ lightstudio:{value:{type:'spot',color:'#fff0c2',intensity:3.2,distance:18,angle:35,shadows:true}},
+ sequencer:{duration:12,time:2.4,loop:true,tracks:[{id:'camera',label:'相机轨道',keyframes:[{id:'c0',time:0,label:'起始镜头'},{id:'c1',time:5,label:'推进'},{id:'c2',time:12,label:'结束镜头'}]},{id:'light',label:'灯光轨道',keyframes:[{id:'l0',time:2,label:'点亮'},{id:'l1',time:8,label:'变色'}]}]},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
@@ -86,7 +89,7 @@ function updateSceneStatus(state){if(!sceneStatus||!state)return;sceneStatus.tex
 function applySceneMotion(mode){CandyUI.quality.setPreferences({motion:mode});if(scene)scene.setMotion(mode);syncSceneControls(scene?.status);}
 function applySceneGraphics(mode){CandyUI.quality.setPreferences({graphics:mode});if(scene)scene.setGraphics(mode);syncSceneControls(scene?.status);}
 function initScene(){if(sceneMotion){const prefs=CandyUI.quality?.getPreferences?.()||{};sceneMotion.checked=prefs.motion!=='reduce';}if(!sceneCanvas||!window.CandyScene)return;try{scene=window.CandyScene.create({elem:sceneCanvas,theme:themes[current].scene,onStatus:updateSceneStatus});updateSceneStatus(scene.status)}catch(error){sceneCanvas.hidden=true;sceneCanvas.parentElement?.classList.add('studio-scene--fallback');sceneStatus.textContent='CSS fallback';if(sceneReason)sceneReason.textContent='init failed';}}
-const sceneEventTypes=['change','click','input','open','close','select','invalid','submit','confirm','files','progress','uploadStart','uploadSuccess','uploadError','cellChange','pageChange','loaded','rowAction','detailOpen','detailClose','style','batchActionStart','batchAction','batchActionError','move'];
+const sceneEventTypes=['change','click','input','open','close','select','invalid','submit','confirm','files','progress','uploadStart','uploadSuccess','uploadError','cellChange','pageChange','loaded','rowAction','detailOpen','detailClose','style','batchActionStart','batchAction','batchActionError','move','timeChange','playState'];
 sceneEventTypes.forEach(type=>scope.addEventListener('candy:'+type,e=>{const component=e.target.closest?.('.candy')?.className.match(/candy-([\w-]+)/)?.[1]||'studio';if(scene)scene.pulse({type,component,value:e.detail?.value});},true));
 sceneMotion?.addEventListener('change',()=>applySceneMotion(sceneMotion.checked?'system':'reduce'));
 sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGraphics(button.dataset.sceneGraphics)));
