@@ -1,0 +1,162 @@
+/* Shared daylight polish for existing controls. It keeps each variant's identity and only improves the material finish. */
+.candy-theme .candy-button .candy-button-face,
+[data-candy-theme] .candy-button .candy-button-face {
+  transition: transform 180ms ease, filter 180ms ease, box-shadow 180ms ease;
+}
+
+@media (hover: hover) {
+  .candy-theme .candy-button .candy-button-control:not(:disabled):hover .candy-button-face,
+  [data-candy-theme] .candy-button .candy-button-control:not(:disabled):hover .candy-button-face {
+    filter: brightness(1.06) saturate(1.06);
+    transform: translateY(-2px);
+  }
+}
+
+.candy-theme .candy-button .candy-button-control:not(:disabled):active .candy-button-face,
+[data-candy-theme] .candy-button .candy-button-control:not(:disabled):active .candy-button-face {
+  filter: brightness(.98);
+}
+
+.candy-theme :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea),
+[data-candy-theme] :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea) {
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.candy-theme :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea):focus,
+[data-candy-theme] :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea):focus {
+  transform: translateY(-1px);
+}
+
+.candy-theme :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label,
+.candy-theme :is(.candy-checkbox, .candy-radio) .cc-choice,
+[data-candy-theme] :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label,
+[data-candy-theme] :is(.candy-checkbox, .candy-radio) .cc-choice {
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.candy-theme :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label:hover,
+.candy-theme :is(.candy-checkbox, .candy-radio) .cc-choice:hover,
+[data-candy-theme] :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label:hover,
+[data-candy-theme] :is(.candy-checkbox, .candy-radio) .cc-choice:hover {
+  transform: translateY(-1px);
+}
+
+.candy-theme :is(.candy-tabs, .candy-segmented) :is(.cn-list, .c19-seg-track),
+[data-candy-theme] :is(.candy-tabs, .candy-segmented) :is(.cn-list, .c19-seg-track) {
+  backdrop-filter: blur(10px);
+}
+
+.candy-theme .candy-card,
+[data-candy-theme] .candy-card {
+  transition: transform 220ms ease, filter 220ms ease, box-shadow 220ms ease;
+}
+
+@media (hover: hover) {
+  .candy-theme .candy-card:hover,
+  [data-candy-theme] .candy-card:hover {
+    filter: brightness(1.035) saturate(1.04);
+    transform: translateY(-3px);
+  }
+}
+
+.candy-theme :is(.candy-table, .candy-descriptions, .candy-transfer, .candy-cascader, .candy-form) :is(.cd-body, .ctable14-viewport, .ctable15-viewport, .cdesc-grid, .ctran-panel, .ccas-columns),
+[data-candy-theme] :is(.candy-table, .candy-descriptions, .candy-transfer, .candy-cascader, .candy-form) :is(.cd-body, .ctable14-viewport, .ctable15-viewport, .cdesc-grid, .ctran-panel, .ccas-columns) {
+  border-radius: max(8px, var(--candy-radius, 10px));
+  box-shadow: 0 10px 22px color-mix(in srgb, var(--candy-text, #233149) 10%, transparent);
+}
+
+.candy-theme :is(.candy-table, .candy-descriptions) :is(th, .cdesc dt),
+[data-candy-theme] :is(.candy-table, .candy-descriptions) :is(th, .cdesc dt) {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--candy-surface, #fff) 88%, var(--candy-accent, #5268b0) 12%), var(--candy-surface, #fff));
+}
+
+/* Lift the two darker premium materials so they stay dimensional without swallowing labels. */
+.candy[data-variant="obsidian"] {
+  --pm-bg: #dbe7ee;
+  --pm-panel: #f5fafc;
+  --pm-hi: #ffffff;
+  --pm-lo: #c8d9e2;
+  --pm-well: #e7f1f5;
+  --pm-edge: #8faebb;
+  --pm-depth: #a6bdc8;
+  --pm-text: #173b53;
+  --pm-muted: #54758a;
+  --pm-accent: #157fa7;
+  --pm-active: #c4eaf3;
+  --pm-on: #ffffff;
+  --pm-shine: #ffffffcc;
+  --pm-shadow: #31596d35;
+  --pm-glow: #43b9d74a;
+  --pm-face: linear-gradient(165deg, #ffffff, #e1f1f5 60%, #c1d9e2);
+  --pm-key: linear-gradient(155deg, #ffffff, #e2f1f5 45%, #bfd7e1);
+  --pm-shell: linear-gradient(145deg, #f8fdff, #d6e8ee 58%, #b8d0da);
+  --pm-raised: inset 0 1px 1px #ffffff, 0 4px 0 #9fb9c4, 0 10px 18px #3b627533;
+  --pm-inset: inset 0 3px 7px #6d8d9d35, inset 0 -1px 0 #ffffff;
+  --pm-surface-depth: var(--pm-raised);
+  --pm-key-shadow: var(--pm-raised);
+  --pm-key-active: var(--pm-inset);
+  --pm-knob: linear-gradient(145deg, #ffffff, #b8d5df 50%, #5d8ca0);
+  --pm-cap: radial-gradient(ellipse at 33% 17%, #ffffff, #c0dbe4 52%, #709cac 94%);
+  color-scheme: light;
+}
+
+.candy[data-variant="levitation"] {
+  --pm-bg: #d6edf3;
+  --pm-panel: #edfaff;
+  --pm-hi: #ffffff;
+  --pm-lo: #b8dce7;
+  --pm-well: #d9f0f5;
+  --pm-edge: #73b5c5;
+  --pm-depth: #8bbdca;
+  --pm-text: #17465e;
+  --pm-muted: #537f92;
+  --pm-accent: #168fa8;
+  --pm-active: #b9e8ef;
+  --pm-on: #ffffff;
+  --pm-shine: #ffffffd6;
+  --pm-shadow: #276a7c38;
+  --pm-glow: #36c8cf55;
+  --pm-face: linear-gradient(165deg, #ffffff, #e5f9fb 58%, #acd7e0);
+  --pm-key: linear-gradient(155deg, #ffffff, #d9f3f6 45%, #a9d1db);
+  --pm-shell: linear-gradient(145deg, #f7feff, #d3edf2 58%, #a9d4df);
+  --pm-raised: inset 0 1px 1px #ffffff, 0 4px 0 #86b8c5, 0 10px 18px #32718438;
+  --pm-inset: inset 0 3px 7px #5d9aaa35, inset 0 -1px 0 #ffffff;
+  --pm-surface-depth: var(--pm-raised);
+  --pm-key-shadow: var(--pm-raised);
+  --pm-key-active: var(--pm-inset);
+  --pm-knob: linear-gradient(145deg, #ffffff, #a4dbe2 50%, #4b8999);
+  --pm-cap: radial-gradient(ellipse at 30% 15%, #ffffff, #b8e3e7 44%, #6ba5b2 88%);
+  color-scheme: light;
+}
+
+.candy[data-variant="obsidian"] .candy-button-face,
+.candy[data-variant="levitation"] .candy-button-face {
+  text-shadow: 0 1px 0 #ffffffaa;
+}
+
+.candy :is(button, input, select, textarea, [role="slider"]):focus-visible {
+  outline: 3px solid #2aa5c8 !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px #2aa5c826;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .candy-theme .candy-button .candy-button-face,
+  .candy-theme :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea),
+  .candy-theme :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label,
+  .candy-theme :is(.candy-checkbox, .candy-radio) .cc-choice,
+  .candy-theme .candy-card,
+  [data-candy-theme] .candy-button .candy-button-face,
+  [data-candy-theme] :is(.candy-input, .candy-select, .candy-form, .candy-datepicker, .candy-daterange, .candy-timepicker) :is(input, select, textarea),
+  [data-candy-theme] :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label,
+  [data-candy-theme] :is(.candy-checkbox, .candy-radio) .cc-choice,
+  [data-candy-theme] .candy-card { transition: none; }
+  .candy-theme .candy-button .candy-button-control:hover .candy-button-face,
+  [data-candy-theme] .candy-button .candy-button-control:hover .candy-button-face,
+  .candy-theme :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label:hover,
+  .candy-theme :is(.candy-checkbox, .candy-radio) .cc-choice:hover,
+  [data-candy-theme] :is(.candy-checkbox, .candy-radio, .candy-switch) .cc-label:hover,
+  [data-candy-theme] :is(.candy-checkbox, .candy-radio) .cc-choice:hover,
+  .candy-theme .candy-card:hover,
+  [data-candy-theme] .candy-card:hover { transform: none; }
+}
