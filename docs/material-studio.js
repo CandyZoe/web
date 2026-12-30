@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
-document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 47'));
+document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 50'));
 const newControlPanels=[...document.querySelectorAll('.studio-new-control')],studioGrid=scope?.querySelector('.studio-grid');
 if(studioGrid)for(const panel of newControlPanels)studioGrid.append(panel);
  const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
@@ -41,6 +41,9 @@ const options={
  command:{items:[{id:'scene.reset',label:'重置三维场景',keywords:'场景 复位'},{id:'table.export',label:'导出当前表格',keywords:'数据 文件'},{id:'theme.obsidian',label:'切换曜石主题',keywords:'主题 视觉'}]},
  gantt:{range:{start:'2026-01-01',end:'2026-01-18'},items:[{id:'phase-a',label:'传感器校准',start:'2026-01-02',end:'2026-01-08',progress:72},{id:'phase-b',label:'数据复核',start:'2026-01-06',end:'2026-01-14',progress:46},{id:'phase-c',label:'报告发布',start:'2026-01-12',end:'2026-01-17',progress:18,milestone:true}]},
  radar:{label:'设备健康多维指标',dimensions:[{id:'response',label:'响应'},{id:'stable',label:'稳定'},{id:'coverage',label:'覆盖'},{id:'efficiency',label:'效率'},{id:'safety',label:'安全'}],values:[84,72,91,66,88]},
+ contextmenu:{items:[{id:'inspect',label:'查看设备详情',shortcut:'I'},{id:'isolate',label:'隔离当前通道',shortcut:'⇧I'},{id:'archive',label:'归档检测记录',shortcut:'A'}]},
+ virtual:{height:260,rowHeight:38,items:Array.from({length:28},(_,index)=>({id:'channel-'+(index+1),label:`通道 ${String(index+1).padStart(2,'0')} · ${index%3===0?'在线':'待机'}`}))},
+ workflow:{label:'设备流程关系图',nodes:[{id:'input',label:'数据采集',x:90,y:90},{id:'clean',label:'清洗校验',x:260,y:90},{id:'analyze',label:'指标分析',x:430,y:90},{id:'report',label:'生成报告',x:260,y:220}],edges:[{from:'input',to:'clean'},{from:'clean',to:'analyze'},{from:'clean',to:'report'}]},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},

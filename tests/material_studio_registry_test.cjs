@@ -8,7 +8,7 @@ const context={console,document:{documentElement:{dataset:{}},dispatchEvent(){}}
 context.window=context;vm.createContext(context);
 for(const [,file] of html.matchAll(/<script src="([^"]+)"><\/script>/g)){if(file.startsWith('docs/'))continue;vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file});}
 const ui=context.CandyUI,types=ui.catalog().map(c=>c.name);
-assert.equal(ui.catalog().length,47);assert.equal(ui.catalog().reduce((n,c)=>n+c.variants.length,0),923);assert.equal(ui.theme.names.length,17);
+assert.equal(ui.catalog().length,50);assert.equal(ui.catalog().reduce((n,c)=>n+c.variants.length,0),944);assert.equal(ui.theme.names.length,17);
 const flagshipComponents=['button','card','input','select','slider','dial','lever','tabs','modal','toast'];
 const flagshipVariants=['liquid-glass','mechanical-glow','hologram-wire','ceramic-satin','neon-grid'];
 for(const type of flagshipComponents)for(const variant of flagshipVariants)assert(ui[type].variants().includes(variant),type+'/'+variant+' must be registered');
@@ -17,4 +17,4 @@ let checked=0;
 for(const theme of ['obsidian','porcelain-3d','levitation']){ui.theme.set(theme);for(const type of types){assert(ui[type].variants().includes(theme));assert.equal(ui.theme.variant(type),theme);assert(preview.includes('data-sample="'+type+'"'));checked++;}}
 let mapped=0;
 for(const id of ui.theme.names){ui.theme.set(id);for(const {name} of ui.catalog()){const variant=ui.theme.variant(name);assert(!variant||ui[name].variants().includes(variant),id+'/'+name);mapped++;}}
-console.log(JSON.stringify({components:47,variants:923,tableActionVariants:12,flagshipVariants:50,themes:17,premiumMappings:checked,themeMappingsChecked:mapped,resourceReferences:links.length,result:'PASS (registry and references only)'},null,2));
+console.log(JSON.stringify({components:50,variants:944,tableActionVariants:12,flagshipVariants:50,themes:17,premiumMappings:checked,themeMappingsChecked:mapped,resourceReferences:links.length,result:'PASS (registry and references only)'},null,2));
