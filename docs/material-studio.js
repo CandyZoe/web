@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 const scope=document.querySelector('.studio-shell'), title=document.getElementById('studioTitle'), subtitle=document.getElementById('studioSubtitle'), log=document.getElementById('studioLog'), disabled=document.getElementById('studioDisabled'), sceneCanvas=document.getElementById('studioSceneCanvas'), sceneStatus=document.getElementById('studioSceneStatus'), sceneTheme=document.getElementById('studioSceneTheme'), sceneMotion=document.getElementById('studioSceneMotion'), sceneGraphics=[...document.querySelectorAll('[data-scene-graphics]')], sceneFps=document.getElementById('studioSceneFps'), sceneReason=document.getElementById('studioSceneReason');
-document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 50'));
+document.querySelector('[data-filter="all"]')?.replaceChildren(document.createTextNode('全部 53'));
 const newControlPanels=[...document.querySelectorAll('.studio-new-control')],studioGrid=scope?.querySelector('.studio-grid');
 if(studioGrid)for(const panel of newControlPanels)studioGrid.append(panel);
  const flagshipComponents=new Set(['button','card','input','select','slider','dial','lever','tabs','modal','toast']);
@@ -44,6 +44,9 @@ const options={
  contextmenu:{items:[{id:'inspect',label:'查看设备详情',shortcut:'I'},{id:'isolate',label:'隔离当前通道',shortcut:'⇧I'},{id:'archive',label:'归档检测记录',shortcut:'A'}]},
  virtual:{height:260,rowHeight:38,items:Array.from({length:28},(_,index)=>({id:'channel-'+(index+1),label:`通道 ${String(index+1).padStart(2,'0')} · ${index%3===0?'在线':'待机'}`}))},
  workflow:{label:'设备流程关系图',nodes:[{id:'input',label:'数据采集',x:90,y:90},{id:'clean',label:'清洗校验',x:260,y:90},{id:'analyze',label:'指标分析',x:430,y:90},{id:'report',label:'生成报告',x:260,y:220}],edges:[{from:'input',to:'clean'},{from:'clean',to:'analyze'},{from:'clean',to:'report'}]},
+ viewport:{camera:{preset:'perspective',rotation:'orbit',zoom:1}},
+ inspector:{groups:[{id:'camera',label:'相机参数',fields:[{id:'fov',label:'视场角',type:'number',value:60,min:30,max:120,step:1},{id:'near',label:'近裁剪面',type:'number',value:.1,min:.01,max:10,step:.01}]},{id:'render',label:'渲染设置',fields:[{id:'quality',label:'渲染质量',type:'select',value:'high',options:[{value:'low',label:'低'},{value:'high',label:'高'}]},{id:'shadows',label:'启用阴影',type:'toggle',value:true}]}]},
+ notification:{items:[{id:'n1',type:'warning',title:'温度通道波动',content:'通道 03 在过去 5 分钟内出现异常波动'},{id:'n2',type:'success',title:'场景已同步',content:'三维场景资源同步完成',read:true},{id:'n3',type:'info',title:'新的检测记录',content:'检测报告已生成，可前往报告中心查看'}]},
  accordion:{items:[{id:'a',title:'设备概览',content:'连接正常 · 本次会话已初始化',expanded:true},{id:'b',title:'高级设置',content:'支持精细控制及设备参数调整'}]},
  breadcrumb:{items:[{id:'a',label:'工作台'},{id:'b',label:'设备'},{id:'c',label:'设置'}],value:'c'},
  carousel:{items:[{label:'传感器阵列',content:'通道 01 · 状态正常'},{label:'设备参数',content:'精度 0.1 · 采集频率 10 Hz'},{label:'检测记录',content:'数据已同步 · 3 条记录'}]},
