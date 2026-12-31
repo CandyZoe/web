@@ -26,6 +26,22 @@
     'sunset-candy':{
       label:'糖果暖霞',description:'暖橙高光与柔软圆角',
       style:{backgroundColor:'#fff0e8',textColor:'#64382d',accentColor:'#f27b61',borderColor:'#e9b5a5',fontWeight:700,borderRadius:22,borderWidth:1,paddingX:17,paddingY:12,depth:6,glow:30,motionDuration:320}
+    },
+    'aurora-opal':{
+      label:'极光蛋白石',description:'冷光渐变与柔和折射',
+      style:{backgroundColor:'#eef6ff',textColor:'#243652',accentColor:'#7389f4',borderColor:'#b9c9f3',fontWeight:600,borderRadius:24,borderWidth:1,paddingX:17,paddingY:12,depth:4,glow:44,letterSpacing:.1,motionDuration:360}
+    },
+    'midnight-chrome':{
+      label:'午夜铬',description:'深色金属与硬朗边缘',
+      style:{backgroundColor:'#1d2b3b',textColor:'#e5f1fb',accentColor:'#78c9ee',borderColor:'#58728a',fontWeight:700,borderRadius:8,borderWidth:2,paddingX:15,paddingY:10,depth:7,glow:36,letterSpacing:.35,motionDuration:180}
+    },
+    'citrus-signal':{
+      label:'柑橘信号',description:'明亮黄橙与仪表感',
+      style:{backgroundColor:'#fff2bd',textColor:'#4e3a08',accentColor:'#ed9a26',borderColor:'#e7c56e',fontWeight:700,borderRadius:14,borderWidth:2,paddingX:16,paddingY:10,depth:3,glow:24,letterSpacing:.2,motionDuration:220}
+    },
+    'rose-quartz':{
+      label:'玫瑰石英',description:'粉雾陶瓷与柔光',
+      style:{backgroundColor:'#fff0f6',textColor:'#5c3045',accentColor:'#dc6d9c',borderColor:'#e8b8cd',fontWeight:600,borderRadius:18,borderWidth:1,paddingX:17,paddingY:12,depth:5,glow:32,letterSpacing:.1,motionDuration:300}
     }
   };
   const clone=value=>Object.fromEntries(Object.entries(value).map(([key,item])=>[key,item&&typeof item==='object'&&!Array.isArray(item)?clone(item):item]));

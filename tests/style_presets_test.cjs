@@ -7,6 +7,8 @@ const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const preview = fs.readFileSync(path.join(root, 'material-studio.html'), 'utf8');
 const studioScript = fs.readFileSync(path.join(root, 'docs/material-studio.js'), 'utf8');
+const styleOptions = fs.readFileSync(path.join(root, 'core/style-options.css'), 'utf8');
+const stylePresetsCss = fs.readFileSync(path.join(root, 'core/style-presets.css'), 'utf8');
 assert.match(preview, /core\/style-presets\.js/, 'Material Studio must load style presets');
 assert.match(studioScript, /data-style-preset-picker/, 'Material Studio must expose a picker per control');
 assert.match(studioScript, /studioReset.*?mountAll\(\);syncAllStylePresets\(\)/, 'reset must sync every style preset picker');
@@ -43,9 +45,22 @@ assert.deepEqual(ids, [
   'electric-grid',
   'mono-inset',
   'sunset-candy',
+  'aurora-opal',
+  'midnight-chrome',
+  'citrus-signal',
+  'rose-quartz',
 ]);
-assert.equal(catalog.length, 6);
+assert.equal(catalog.length, 10);
 assert.ok(catalog.every(item => item.label && item.description));
+
+for (const id of ['aurora-opal', 'midnight-chrome', 'citrus-signal', 'rose-quartz']) {
+  assert.match(styleOptions, new RegExp(`data-style-preset="${id}"`), `${id} must have a material CSS hook`);
+  assert.match(stylePresetsCss, new RegExp(`data-active="${id}"`), `${id} must have a workbench active state`);
+  assert.ok(
+    styleOptions.indexOf(`.candy[data-style-preset="${id}"]`) > styleOptions.indexOf('.candy[data-candy-style]{'),
+    `${id} material hook must come after the generic material rule`,
+  );
+}
 
 const components = context.CandyUI.catalog();
 assert.equal(components.length, 59);
