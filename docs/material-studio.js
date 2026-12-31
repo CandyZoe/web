@@ -124,7 +124,7 @@ sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGrap
  presetName.value=themes[current].title;refreshPresetSelect();presetSave.addEventListener('click',()=>savePreset(snapshotPreset(presetName.value)));presetLoad.addEventListener('click',()=>{const preset=readPresets().find(item=>item.name===presetSelect.value);if(!preset){presetStatus.textContent='请选择已保存方案';return}try{applyPreset(preset)}catch(error){presetStatus.textContent='加载失败：'+error.message}});presetDelete.addEventListener('click',()=>deletePreset(presetSelect.value||presetName.value));presetJson.addEventListener('click',()=>copyText(exportPreset(selectedOrCurrentPreset(),'json'),'JSON '));presetCode.addEventListener('click',()=>copyText(exportPreset(selectedOrCurrentPreset(),'code'),'代码 '));
 document.querySelectorAll('[data-style]').forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.style)));
 disabled.addEventListener('change',()=>{if(scene)scene.setEnabled(!disabled.checked);for(const instance of Object.values(instances))instance.disable?.(disabled.checked)});
-document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();if(scene)scene.setTheme(themes[current].scene);log.textContent='已恢复样例初始值'});
+document.getElementById('studioReset').addEventListener('click',()=>{for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};disabled.checked=false;if(scene)scene.setEnabled(true);mountAll();syncAllStylePresets();if(scene)scene.setTheme(themes[current].scene);log.textContent='已恢复样例初始值'});
 document.querySelectorAll('[data-demo-toggle]').forEach(button=>button.addEventListener('click',()=>{const name=button.dataset.demoToggle,instance=instances[name];instance.setValue(!instance.getValue());button.textContent=instance.getValue()?'停止加载':'开始加载';}));
 document.querySelectorAll('[data-demo-action]').forEach(button=>button.addEventListener('click',()=>{const [name,action]=button.dataset.demoAction.split(':');instances[name]?.[action]?.();}));
 disabled.addEventListener('change',()=>document.querySelectorAll('[data-demo-toggle],[data-demo-action]').forEach(b=>b.disabled=disabled.checked));
@@ -157,17 +157,40 @@ function editParameters(name,panel){
       const hasOptionsChange=JSON.stringify(initialData)!==JSON.stringify(data);
       if(hasOptionsChange){
         const host=document.createElement('div'),candidate=CandyUI[name].render({...data,elem:host,variant:resolveVariant(name,themes[current]),style:newStyle,disabled:disabled.checked,onAction:e=>record(name,e)});
+        candidate.root.removeAttribute('data-style-preset');
         original.destroy();panel.querySelector('[data-sample]').replaceChildren(candidate.root);instances[name]=candidate;
-      }else{original.resetStyle();original.setStyle(newStyle);}
+      }else{original.resetStyle();original.setStyle(newStyle);original.root.removeAttribute('data-style-preset');}
       customOptions[name]={...(hasOptionsChange?data:previous),style:newStyle};log.textContent=name+' / 参数已应用';dialog.close();
+      syncStylePreset(panel,name);
     }catch(e){editorHost.querySelector('.cui-parameter-status').textContent='应用失败：'+e.message;}
   };
   dialog.addEventListener('close',()=>{preview?.destroy();dialog.remove();},{once:true});
   dialog.showModal();
 }
-for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
-  const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button');
-  button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
+function syncStylePreset(panel,name){
+  const picker=panel?.querySelector('[data-style-preset-picker]'),instance=instances[name];
+  if(!picker||!instance)return;
+  const id=instance.root.dataset.stylePreset||'';
+  const select=picker.querySelector('select');
+  if(select)select.value=id;
+  picker.dataset.active=id;
+  const output=picker.querySelector('output');
+  if(output){const item=CandyUI.stylePresets.catalog().find(entry=>entry.id===id);output.textContent=item?item.description:'主题默认';}
 }
-initScene();mountAll();setTheme(current);initDataLink();window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},sceneControls:{setMotion:applySceneMotion,setGraphics:applySceneGraphics,get status(){return scene?.status||null}},dataLink:{getViewConfig:()=>dataLinkTable?.getViewConfig?.(),resetViewConfig:()=>dataLinkTable?.resetViewConfig?.()},setTheme};
+function syncAllStylePresets(){document.querySelectorAll('.studio-panel[data-group]').forEach(panel=>syncStylePreset(panel,panel.querySelector('[data-sample]').dataset.sample));}
+function applyStylePreset(panel,name,id){
+  const instance=instances[name];
+  if(!instance)return;
+  try{
+    if(!id){instance.resetStyle();instance.root.removeAttribute('data-style-preset');const next={...(customOptions[name]||{})};delete next.style;customOptions[name]=next;}
+    else{instance.resetStyle();CandyUI.stylePresets.apply(name,id,instance);customOptions[name]={...(customOptions[name]||{}),style:instance.getStyle()};}
+    syncStylePreset(panel,name);log.textContent=name+' / '+(id?CandyUI.stylePresets.catalog().find(item=>item.id===id)?.label:'主题默认');
+  }catch(error){log.textContent='风格预设失败 · '+error.message;syncStylePreset(panel,name);}
+}
+for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
+  const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button'),picker=document.createElement('div'),label=document.createElement('label'),select=document.createElement('select'),output=document.createElement('output');
+  button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
+  picker.className='studio-style-presets';picker.dataset.stylePresetPicker='true';label.textContent='风格预设';select.setAttribute('aria-label',name+' 风格预设');select.append(new Option('主题默认',''));CandyUI.stylePresets.catalog().forEach(item=>select.append(new Option(item.label,item.id)));output.textContent='主题默认';label.append(select);picker.append(label,output);select.addEventListener('change',()=>applyStylePreset(panel,name,select.value));panel.querySelector('[data-sample]').after(picker);
+}
+initScene();mountAll();setTheme(current);initDataLink();syncAllStylePresets();window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},sceneControls:{setMotion:applySceneMotion,setGraphics:applySceneGraphics,get status(){return scene?.status||null}},dataLink:{getViewConfig:()=>dataLinkTable?.getViewConfig?.(),resetViewConfig:()=>dataLinkTable?.resetViewConfig?.()},setTheme};
 })();

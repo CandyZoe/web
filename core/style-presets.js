@@ -1,0 +1,39 @@
+// Reusable visual recipes for every registered control. Each recipe stays inside
+// the public CandyUI.styles schema so it is safe to apply to any component.
+(function(C){
+  'use strict';
+  const definitions={
+    'clear-glass':{
+      label:'液态玻璃',description:'通透高光与轻盈悬浮感',
+      style:{backgroundColor:'#eaf6ff',textColor:'#143c55',accentColor:'#239ec7',borderColor:'#a6d9e8',fontWeight:600,borderRadius:18,borderWidth:1,paddingX:16,paddingY:11,depth:4,glow:25,motionDuration:280}
+    },
+    'paper-relief':{
+      label:'纸张浮雕',description:'温润纸面与细腻压印',
+      style:{backgroundColor:'#fff8ec',textColor:'#503928',accentColor:'#d8875b',borderColor:'#dfb899',fontWeight:600,borderRadius:10,borderWidth:2,paddingX:15,paddingY:10,depth:3,glow:10,motionDuration:240}
+    },
+    'mint-clay':{
+      label:'薄荷软陶',description:'柔和色块与圆润触感',
+      style:{backgroundColor:'#eaf8f2',textColor:'#1a5147',accentColor:'#36b28c',borderColor:'#a6d8ca',fontWeight:600,borderRadius:20,borderWidth:1,paddingX:16,paddingY:12,depth:6,glow:18,motionDuration:300}
+    },
+    'electric-grid':{
+      label:'霓虹网格',description:'高对比线框与能量光晕',
+      style:{backgroundColor:'#0e2336',textColor:'#d8f8ff',accentColor:'#5de8ff',borderColor:'#3b7d92',fontWeight:700,borderRadius:4,borderWidth:2,paddingX:14,paddingY:10,depth:5,glow:70,letterSpacing:.3,motionDuration:180}
+    },
+    'mono-inset':{
+      label:'极简中性',description:'克制灰阶与内嵌层次',
+      style:{backgroundColor:'#eef1f4',textColor:'#273342',accentColor:'#52657a',borderColor:'#c5d0da',fontWeight:500,borderRadius:8,borderWidth:1,paddingX:14,paddingY:9,depth:1,glow:0,motionDuration:220}
+    },
+    'sunset-candy':{
+      label:'糖果暖霞',description:'暖橙高光与柔软圆角',
+      style:{backgroundColor:'#fff0e8',textColor:'#64382d',accentColor:'#f27b61',borderColor:'#e9b5a5',fontWeight:700,borderRadius:22,borderWidth:1,paddingX:17,paddingY:12,depth:6,glow:30,motionDuration:320}
+    }
+  };
+  const clone=value=>Object.fromEntries(Object.entries(value).map(([key,item])=>[key,item&&typeof item==='object'&&!Array.isArray(item)?clone(item):item]));
+  function getDefinition(id){const definition=definitions[id];if(!definition)throw Error('Unknown style preset '+id);return definition;}
+  const api={
+    catalog(){return Object.entries(definitions).map(([id,definition])=>({id,label:definition.label,description:definition.description}));},
+    get(id,component){const style=clone(getDefinition(id).style);if(component&&C.styles?.validate)C.styles.validate(component,style);return style;},
+    apply(component,id,instance){if(!C[component])throw Error('Unknown component '+component);const style=api.get(id,component);if(!instance||typeof instance.setStyle!=='function')throw Error('Missing component instance');instance.setStyle(style);instance.root?.setAttribute('data-style-preset',id);return style;}
+  };
+  C.stylePresets=api;
+})(CandyUI);
