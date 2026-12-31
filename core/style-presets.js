@@ -42,6 +42,22 @@
     'rose-quartz':{
       label:'玫瑰石英',description:'粉雾陶瓷与柔光',
       style:{backgroundColor:'#fff0f6',textColor:'#5c3045',accentColor:'#dc6d9c',borderColor:'#e8b8cd',fontWeight:600,borderRadius:18,borderWidth:1,paddingX:17,paddingY:12,depth:5,glow:32,letterSpacing:.1,motionDuration:300}
+    },
+    'sapphire-hologram':{
+      label:'蓝宝石全息',description:'冷蓝折射与精密高光',
+      style:{backgroundColor:'#e6f4ff',textColor:'#153457',accentColor:'#4f9dff',borderColor:'#a8c9ef',fontWeight:600,borderRadius:16,borderWidth:1,paddingX:16,paddingY:11,depth:5,glow:58,letterSpacing:.25,motionDuration:240}
+    },
+    'forest-glass':{
+      label:'森林玻璃',description:'深绿透明与自然光泽',
+      style:{backgroundColor:'#e8f6ec',textColor:'#183d2e',accentColor:'#2ea66d',borderColor:'#9dcdb1',fontWeight:600,borderRadius:20,borderWidth:1,paddingX:17,paddingY:12,depth:4,glow:28,letterSpacing:.05,motionDuration:320}
+    },
+    'lava-forge':{
+      label:'熔岩锻造',description:'黑铁边缘与炽热核心',
+      style:{backgroundColor:'#261b1c',textColor:'#fff0e4',accentColor:'#ff6a3d',borderColor:'#7e4038',fontWeight:700,borderRadius:6,borderWidth:2,paddingX:14,paddingY:10,depth:8,glow:62,letterSpacing:.45,motionDuration:160}
+    },
+    'violet-pulse':{
+      label:'紫晶脉冲',description:'紫晶渐变与霓虹脉动',
+      style:{backgroundColor:'#241b3d',textColor:'#f5efff',accentColor:'#c47dff',borderColor:'#7250a8',fontWeight:700,borderRadius:14,borderWidth:1,paddingX:16,paddingY:11,depth:6,glow:72,letterSpacing:.3,motionDuration:200}
     }
   };
   const clone=value=>Object.fromEntries(Object.entries(value).map(([key,item])=>[key,item&&typeof item==='object'&&!Array.isArray(item)?clone(item):item]));

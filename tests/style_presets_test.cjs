@@ -49,11 +49,15 @@ assert.deepEqual(ids, [
   'midnight-chrome',
   'citrus-signal',
   'rose-quartz',
+  'sapphire-hologram',
+  'forest-glass',
+  'lava-forge',
+  'violet-pulse',
 ]);
-assert.equal(catalog.length, 10);
+assert.equal(catalog.length, 14);
 assert.ok(catalog.every(item => item.label && item.description));
 
-for (const id of ['aurora-opal', 'midnight-chrome', 'citrus-signal', 'rose-quartz']) {
+for (const id of ['aurora-opal', 'midnight-chrome', 'citrus-signal', 'rose-quartz', 'sapphire-hologram', 'forest-glass', 'lava-forge', 'violet-pulse']) {
   assert.match(styleOptions, new RegExp(`data-style-preset="${id}"`), `${id} must have a material CSS hook`);
   assert.match(stylePresetsCss, new RegExp(`data-active="${id}"`), `${id} must have a workbench active state`);
   assert.ok(
