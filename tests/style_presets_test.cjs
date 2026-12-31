@@ -53,17 +53,28 @@ assert.deepEqual(ids, [
   'forest-glass',
   'lava-forge',
   'violet-pulse',
+  'prism-depth',
+  'orbit-float',
+  'facet-armor',
+  'neon-volume',
 ]);
-assert.equal(catalog.length, 14);
+assert.equal(catalog.length, 18);
 assert.ok(catalog.every(item => item.label && item.description));
 
-for (const id of ['aurora-opal', 'midnight-chrome', 'citrus-signal', 'rose-quartz', 'sapphire-hologram', 'forest-glass', 'lava-forge', 'violet-pulse']) {
+for (const id of ['aurora-opal', 'midnight-chrome', 'citrus-signal', 'rose-quartz', 'sapphire-hologram', 'forest-glass', 'lava-forge', 'violet-pulse', 'prism-depth', 'orbit-float', 'facet-armor', 'neon-volume']) {
   assert.match(styleOptions, new RegExp(`data-style-preset="${id}"`), `${id} must have a material CSS hook`);
   assert.match(stylePresetsCss, new RegExp(`data-active="${id}"`), `${id} must have a workbench active state`);
   assert.ok(
     styleOptions.indexOf(`.candy[data-style-preset="${id}"]`) > styleOptions.indexOf('.candy[data-candy-style]{'),
     `${id} material hook must come after the generic material rule`,
   );
+}
+
+for (const id of ['prism-depth', 'orbit-float', 'facet-armor', 'neon-volume']) {
+  const start = styleOptions.indexOf(`.candy[data-style-preset="${id}"]`);
+  const block = styleOptions.slice(start, styleOptions.indexOf('\n', start));
+  assert.match(block, /perspective:/, `${id} must define a perspective context`);
+  assert.match(block, /transform-style:\s*preserve-3d/, `${id} must preserve 3D children`);
 }
 
 const components = context.CandyUI.catalog();
@@ -81,6 +92,19 @@ first.accentColor = '#000000';
 assert.notEqual(presets.get('clear-glass', 'button').accentColor, '#000000', 'get must return a copy');
 assert.throws(() => presets.get('missing'), /Unknown style preset/);
 assert.throws(() => presets.apply('button', 'missing'), /Unknown style preset/);
+
+const applied = [];
+const instance = { root: { setAttribute(name, value) { applied.push([name, value]); } }, setStyle(style) { applied.push(style); } };
+const appliedStyle = presets.apply('button', 'prism-depth', instance);
+assert.equal(appliedStyle.depth, 9, 'single apply must use the selected 3D preset');
+assert.deepEqual(applied.at(-1), ['data-style-preset', 'prism-depth'], 'single apply must mark the instance');
+assert.equal(applied.filter(item => item && typeof item === 'object' && item.backgroundColor).length, 1, 'single apply must update one instance');
+
+const batchInstances = Array.from({ length: components.length }, () => ({ root: { setAttribute() {} }, setStyle() {} }));
+for (const item of batchInstances) presets.apply('button', 'facet-armor', item);
+assert.equal(batchInstances.length, 59, 'batch contract must cover every registered component');
+assert.match(studioScript, /applyStylePresetToAll[\s\S]*?stylePresets\.apply/, 'studio batch action must use the preset API');
+assert.match(studioScript, /clearAllStylePresets[\s\S]*?removeAttribute\(['"]data-style-preset/, 'studio clear action must remove preset markers');
 
 console.log(JSON.stringify({
   presets: catalog.length,

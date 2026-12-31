@@ -58,6 +58,22 @@
     'violet-pulse':{
       label:'紫晶脉冲',description:'紫晶渐变与霓虹脉动',
       style:{backgroundColor:'#241b3d',textColor:'#f5efff',accentColor:'#c47dff',borderColor:'#7250a8',fontWeight:700,borderRadius:14,borderWidth:1,paddingX:16,paddingY:11,depth:6,glow:72,letterSpacing:.3,motionDuration:200}
+    },
+    'prism-depth':{
+      label:'棱镜深域',description:'切面折射与纵深高光',
+      style:{backgroundColor:'#eef7ff',textColor:'#18385c',accentColor:'#6d8cff',borderColor:'#afc8ee',fontWeight:700,borderRadius:12,borderWidth:2,paddingX:16,paddingY:11,depth:9,glow:52,letterSpacing:.25,motionDuration:260}
+    },
+    'orbit-float':{
+      label:'轨道悬浮',description:'空间透视与漂浮阴影',
+      style:{backgroundColor:'#eafcff',textColor:'#16465b',accentColor:'#25b6cf',borderColor:'#9bdce3',fontWeight:600,borderRadius:24,borderWidth:1,paddingX:18,paddingY:12,depth:10,glow:46,letterSpacing:.12,motionDuration:420}
+    },
+    'facet-armor':{
+      label:'切面装甲',description:'硬朗斜切与厚重层次',
+      style:{backgroundColor:'#dce4ec',textColor:'#1c2a3a',accentColor:'#4b7395',borderColor:'#7c94a8',fontWeight:700,borderRadius:5,borderWidth:3,paddingX:15,paddingY:10,depth:11,glow:18,letterSpacing:.4,motionDuration:180}
+    },
+    'neon-volume':{
+      label:'霓虹体积',description:'立体光晕与能量边缘',
+      style:{backgroundColor:'#151b3d',textColor:'#edf0ff',accentColor:'#69f0ff',borderColor:'#586ac5',fontWeight:700,borderRadius:10,borderWidth:2,paddingX:15,paddingY:10,depth:8,glow:88,letterSpacing:.5,motionDuration:200}
     }
   };
   const clone=value=>Object.fromEntries(Object.entries(value).map(([key,item])=>[key,item&&typeof item==='object'&&!Array.isArray(item)?clone(item):item]));
