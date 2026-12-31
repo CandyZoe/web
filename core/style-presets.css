@@ -12,3 +12,14 @@
 .studio-style-presets[data-active="mono-inset"]{border-color:#c6d1da;background:linear-gradient(135deg,#fff,#edf1f4)}
 .studio-style-presets[data-active="sunset-candy"]{border-color:#efb6a4;background:linear-gradient(135deg,#fffaf7,#ffebe2)}
 @media (max-width:680px){.studio-style-presets{align-items:flex-start;flex-direction:column}.studio-style-presets select{width:100%}.studio-style-presets output{white-space:normal}}
+.studio-style-workflow{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 22px;padding:16px 18px;border:1px solid #cfe0e8;border-radius:16px;background:linear-gradient(135deg,#fff,#edf8fb);box-shadow:0 10px 24px #2c779812}
+.studio-style-workflow h2{margin:3px 0 4px;color:#1b4058;font-size:18px;letter-spacing:.01em}
+.studio-style-workflow p{margin:0;color:#7894a4;font-size:12px;line-height:1.5}
+.studio-style-workflow-controls{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.studio-style-workflow-controls label{display:grid;gap:6px;color:#527087;font-size:12px;font-weight:700}
+.studio-style-workflow-controls select,.studio-style-workflow-controls button{min-height:40px;border:1px solid #b9d1dc;border-radius:9px;background:#fff;color:#1b4058;padding:8px 11px;font:600 12px/1.2 system-ui,sans-serif;box-shadow:0 3px 8px #2c779812}
+.studio-style-workflow-controls button{cursor:pointer}
+.studio-style-workflow-controls button:hover{border-color:#49aeca;color:#188db6}
+.studio-style-workflow-controls :is(select,button):focus-visible{outline:2px solid #49aeca;outline-offset:2px}
+.studio-style-workflow-controls output{align-self:center;min-width:160px;color:#7894a4;font-size:11px}
+@media (max-width:680px){.studio-style-workflow{align-items:flex-start;flex-direction:column}.studio-style-workflow-controls{width:100%}.studio-style-workflow-controls select,.studio-style-workflow-controls button{flex:1}.studio-style-workflow-controls output{width:100%}}

@@ -38,7 +38,7 @@ const options={
  kanban:{lanes:[{id:'backlog',label:'待处理'},{id:'doing',label:'处理中'},{id:'done',label:'已完成'}],items:[{id:'task-a',lane:'backlog',title:'校准雷达阵列',content:'优先级 P1'},{id:'task-b',lane:'doing',title:'复核温度曲线',content:'今日 16:00 前'},{id:'task-c',lane:'done',title:'同步检测报告',content:'已归档'}]},
  heatmap:{rows:[{id:'A',label:'A区'},{id:'B',label:'B区'},{id:'C',label:'C区'}],columns:[{id:'m1',label:'09:00'},{id:'m2',label:'12:00'},{id:'m3',label:'15:00'},{id:'m4',label:'18:00'}],cells:[{row:'A',column:'m1',value:42,label:'42%'},{row:'A',column:'m2',value:76,label:'76%'},{row:'A',column:'m3',value:58,label:'58%'},{row:'A',column:'m4',value:88,label:'88%'},{row:'B',column:'m1',value:35,label:'35%'},{row:'B',column:'m2',value:64,label:'64%'},{row:'B',column:'m3',value:91,label:'91%'},{row:'B',column:'m4',value:72,label:'72%'},{row:'C',column:'m1',value:18,label:'18%'},{row:'C',column:'m2',value:46,label:'46%'},{row:'C',column:'m3',value:69,label:'69%'},{row:'C',column:'m4',value:54,label:'54%'}]},
  splitter:{direction:'vertical',sizes:[62,38],minSize:[20,20],firstContent:'实时控制区 · 主面板',secondContent:'事件日志 · 辅助面板'},
- command:{items:[{id:'scene.reset',label:'重置三维场景',keywords:'场景 复位'},{id:'preset.save',label:'保存当前方案',keywords:'方案 快照 本地'},{id:'theme.obsidian',label:'切换曜石主题',keywords:'主题 视觉'}]},
+ command:{items:[{id:'scene.reset',label:'重置三维场景',keywords:'场景 复位'},{id:'preset.save',label:'保存当前方案',keywords:'方案 快照 本地'},{id:'theme.obsidian',label:'切换曜石主题',keywords:'主题 视觉'},{id:'style.apply-all',label:'批量应用控件风格',keywords:'风格 批量 统一'},{id:'style.clear-all',label:'清除全部控件风格',keywords:'风格 清除 默认'}]},
  gantt:{range:{start:'2026-01-01',end:'2026-01-18'},items:[{id:'phase-a',label:'传感器校准',start:'2026-01-02',end:'2026-01-08',progress:72},{id:'phase-b',label:'数据复核',start:'2026-01-06',end:'2026-01-14',progress:46},{id:'phase-c',label:'报告发布',start:'2026-01-12',end:'2026-01-17',progress:18,milestone:true}]},
  radar:{label:'设备健康多维指标',dimensions:[{id:'response',label:'响应'},{id:'stable',label:'稳定'},{id:'coverage',label:'覆盖'},{id:'efficiency',label:'效率'},{id:'safety',label:'安全'}],values:[84,72,91,66,88]},
  contextmenu:{items:[{id:'inspect',label:'查看设备详情',shortcut:'I'},{id:'isolate',label:'隔离当前通道',shortcut:'⇧I'},{id:'archive',label:'归档检测记录',shortcut:'A'}]},
@@ -80,7 +80,7 @@ const options={
  upload:{accept:'.txt,.csv,.json',maxSize:2000000,maxFiles:4,text:'选择文件'}
 };
  let current='obsidian', instances={}, customOptions={}, scene=null, dataLinkForm=null, dataLinkTable=null;
- const PRESET_STORAGE_KEY='candyui.material-studio.presets.v1',presetName=document.getElementById('studioPresetName'),presetSelect=document.getElementById('studioPresetSelect'),presetStatus=document.getElementById('studioPresetStatus'),presetSave=document.getElementById('studioPresetSave'),presetLoad=document.getElementById('studioPresetLoad'),presetDelete=document.getElementById('studioPresetDelete'),presetJson=document.getElementById('studioPresetJson'),presetCode=document.getElementById('studioPresetCode');
+ const PRESET_STORAGE_KEY='candyui.material-studio.presets.v1',presetName=document.getElementById('studioPresetName'),presetSelect=document.getElementById('studioPresetSelect'),presetStatus=document.getElementById('studioPresetStatus'),presetSave=document.getElementById('studioPresetSave'),presetLoad=document.getElementById('studioPresetLoad'),presetDelete=document.getElementById('studioPresetDelete'),presetJson=document.getElementById('studioPresetJson'),presetCode=document.getElementById('studioPresetCode'),batchStylePreset=document.getElementById('studioBatchStylePreset'),styleWorkflowStatus=document.getElementById('studioStyleWorkflowStatus'),applyStylePresetAllButton=document.getElementById('studioApplyStylePresetAll'),clearStylePresetsButton=document.getElementById('studioClearStylePresets');
  function resolveVariant(name,theme){const candidate=name==='table'&&theme.tableVariant?theme.tableVariant:(theme.flagship&&flagshipComponents.has(name)?theme.variant:(theme.fallbackVariant||theme.variant));const available=CandyUI[name]?.variants?.()||[];return available.includes(candidate)?candidate:(available[0]||candidate)}
 function record(type,e){log.textContent=type+' / '+e.type+(e.value===undefined||type==='login'?'':' · '+JSON.stringify(e.value))}
 function syncSceneControls(state=scene?.status){if(!state)return;if(sceneMotion)sceneMotion.checked=state.motion!=='reduce';sceneGraphics.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.sceneGraphics===state.graphics)));}
@@ -99,6 +99,8 @@ sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGrap
      if(id==='scene.reset'){if(!scene?.reset)throw Error('场景未初始化');scene.reset();log.textContent='场景已复位';return true;}
      if(id==='theme.obsidian'){setTheme('obsidian');log.textContent='已切换主题：曜石仪表';return true;}
      if(id==='preset.save'){const preset=snapshotPreset(presetName?.value);savePreset(preset);log.textContent='方案已保存：'+preset.name;return true;}
+     if(id==='style.apply-all'){applyStylePresetToAll(batchStylePreset?.value);log.textContent='已批量应用风格：'+CandyUI.stylePresets.catalog().find(item=>item.id===batchStylePreset.value)?.label;return true;}
+     if(id==='style.clear-all'){clearAllStylePresets();log.textContent='已清除全部局部风格';return true;}
      log.textContent='未知命令 · '+String(id||'未命名');return false;
    }catch(error){log.textContent='命令失败 · '+error.message;return false;}
  }
@@ -116,7 +118,7 @@ sceneGraphics.forEach(button=>button.addEventListener('click',()=>applySceneGrap
  function snapshotPreset(name){return{name:(name||'').trim()||themes[current].title,theme:current,components:Object.fromEntries(Object.keys(options).map(component=>{const merged={...options[component],...(customOptions[component]||{})},style=instances[component]?.getStyle?.()||merged.style||{};return[component,{options:presetSafeOptions(merged),variant:resolveVariant(component,themes[current]),style:presetSafeOptions(style)}]}))}}
  function refreshPresetSelect(){const selected=presetSelect.value;const list=readPresets();presetSelect.replaceChildren(new Option('选择方案',''));list.forEach(item=>presetSelect.append(new Option(item.name,item.name)));if(list.some(item=>item.name===selected))presetSelect.value=selected}
  function savePreset(preset){const list=readPresets().filter(item=>item.name!==preset.name);list.push(preset);if(!writePresets(list))return;presetName.value=preset.name;refreshPresetSelect();presetSelect.value=preset.name;presetStatus.textContent='已保存：'+preset.name}
- function applyPreset(preset){if(!validPreset(preset))throw new Error('未知材质方案');for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};setTheme(preset.theme);for(const [component,data] of Object.entries(preset.components||{}))if(options[component])customOptions[component]={...(data.options||{}),style:data.style||{}};mountAll();presetName.value=preset.name;presetSelect.value=preset.name;presetStatus.textContent='已加载：'+preset.name}
+ function applyPreset(preset){if(!validPreset(preset))throw new Error('未知材质方案');for(const instance of Object.values(instances))instance.destroy();instances={};customOptions={};setTheme(preset.theme);for(const [component,data] of Object.entries(preset.components||{}))if(options[component])customOptions[component]={...(data.options||{}),style:data.style||{}};mountAll();syncAllStylePresets();presetName.value=preset.name;presetSelect.value=preset.name;presetStatus.textContent='已加载：'+preset.name}
  function deletePreset(name){const target=(name||'').trim();if(!target)return;const next=readPresets().filter(item=>item.name!==target);if(next.length===readPresets().length){presetStatus.textContent='未找到方案：'+target;return}if(!writePresets(next))return;refreshPresetSelect();presetStatus.textContent='已删除：'+target}
  function exportPreset(preset,format){if(format==='json')return JSON.stringify(preset,null,2);return Object.entries(preset.components||{}).map(([name,component])=>{const config={...(component.options||{}),variant:component.variant,style:component.style||{},elem:`#${name}-target`};return'// '+name+'\nCandyUI.'+name+'.render('+JSON.stringify(config,null,2)+');'}).join('\n\n')}
  function copyText(value,label){const fallback=()=>{const textarea=document.createElement('textarea');textarea.value=value;textarea.setAttribute('readonly','');textarea.style.position='fixed';textarea.style.opacity='0';document.body.append(textarea);textarea.select();try{document.execCommand('copy');presetStatus.textContent=label+'已复制'}catch{presetStatus.textContent='代码已选中，请按 Ctrl+C'}textarea.remove()};if(navigator.clipboard?.writeText){navigator.clipboard.writeText(value).then(()=>{presetStatus.textContent=label+'已复制'}).catch(fallback)}else fallback()}
@@ -178,19 +180,47 @@ function syncStylePreset(panel,name){
   if(output){const item=CandyUI.stylePresets.catalog().find(entry=>entry.id===id);output.textContent=item?item.description:'主题默认';}
 }
 function syncAllStylePresets(){document.querySelectorAll('.studio-panel[data-group]').forEach(panel=>syncStylePreset(panel,panel.querySelector('[data-sample]').dataset.sample));}
-function applyStylePreset(panel,name,id){
+function setStylePreset(name,id){
   const instance=instances[name];
-  if(!instance)return;
+  if(!instance)return false;
+  if(!id){instance.resetStyle();instance.root.removeAttribute('data-style-preset');const next={...(customOptions[name]||{})};delete next.style;customOptions[name]=next;return true;}
+  instance.resetStyle();CandyUI.stylePresets.apply(name,id,instance);customOptions[name]={...(customOptions[name]||{}),style:instance.getStyle()};
+  return true;
+}
+function applyStylePreset(panel,name,id){
   try{
-    if(!id){instance.resetStyle();instance.root.removeAttribute('data-style-preset');const next={...(customOptions[name]||{})};delete next.style;customOptions[name]=next;}
-    else{instance.resetStyle();CandyUI.stylePresets.apply(name,id,instance);customOptions[name]={...(customOptions[name]||{}),style:instance.getStyle()};}
+    setStylePreset(name,id);
     syncStylePreset(panel,name);log.textContent=name+' / '+(id?CandyUI.stylePresets.catalog().find(item=>item.id===id)?.label:'主题默认');
   }catch(error){log.textContent='风格预设失败 · '+error.message;syncStylePreset(panel,name);}
+}
+function applyStylePresetToAll(id){
+  if(!id)throw new Error('请先选择批量风格');
+  let applied=0;
+  for(const name of Object.keys(instances))if(setStylePreset(name,id))applied++;
+  syncAllStylePresets();
+  const item=CandyUI.stylePresets.catalog().find(entry=>entry.id===id);
+  if(styleWorkflowStatus)styleWorkflowStatus.textContent='已应用 '+(item?.label||id)+' · '+applied+' 个控件';
+  return applied;
+}
+function clearAllStylePresets(){
+  let cleared=0;
+  for(const name of Object.keys(instances))if(setStylePreset(name,''))cleared++;
+  syncAllStylePresets();
+  if(styleWorkflowStatus)styleWorkflowStatus.textContent='已清除局部覆盖 · '+cleared+' 个控件';
+  if(batchStylePreset)batchStylePreset.value='';
+  return cleared;
+}
+function syncStyleWorkflow(){
+  if(!batchStylePreset)return;
+  const selected=batchStylePreset.value;
+  batchStylePreset.replaceChildren(new Option('选择风格',''));
+  CandyUI.stylePresets.catalog().forEach(item=>batchStylePreset.append(new Option(item.label,item.id)));
+  if([...batchStylePreset.options].some(option=>option.value===selected))batchStylePreset.value=selected;
 }
 for(const panel of document.querySelectorAll('.studio-panel[data-group]')){
   const name=panel.querySelector('[data-sample]').dataset.sample,button=document.createElement('button'),picker=document.createElement('div'),label=document.createElement('label'),select=document.createElement('select'),output=document.createElement('output');
   button.type='button';button.className='studio-parameter-open';button.textContent='参数 / 代码';button.setAttribute('aria-label',name+' 参数与代码');button.onclick=()=>editParameters(name,panel);panel.querySelector('h2').append(button);
   picker.className='studio-style-presets';picker.dataset.stylePresetPicker='true';label.textContent='风格预设';select.setAttribute('aria-label',name+' 风格预设');select.append(new Option('主题默认',''));CandyUI.stylePresets.catalog().forEach(item=>select.append(new Option(item.label,item.id)));output.textContent='主题默认';label.append(select);picker.append(label,output);select.addEventListener('change',()=>applyStylePreset(panel,name,select.value));panel.querySelector('[data-sample]').after(picker);
 }
-initScene();mountAll();setTheme(current);initDataLink();syncAllStylePresets();window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},sceneControls:{setMotion:applySceneMotion,setGraphics:applySceneGraphics,get status(){return scene?.status||null}},dataLink:{getViewConfig:()=>dataLinkTable?.getViewConfig?.(),resetViewConfig:()=>dataLinkTable?.resetViewConfig?.()},setTheme};
+initScene();mountAll();setTheme(current);initDataLink();syncStyleWorkflow();syncAllStylePresets();applyStylePresetAllButton?.addEventListener('click',()=>{try{applyStylePresetToAll(batchStylePreset?.value)}catch(error){if(styleWorkflowStatus)styleWorkflowStatus.textContent=error.message;}});clearStylePresetsButton?.addEventListener('click',()=>clearAllStylePresets());window.materialStudio={get theme(){return current},get instances(){return instances},get scene(){return scene},sceneControls:{setMotion:applySceneMotion,setGraphics:applySceneGraphics,get status(){return scene?.status||null}},dataLink:{getViewConfig:()=>dataLinkTable?.getViewConfig?.(),resetViewConfig:()=>dataLinkTable?.resetViewConfig?.()},setTheme};
 })();
