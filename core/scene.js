@@ -230,6 +230,16 @@
       return true;
     }
 
+    function reset() {
+      pulse = 0;
+      pulseUntil = 0;
+      status.lastPulse = null;
+      status.reason = 'reset';
+      if (status.available) draw(lastFrame || 0);
+      report('reset');
+      return { ...status };
+    }
+
     function setEnabled(next) {
       enabled = !!next;
       status.active = status.available && enabled && !status.contextLost;
@@ -291,7 +301,7 @@
 
     if (!setup()) {
       markFallback('fallback');
-      return { setTheme, setMotion, setGraphics, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status }; } };
+      return { setTheme, setMotion, setGraphics, pulse: pulseScene, reset, setEnabled, resize, destroy, get status() { return { ...status }; } };
     }
 
     status.active = enabled;
@@ -302,7 +312,7 @@
     document.addEventListener?.('visibilitychange', visibilityFallback);
     schedule();
     report('ready');
-    return { setTheme, setMotion, setGraphics, pulse: pulseScene, setEnabled, resize, destroy, get status() { return { ...status, lastPulse: status.lastPulse && { ...status.lastPulse } }; } };
+    return { setTheme, setMotion, setGraphics, pulse: pulseScene, reset, setEnabled, resize, destroy, get status() { return { ...status, lastPulse: status.lastPulse && { ...status.lastPulse } }; } };
   }
 
   g.CandyScene = { themes: Object.keys(THEMES), create };
